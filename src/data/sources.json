@@ -1,0 +1,408 @@
+[
+  {
+    "id": "chach-nama",
+    "title": "Chach Nama (Fathnama-i-Sind)",
+    "author": "Ali Kufi (Persian translation, 1216 CE)",
+    "period_or_year": "c. 1216 CE (purportedly from 8th-century Arabic accounts)",
+    "category": "primary",
+    "reliability": "partly_legendary",
+    "reliability_note": "Partly legendary / retrospective court chronicle written 500 years after 712 CE.",
+    "caveats": "Historians (Peter Hardy, Manan Ahmed Asif, André Wink) note literary embellishment and political advice conventions; must be cross-checked with Al-Baladhuri's Futuh al-Buldan (9th c.).",
+    "regions_covered": ["sindh", "punjab"]
+  },
+  {
+    "id": "al-baladhuri",
+    "title": "Futuh al-Buldan (Conquest of the Lands)",
+    "author": "Ahmad ibn Yahya al-Baladhuri",
+    "period_or_year": "c. 869 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Earliest extant Arabic historical account of the Umayyad conquest of Sindh.",
+    "regions_covered": ["sindh", "gandhara_afghanistan"]
+  },
+  {
+    "id": "utbi-yamini",
+    "title": "Kitab-i-Yamini (Tarikh-i-Yamini)",
+    "author": "Abu Nasr Muhammad al-Utbi",
+    "period_or_year": "c. 1020–1036 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Contemporary Ghaznavid court secretary chronicle documenting Mahmud of Ghazni's campaigns.",
+    "caveats": "Panegyric court rhetoric frequently magnifies casualty and plunder figures to exalt the patron.",
+    "regions_covered": ["gandhara_afghanistan", "punjab", "gangetic_plain"]
+  },
+  {
+    "id": "al-biruni",
+    "title": "Kitab Tarikh al-Hind (Indica)",
+    "author": "Abu Rayhan al-Biruni",
+    "period_or_year": "c. 1030 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Critical contemporary scholarly observation of North India during Mahmud of Ghazni's campaigns.",
+    "regions_covered": ["gandhara_afghanistan", "punjab", "gujarat", "gangetic_plain"]
+  },
+  {
+    "id": "kalhana-rajatarangini",
+    "title": "Rajatarangini (River of Kings)",
+    "author": "Kalhana",
+    "period_or_year": "1148–1149 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Sanskrit chronicle of Kashmir; indispensable witness to both Turushka threats and temple spoliation by Kashmir's own Hindu king Harsha.",
+    "regions_covered": ["kashmir"]
+  },
+  {
+    "id": "minhaj-tabaqat",
+    "title": "Tabaqat-i-Nasiri",
+    "author": "Minhaj-i-Siraj Juzjani",
+    "period_or_year": "1260 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Primary Persian chronicle of the Ghurid conquests and early Delhi Sultanate, including Bakhtiyar Khalji's raid in Bihar.",
+    "caveats": "Relies on eyewitness accounts of soldiers decades after the events; conflates monastic complexes in Bihar.",
+    "regions_covered": ["gangetic_plain", "bengal", "punjab"]
+  },
+  {
+    "id": "barani-afif",
+    "title": "Tarikh-i-Firuz Shahi (Barani & Afif) and Futuhat-i-Firuz Shahi",
+    "author": "Ziauddin Barani; Shams-i-Siraj Afif; Sultan Firuz Shah Tughlaq",
+    "period_or_year": "c. 1357–1399 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Contemporary court chronicles and royal autobiography detailing Delhi Sultanate fiscal policy, jizya extension to Brahmins, and temple demolitions.",
+    "regions_covered": ["gangetic_plain", "odisha", "himalaya"]
+  },
+  {
+    "id": "isami-futuh",
+    "title": "Futuh-us-Salatin",
+    "author": "Abdul Malik Isami",
+    "period_or_year": "1350 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Verse chronicle written in the Bahmani Deccan covering Sultanate campaigns from Ghaznavids through Muhammad bin Tughlaq.",
+    "regions_covered": ["deccan", "gangetic_plain", "karnataka"]
+  },
+  {
+    "id": "jonaraja-rajatarangini",
+    "title": "Dvitiya Rajatarangini (Second Rajatarangini)",
+    "author": "Jonaraja",
+    "period_or_year": "c. 1459 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Contemporary Sanskrit continuation of Kalhana written at the court of Zain-ul-Abidin; primary record of Sultan Sikandar's iconoclasm and Zain-ul-Abidin's later restorations.",
+    "regions_covered": ["kashmir"]
+  },
+  {
+    "id": "yazdi-zafarnama",
+    "title": "Zafarnama & Malfuzat-i-Timuri",
+    "author": "Sharaf ad-Din Ali Yazdi",
+    "period_or_year": "c. 1425 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Timurid court history recording Timur's 1398 invasion of North India, execution of captives before Delhi, and sack of the city.",
+    "caveats": "Courtly exaggeration of captive numbers (e.g. '100,000') is widely treated by modern historians as rhetorical round-figure inflation.",
+    "regions_covered": ["punjab", "gangetic_plain"]
+  },
+  {
+    "id": "ibn-battuta",
+    "title": "Rihla (Travels of Ibn Battuta)",
+    "author": "Ibn Battuta",
+    "period_or_year": "1355 CE (travels in India 1333–1347)",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Eyewitness travelogue by a Moroccan jurist serving in Delhi and traveling across Malabar and Madurai.",
+    "regions_covered": ["gangetic_plain", "tamil_nadu", "kerala", "deccan"]
+  },
+  {
+    "id": "ferishta",
+    "title": "Tarikh-i-Ferishta (Gulshan-i-Ibrahimi)",
+    "author": "Muhammad Qasim Hindu Shah (Ferishta)",
+    "period_or_year": "c. 1606–1611 CE",
+    "category": "primary",
+    "reliability": "partly_legendary",
+    "reliability_note": "Influential early-modern Persian compilation; reliable for 15th–16th c. Deccan but derivative and embellished for 11th–13th c. events.",
+    "caveats": "Frequently introduces legendary motifs (such as the Somnath idol-breaking negotiation) absent from 11th-century sources.",
+    "regions_covered": ["deccan", "gujarat", "karnataka", "gangetic_plain"]
+  },
+  {
+    "id": "baburnama",
+    "title": "Baburnama (Tuzuk-i-Baburi)",
+    "author": "Zahir-ud-din Muhammad Babur",
+    "period_or_year": "c. 1526–1530 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "First-person Chagatai Turkic memoir of the Mughal founder detailing campaigns at Panipat, Khanwa, Chanderi, and Gwalior.",
+    "regions_covered": ["punjab", "rajputana", "malwa", "gangetic_plain"]
+  },
+  {
+    "id": "akbarnama",
+    "title": "Akbarnama & Ain-i-Akbari",
+    "author": "Abul Fazl ibn Mubarak",
+    "period_or_year": "c. 1590–1598 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Official Mughal court chronicle and administrative gazetteer documenting both the 1568 Chittor massacre and Akbar's abolition of jizya and Vrindavan temple grants.",
+    "regions_covered": ["rajputana", "gangetic_plain", "gujarat", "bengal"]
+  },
+  {
+    "id": "maasir-i-alamgiri",
+    "title": "Maasir-i-Alamgiri",
+    "author": "Saqi Mustad Khan",
+    "period_or_year": "1710 CE",
+    "category": "primary",
+    "reliability": "archival_official",
+    "reliability_note": "Compiled from official Mughal state news-sheets (akhbarat) documenting Aurangzeb's 1669 temple orders (Banaras, Mathura) and 1679 reimposition of jizya.",
+    "regions_covered": ["gangetic_plain", "rajputana", "deccan", "gujarat"]
+  },
+  {
+    "id": "bernier-manucci",
+    "title": "Travels in the Mogul Empire & Storia do Mogor",
+    "author": "François Bernier (1670); Niccolao Manucci (c. 1705)",
+    "period_or_year": "1656–1708 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "European eyewitness accounts of Mughal court politics, fiscal taxation, and religious policy under Shah Jahan and Aurangzeb.",
+    "regions_covered": ["gangetic_plain", "deccan", "kashmir"]
+  },
+  {
+    "id": "portuguese-goa-archives",
+    "title": "Archivo Portuguez-Oriental & Goa Inquisition Records (incl. Dellon 1687)",
+    "author": "J. H. da Cunha Rivara (ed.); Charles Dellon",
+    "period_or_year": "1540–1812 CE (published 1857–1877)",
+    "category": "primary",
+    "reliability": "archival_official",
+    "reliability_note": "Official decrees of the Portuguese Viceroys, Provincial Councils of Goa, and eyewitness Inquisition records.",
+    "regions_covered": ["goa", "kerala", "karnataka"]
+  },
+  {
+    "id": "temple-inscriptions",
+    "title": "Epigraphia Indica & Epigraphia Indo-Moslemica (Temple & Mosque Inscriptions)",
+    "author": "Archaeological Survey of India",
+    "period_or_year": "8th–18th centuries CE",
+    "category": "primary",
+    "reliability": "epigraphic",
+    "reliability_note": "In-situ Sanskrit, Tamil, Persian, and Arabic lithic inscriptions recording both temple endowments/protections and demolitions/conversions.",
+    "regions_covered": ["gangetic_plain", "gujarat", "tamil_nadu", "karnataka", "deccan"]
+  },
+  {
+    "id": "elliot-dowson",
+    "title": "The History of India, as Told by Its Own Historians (8 vols.)",
+    "author": "H. M. Elliot & John Dowson",
+    "period_or_year": "1867–1877",
+    "category": "primary",
+    "reliability": "partly_legendary",
+    "reliability_note": "19th-century colonial anthology of translated Persian chronicles.",
+    "caveats": "Modern historians (Irfan Habib, Peter Jackson) caution that Elliot's preface explicitly aimed to contrast medieval rule favorably with British colonialism; individual translations must be verified against critical Persian editions.",
+    "regions_covered": ["sindh", "punjab", "gangetic_plain", "gujarat", "deccan"]
+  },
+  {
+    "id": "eic-parliamentary-papers",
+    "title": "East India Company Consultations, Bengal Revenue Records & British Parliamentary Papers",
+    "author": "House of Commons Select Committees / Fort William Council",
+    "period_or_year": "1765–1858",
+    "category": "primary",
+    "reliability": "archival_official",
+    "reliability_note": "Official colonial fiscal dispatches (Warren Hastings' 1772 report on the 1770 Bengal Famine, Regulation XIX of 1810, Act XXI of 1850, 1857 Mutiny Papers).",
+    "regions_covered": ["bengal", "gangetic_plain", "tamil_nadu", "odisha", "assam"]
+  },
+  {
+    "id": "famine-commission-reports",
+    "title": "Report of the Indian Famine Commission (1880) & Woodhead Famine Inquiry Commission (1945)",
+    "author": "Government of India / Richard Strachey / Sir John Woodhead",
+    "period_or_year": "1880; 1945",
+    "category": "primary",
+    "reliability": "commission_report",
+    "reliability_note": "Official colonial commissions documenting excess mortality, grain exports, relief camp labor conditions, and denial policies during the 1876–78 and 1943 famines.",
+    "regions_covered": ["tamil_nadu", "karnataka", "deccan", "bengal", "odisha"]
+  },
+  {
+    "id": "hunter-committee-1920",
+    "title": "Report of the Disorders Inquiry Committee (Hunter Committee) & INC Punjab Sub-Committee Report",
+    "author": "Lord William Hunter; Motilal Nehru / C. R. Das / M. K. Gandhi",
+    "period_or_year": "1920",
+    "category": "primary",
+    "reliability": "commission_report",
+    "reliability_note": "Parallel official British inquiry and Indian National Congress witness depositions on the Jallianwala Bagh massacre and Punjab martial law.",
+    "regions_covered": ["punjab"]
+  },
+  {
+    "id": "partition-noakhali-records",
+    "title": "Transfer of Power Documents (Vols. VIII–XII), Bengal Governor Dispatches & G. D. Khosla Fact-Finding Report",
+    "author": "Nicholas Mansergh (ed.); Justice G. D. Khosla",
+    "period_or_year": "1946–1949",
+    "category": "primary",
+    "reliability": "archival_official",
+    "reliability_note": "Official British, Indian, and judicial records documenting Direct Action Day (Calcutta), Noakhali–Tippera, Bihar 1946, and Punjab–Sindh Partition massacres and abductions.",
+    "regions_covered": ["bengal", "punjab", "sindh", "gangetic_plain", "pakistan_post_1947"]
+  },
+  {
+    "id": "bangladesh-1971-records",
+    "title": "The Blood Telegram (US Consulate Dacca Cables) & Hamoodur Rahman Commission Report",
+    "author": "Archer Blood (US Dept. of State); Justice Hamoodur Rahman",
+    "period_or_year": "1971–1974",
+    "category": "primary",
+    "reliability": "archival_official",
+    "reliability_note": "Declassified diplomatic dispatches and Pakistan's own judicial commission documenting systematic targeting of Bengali Hindus during Operation Searchlight (1971).",
+    "regions_covered": ["bangladesh_post_1947", "bengal"]
+  },
+  {
+    "id": "kashmir-1990-records",
+    "title": "National Human Rights Commission (India) Order on Kashmiri Migrants & Relief Commissioner J&K Records",
+    "author": "NHRC India / Government of Jammu & Kashmir",
+    "period_or_year": "1990–1999",
+    "category": "primary",
+    "reliability": "commission_report",
+    "reliability_note": "Official Indian statutory human rights findings and migrant registration records documenting targeted killings and exodus of Kashmiri Pandits in 1989–1990.",
+    "regions_covered": ["kashmir"]
+  },
+  {
+    "id": "hrcp-minority-reports",
+    "title": "State of Human Rights in Pakistan (HRCP Annual Reports) & ASK / Ain o Salish Kendra Reports (Bangladesh)",
+    "author": "Human Rights Commission of Pakistan; Ain o Salish Kendra; USCIRF",
+    "period_or_year": "1992–2025",
+    "category": "primary",
+    "reliability": "human_rights_report",
+    "reliability_note": "Independent regional human rights monitoring documenting blasphemy-law mob violence, temple attacks, and forced conversions of minority girls in Pakistan and Bangladesh.",
+    "regions_covered": ["pakistan_post_1947", "bangladesh_post_1947", "gandhara_afghanistan"]
+  },
+  {
+    "id": "eaton-2000",
+    "title": "Temple Desecration and Indo-Muslim States",
+    "author": "Richard M. Eaton",
+    "period_or_year": "2000 (Journal of Islamic Studies)",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Landmark peer-reviewed study cataloging 80 verified epigraphic/chronicle cases of temple desecration (1192–1729), arguing they followed political sovereignty lines rather than indiscriminate theology.",
+    "regions_covered": ["gangetic_plain", "gujarat", "deccan", "bengal", "rajputana"]
+  },
+  {
+    "id": "thapar-2004",
+    "title": "Somanatha: The Many Voices of a History",
+    "author": "Romila Thapar",
+    "period_or_year": "2004",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Critical historiographical comparison of Turko-Persian, Sanskrit epigraphic, Jaina, and colonial narratives surrounding Mahmud of Ghazni's 1026 raid on Somnath.",
+    "regions_covered": ["gujarat"]
+  },
+  {
+    "id": "wink-al-hind",
+    "title": "Al-Hind: The Making of the Indo-Islamic World (Vols. 1–3)",
+    "author": "André Wink",
+    "period_or_year": "1990–2004",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Comprehensive scholarly synthesis of Arab, Ghaznavid, Ghurid, and Delhi Sultanate conquests, trade, slavery, and agrarian transformations.",
+    "regions_covered": ["sindh", "gandhara_afghanistan", "punjab", "gangetic_plain", "gujarat"]
+  },
+  {
+    "id": "jackson-1999",
+    "title": "The Delhi Sultanate: A Political and Military History",
+    "author": "Peter Jackson",
+    "period_or_year": "1999 (Cambridge University Press)",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Standard modern critical history of the Delhi Sultanate evaluating Persian chronicles, Timur's invasion, and Sultanate-Hindu relations.",
+    "regions_covered": ["gangetic_plain", "punjab", "deccan", "bengal"]
+  },
+  {
+    "id": "lorenzen-talbot-habib",
+    "title": "Essays on Religious Identity & Medieval Historiography (Lorenzen 1999; Cynthia Talbot 1995; Irfan Habib)",
+    "author": "David N. Lorenzen; Cynthia Talbot; Irfan Habib",
+    "period_or_year": "1995–2016",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Key peer-reviewed studies analyzing Hindu-Muslim identity formation, Telugu/Sanskrit inscriptions, Mughal agrarian taxation, and the limits of colonial source anthologies.",
+    "regions_covered": ["gangetic_plain", "deccan", "rajputana", "bengal"]
+  },
+  {
+    "id": "priolkar-1961",
+    "title": "The Goa Inquisition",
+    "author": "Anant Kakba Priolkar",
+    "period_or_year": "1961 (Bombay University Press)",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Foundational archival monograph documenting Portuguese decrees, temple demolitions, and Inquisition procedures in Goa, corroborated by C. R. Boxer and Rowena Robinson.",
+    "regions_covered": ["goa"]
+  },
+  {
+    "id": "sarkar-truschke-jain",
+    "title": "History of Aurangzib (Jadunath Sarkar); Aurangzeb (Audrey Truschke); Flight of Deities (Meenakshi Jain)",
+    "author": "Jadunath Sarkar (1912–24); Audrey Truschke (2017); Meenakshi Jain (2019)",
+    "period_or_year": "1912–2019",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Represents the spectrum of modern scholarship on Mughal religious policy, temple demolitions, and imperial temple grants.",
+    "regions_covered": ["gangetic_plain", "rajputana", "gujarat", "deccan"]
+  },
+  {
+    "id": "dharampal-1983",
+    "title": "The Beautiful Tree: Indigenous Indian Education in the Eighteenth Century",
+    "author": "Dharampal",
+    "period_or_year": "1983",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Archival study of early 19th-century British surveys (Madras, Bengal, Bombay) showing how colonial revenue extraction and temple-endowment seizures eroded indigenous pathshalas and institutions.",
+    "regions_covered": ["tamil_nadu", "bengal", "karnataka"]
+  },
+  {
+    "id": "davis-2001",
+    "title": "Late Victorian Holocausts: El Niño Famines and the Making of the Third World",
+    "author": "Mike Davis",
+    "period_or_year": "2001 (Verso)",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Influential economic-ecological history analyzing how British Crown laissez-faire grain exports and Richard Temple's relief rations exacerbated mortality in 1876–78.",
+    "regions_covered": ["tamil_nadu", "karnataka", "deccan"]
+  },
+  {
+    "id": "sen-1981-mukerjee-2010",
+    "title": "Poverty and Famines (Amartya Sen) & Churchill's Secret War (Madhusree Mukerjee)",
+    "author": "Amartya Sen (1981); Madhusree Mukerjee (2010)",
+    "period_or_year": "1981; 2010",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Foundational economic and archival analyses of the 1943 Bengal Famine demonstrating entitlement collapse, wartime inflation, boat-denial policies, and London's refusal of food shipments.",
+    "regions_covered": ["bengal", "odisha"]
+  },
+  {
+    "id": "talbot-singh-2009",
+    "title": "The Partition of India (Ian Talbot & Gurharpal Singh) & The Great Divide",
+    "author": "Ian Talbot & Gurharpal Singh; Yasmin Khan; Joya Chatterji",
+    "period_or_year": "2007–2009 (Cambridge University Press)",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Modern comparative Partition historiography synthesizing mortality estimates, abduction records, and regional violence in Punjab, Bengal, and Sindh.",
+    "regions_covered": ["punjab", "bengal", "sindh", "pakistan_post_1947"]
+  },
+  {
+    "id": "bass-2013-bose-2011",
+    "title": "The Blood Telegram (Gary J. Bass) & Dead Reckoning (Sarmila Bose)",
+    "author": "Gary J. Bass (2013); Sarmila Bose (2011)",
+    "period_or_year": "2011–2013",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Contemporary scholarship examining the scale and targeted nature of anti-Hindu atrocities during the 1971 Bangladesh war, reflecting ongoing scholarly debate over total casualty counts.",
+    "regions_covered": ["bangladesh_post_1947"]
+  },
+  {
+    "id": "evans-2002-pandita-2013",
+    "title": "A Departure from History: Kashmiri Pandits 1990–2001 (Alexander Evans) & Our Moon Has Blood Clots",
+    "author": "Alexander Evans (2002, Contemporary South Asia); Rahul Pandita (2013)",
+    "period_or_year": "2002–2013",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Peer-reviewed demographic analysis and documented survivor testimony of the 1990 Kashmiri Pandit displacement.",
+    "regions_covered": ["kashmir"]
+  },
+  {
+    "id": "dalrymple-mukherjee-wagner",
+    "title": "The Last Mughal (Dalrymple); Spectre of Violence (Rudrangshu Mukherjee); Amritsar 1919 (Kim Wagner)",
+    "author": "William Dalrymple (2006); Rudrangshu Mukherjee; Kim A. Wagner (2019)",
+    "period_or_year": "2006–2019",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Modern archival scholarship on British colonial reprisals in 1857, the 1919 Jallianwala Bagh massacre, and indenture systems (Hugh Tinker, A New System of Slavery).",
+    "regions_covered": ["gangetic_plain", "punjab", "bengal", "kerala"]
+  }
+]

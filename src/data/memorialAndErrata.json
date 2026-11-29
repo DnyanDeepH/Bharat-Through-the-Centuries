@@ -1,0 +1,114 @@
+{
+  "testimonies": [
+    {
+      "id": "testimony-al-biruni",
+      "year": "c. 1030 CE",
+      "region": "Punjab & Gangetic Plain",
+      "speaker": "Abu Rayhan al-Biruni (Contemporary Scholar)",
+      "source": "Kitab Tarikh al-Hind (Indica), Vol. 1, p. 22",
+      "excerpt": "Mahmud utterly ruined the prosperity of the country, and performed there wonderful exploits, by which the Hindus became like atoms of dust scattered in all directions, and like a tale of old in the mouth of the people. Their scattered remains cherish, of course, the most inveterate aversion towards all Muslims."
+    },
+    {
+      "id": "testimony-hastings-1772",
+      "year": "3 November 1772",
+      "region": "Bengal",
+      "speaker": "Warren Hastings, Governor of Bengal",
+      "source": "Dispatch to the Court of Directors, East India Company",
+      "excerpt": "Notwithstanding the loss of at least one-third of the inhabitants of the province, and the consequent decrease of the cultivation, the nett collections of the year 1771 exceeded even those of 1768... It was naturally to be expected that the diminution of the revenue should have kept an equal pace with the other consequences of so great a calamity."
+    },
+    {
+      "id": "testimony-blood-1971",
+      "year": "28 March & 6 April 1971",
+      "region": "Dhaka, East Pakistan (Bangladesh)",
+      "speaker": "Archer Blood, US Consul General in Dacca",
+      "source": "Declassified State Department Cables (The Blood Telegram)",
+      "excerpt": "With the support of the Pakistani military, non-Bengali Muslims are systematically attacking poor people's quarters and murdering Bengalis and Hindus... Full-scale horror is being enacted here. Our government has failed to denounce atrocities, failed to take forceful measures to protect its citizens while at the same time bending over backwards to placate the West Pak dominated government."
+    },
+    {
+      "id": "testimony-kashmir-1990",
+      "year": "June 1999",
+      "region": "Kashmir Valley",
+      "speaker": "National Human Rights Commission of India",
+      "source": "NHRC Order on Kashmiri Migrants, Case No. 32/9/97-LD",
+      "excerpt": "The Commission is of the view that acts akin to genocide have occurred with respect to the Kashmiri Pandits and that, indeed, in the minds and utterances of some of the militants a 'genocide-type design' may exist... Every effort must be made to create conditions conducive to their safe and dignified return."
+    }
+  ],
+  "errata": [
+    {
+      "id": "ERR-2025-01",
+      "date": "2025-02-10",
+      "event_id": "sindh-debal-711",
+      "type": "Source Caveat Refinement",
+      "description": "Added explicit 'partly_legendary' source tag to Chach Nama (1216 CE) and anchored primary date verification in Al-Baladhuri's earlier Futuh al-Buldan (c. 869 CE)."
+    },
+    {
+      "id": "ERR-2025-02",
+      "date": "2025-02-12",
+      "event_id": "bengal-famine-1770",
+      "type": "Casualty Range Recalibration",
+      "description": "Widened documented casualty range from a single figure of 10 million to 1.2M–10M to reflect both Warren Hastings' 1772 contemporary estimate and modern demographic revisions by Rajat Datta and Tim Dyson."
+    },
+    {
+      "id": "ERR-2025-03",
+      "date": "2025-02-14",
+      "event_id": "jallianwala-bagh-1919",
+      "type": "Scope Tag Clarification",
+      "description": "Explicitly tagged Jallianwala Bagh (1919), 1857 Reprisals, and Colonial Famines as 'Indians broadly (Hindus among victims)' rather than 'Hindus specifically targeted' to maintain strict analytical accuracy."
+    }
+  ],
+  "historians_debates_overview": [
+    {
+      "id": "debate-temple-motives",
+      "topic": "Temple Desecration: Political Sovereignty vs. Religious Iconoclasm",
+      "summary": "Scholars universally document temple demolitions across Indo-Islamic chronicles and epigraphy, yet strongly diverge on their scale and primary causation.",
+      "positions": [
+        {
+          "scholar": "Richard M. Eaton (2000)",
+          "thesis": "Catalogs 80 verifiable instances (1192–1729) tied to royal temples and military frontiers, arguing desecration targeted symbols of rival state authority rather than everyday non-royal shrines."
+        },
+        {
+          "scholar": "Meenakshi Jain (2019) & Sita Ram Goel",
+          "thesis": "Argue Eaton's count understates total losses by excluding rural shrines, oral/regional chronicles, and pre-1192 raids, and maintain that orthodox theological mandates played an independent motivating role."
+        },
+        {
+          "scholar": "Romila Thapar (2004) & Cynthia Talbot (1995)",
+          "thesis": "Emphasize regional variation and the persistence of temple patronage, Sanskrit inscriptions, and pragmatic diplomatic alliances across religious lines."
+        }
+      ]
+    },
+    {
+      "id": "debate-casualty-inflation",
+      "topic": "Evaluating Medieval Chronicle Casualty Figures",
+      "summary": "Pre-modern Persian and Sanskrit chronicles regularly cite round figures ('50,000', '100,000') as rhetorical markers of martial grandeur rather than bureaucratic headcounts.",
+      "positions": [
+        {
+          "scholar": "Peter Jackson (1999) & Irfan Habib",
+          "thesis": "Warn against taking panegyric court figures literally; emphasize cross-checking chronicles against archaeology, logistics, and contemporary independent travelers like Al-Biruni and Ibn Battuta."
+        },
+        {
+          "scholar": "André Wink (1990–2004)",
+          "thesis": "Demonstrates that even after discounting rhetorical exaggeration, medieval raiding warfare, urban sacks, and mass enslavement had profound demographic and economic impacts."
+        }
+      ]
+    },
+    {
+      "id": "debate-colonial-famines",
+      "topic": "British Colonial Famines: Ecology vs. Policy-Driven Entitlement Collapse",
+      "summary": "Between 1770 and 1943, tens of millions perished in famines across British India during periods of severe drought and wartime disruption.",
+      "positions": [
+        {
+          "scholar": "Amartya Sen (1981) & Madhusree Mukerjee (2010)",
+          "thesis": "Demonstrate that the 1943 Bengal Famine resulted from policy-induced entitlement collapse, wartime inflation, boat-denial orders, and London's refusal of food imports rather than absolute grain absence."
+        },
+        {
+          "scholar": "Mike Davis (2001) & Dharampal (1983)",
+          "thesis": "Link 19th-century famine mortality (1876–78) and social breakdown to colonial grain exports, punitive relief rations, and the dismantling of indigenous village and temple-based welfare endowments."
+        },
+        {
+          "scholar": "Tirthankar Roy",
+          "thesis": "Notes ecological volatility and limited pre-modern transport capacity alongside colonial administrative failures, cautioning against attributing every famine solely to deliberate intent."
+        }
+      ]
+    }
+  ]
+}

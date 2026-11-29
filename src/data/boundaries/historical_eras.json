@@ -1,0 +1,351 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "Approximate historical political zones synthesized from Joseph E. Schwartzberg, A Historical Atlas of South Asia (University of Chicago Press, 1978); Modern India boundary follows Survey of India.",
+    "disclaimer": "All pre-1947 boundaries are approximate cartographic representations of shifting spheres of authority, not fixed modern nation-state borders."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "layer_id": "era_700_1192",
+        "era_label": "700–1192 CE: Umayyad Sindh & Ghaznavid Frontier vs. Regional Indian Kingdoms",
+        "polity": "Umayyad / Ghaznavid Sphere (Approx.)",
+        "source_credit": "Approximate — Schwartzberg Historical Atlas (Plates IV.2–IV.3)",
+        "fill": "#9A3412",
+        "opacity": 0.14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [66.0, 36.2],
+          [73.5, 34.5],
+          [75.5, 31.8],
+          [74.0, 29.5],
+          [71.2, 26.8],
+          [70.2, 24.4],
+          [66.5, 25.0],
+          [63.0, 29.0],
+          [63.5, 34.0],
+          [66.0, 36.2]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "layer_id": "era_700_1192",
+        "era_label": "700–1192 CE: Gurjara-Pratihara, Pala, Rashtrakuta & Chola Kingdoms",
+        "polity": "Major Indian Dynastic Realms (Approx.)",
+        "source_credit": "Approximate — Schwartzberg Historical Atlas (Plates IV.2–IV.3)",
+        "fill": "#1E3A8A",
+        "opacity": 0.08
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [74.5, 34.0],
+          [78.0, 31.5],
+          [85.0, 27.0],
+          [90.5, 25.5],
+          [88.5, 22.0],
+          [83.0, 17.0],
+          [80.0, 10.0],
+          [77.5, 8.2],
+          [74.5, 14.0],
+          [72.5, 21.0],
+          [69.5, 22.5],
+          [72.0, 26.5],
+          [75.5, 31.0],
+          [74.5, 34.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "layer_id": "era_1192_1526",
+        "era_label": "1192–1526 CE: Delhi Sultanate & Regional Sultanates vs. Vijayanagara",
+        "polity": "Delhi & Regional Sultanates (Approx. Max Extent)",
+        "source_credit": "Approximate — Schwartzberg Historical Atlas (Plates V.1–V.3)",
+        "fill": "#9A3412",
+        "opacity": 0.14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [71.0, 34.5],
+          [76.0, 34.5],
+          [80.5, 29.0],
+          [88.5, 26.5],
+          [91.0, 23.0],
+          [86.5, 21.0],
+          [80.5, 17.5],
+          [76.0, 16.5],
+          [73.0, 18.0],
+          [69.5, 22.5],
+          [68.0, 25.0],
+          [70.0, 30.5],
+          [71.0, 34.5]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "layer_id": "era_1192_1526",
+        "era_label": "1192–1526 CE: Vijayanagara Empire & Southern Polities",
+        "polity": "Vijayanagara & Southern Kingdoms (Approx.)",
+        "source_credit": "Approximate — Schwartzberg Historical Atlas (Plate V.3)",
+        "fill": "#14532D",
+        "opacity": 0.11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [74.0, 16.5],
+          [80.2, 16.2],
+          [80.2, 12.5],
+          [79.2, 9.2],
+          [77.5, 8.2],
+          [75.5, 11.5],
+          [74.0, 16.5]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "layer_id": "era_1526_1707",
+        "era_label": "1526–1707 CE: Mughal Empire at Zenith & Portuguese Goa Coast",
+        "polity": "Mughal Imperial Extent c. 1690 (Approx.)",
+        "source_credit": "Approximate — Schwartzberg Historical Atlas (Plate VI.2)",
+        "fill": "#9A3412",
+        "opacity": 0.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [68.5, 35.0],
+          [76.5, 34.5],
+          [81.0, 29.0],
+          [89.5, 26.5],
+          [92.0, 23.0],
+          [86.5, 20.5],
+          [80.5, 14.0],
+          [78.5, 11.5],
+          [75.5, 14.5],
+          [73.2, 17.5],
+          [72.5, 21.5],
+          [68.5, 23.5],
+          [66.5, 25.5],
+          [66.5, 31.5],
+          [68.5, 35.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "layer_id": "era_1757_1857",
+        "era_label": "1757–1857 CE: British East India Company Presidencies & Princely/Maratha Spheres",
+        "polity": "EIC Direct Administration c. 1856 (Approx.)",
+        "source_credit": "Approximate — Schwartzberg Historical Atlas (Plate VII.2)",
+        "fill": "#78350F",
+        "opacity": 0.16
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [71.5, 34.0],
+          [77.5, 31.5],
+          [83.5, 27.5],
+          [94.5, 27.5],
+          [92.2, 22.5],
+          [88.5, 21.7],
+          [84.5, 19.0],
+          [80.3, 13.0],
+          [78.0, 8.5],
+          [75.5, 11.5],
+          [73.0, 19.0],
+          [68.5, 23.7],
+          [67.2, 25.0],
+          [70.2, 30.0],
+          [71.5, 34.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "layer_id": "era_1858_1947",
+        "era_label": "1858–1947 CE: British Indian Empire (Provinces & Princely States)",
+        "polity": "British Raj Imperial Extent (Approx.)",
+        "source_credit": "Approximate — Schwartzberg Historical Atlas (Plate VII.3)",
+        "fill": "#78350F",
+        "opacity": 0.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [73.5, 36.8],
+          [78.5, 35.0],
+          [80.5, 30.0],
+          [88.2, 26.8],
+          [95.8, 28.5],
+          [93.2, 22.8],
+          [92.0, 21.0],
+          [88.5, 21.7],
+          [83.0, 17.5],
+          [80.2, 13.0],
+          [77.55, 8.08],
+          [74.5, 14.0],
+          [72.6, 20.5],
+          [68.5, 23.7],
+          [62.0, 25.2],
+          [61.5, 29.8],
+          [68.0, 31.3],
+          [71.0, 34.5],
+          [73.5, 36.8]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "layer_id": "era_1947_2025",
+        "era_label": "1947–2025 CE: Post-Partition Republic of India (Survey of India Official Boundaries)",
+        "polity": "Republic of India — Official Survey of India Boundary",
+        "source_credit": "Official External Boundary — Survey of India",
+        "fill": "#1E3A8A",
+        "opacity": 0.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [74.55, 37.08],
+          [75.15, 36.98],
+          [75.95, 36.68],
+          [76.82, 35.92],
+          [77.65, 35.58],
+          [78.55, 35.72],
+          [79.48, 35.48],
+          [79.92, 34.82],
+          [79.75, 34.12],
+          [79.15, 33.42],
+          [78.85, 32.68],
+          [78.65, 31.95],
+          [79.12, 31.22],
+          [80.22, 30.65],
+          [80.95, 30.22],
+          [80.52, 29.45],
+          [80.15, 28.88],
+          [81.15, 28.18],
+          [82.55, 27.68],
+          [83.92, 27.42],
+          [85.25, 26.82],
+          [86.75, 26.48],
+          [88.08, 26.62],
+          [88.05, 27.32],
+          [88.28, 27.95],
+          [88.88, 27.85],
+          [88.92, 27.15],
+          [89.85, 26.78],
+          [91.15, 26.82],
+          [91.68, 26.95],
+          [91.65, 27.78],
+          [92.65, 28.05],
+          [93.92, 28.92],
+          [95.15, 29.35],
+          [96.22, 29.22],
+          [97.35, 28.22],
+          [97.18, 27.55],
+          [96.32, 27.08],
+          [95.48, 26.82],
+          [95.12, 26.15],
+          [94.75, 25.25],
+          [94.55, 24.15],
+          [93.85, 23.82],
+          [93.35, 22.85],
+          [92.95, 22.02],
+          [92.48, 22.32],
+          [92.25, 23.02],
+          [91.85, 23.15],
+          [91.42, 23.72],
+          [91.88, 24.35],
+          [92.32, 24.92],
+          [91.35, 25.18],
+          [90.12, 25.22],
+          [89.85, 25.95],
+          [89.25, 26.32],
+          [88.55, 26.18],
+          [88.15, 25.45],
+          [88.85, 24.95],
+          [88.45, 24.15],
+          [88.95, 23.18],
+          [89.05, 21.75],
+          [88.18, 21.58],
+          [87.48, 21.55],
+          [86.98, 20.92],
+          [86.88, 20.38],
+          [86.25, 19.82],
+          [85.22, 19.42],
+          [84.42, 18.68],
+          [83.32, 17.68],
+          [82.38, 16.92],
+          [82.12, 16.32],
+          [81.12, 15.82],
+          [80.22, 15.18],
+          [80.12, 14.12],
+          [80.28, 13.08],
+          [79.92, 12.18],
+          [79.82, 11.12],
+          [79.84, 10.28],
+          [79.18, 9.85],
+          [79.12, 9.25],
+          [78.22, 8.75],
+          [77.55, 8.08],
+          [76.95, 8.48],
+          [76.32, 9.52],
+          [75.95, 10.85],
+          [75.32, 11.95],
+          [74.82, 13.08],
+          [74.45, 14.35],
+          [73.82, 15.42],
+          [73.32, 16.82],
+          [72.98, 18.18],
+          [72.82, 19.12],
+          [72.75, 20.42],
+          [72.65, 21.62],
+          [72.22, 21.95],
+          [71.88, 21.02],
+          [70.95, 20.72],
+          [69.92, 21.18],
+          [68.98, 22.25],
+          [69.75, 22.72],
+          [70.32, 22.95],
+          [69.45, 23.18],
+          [68.58, 23.68],
+          [69.42, 24.18],
+          [70.85, 24.62],
+          [70.25, 25.85],
+          [69.52, 26.88],
+          [70.18, 27.62],
+          [71.25, 28.25],
+          [72.65, 29.15],
+          [73.78, 30.12],
+          [74.55, 31.12],
+          [74.82, 31.95],
+          [74.55, 32.55],
+          [73.85, 33.15],
+          [73.65, 34.15],
+          [73.25, 34.85],
+          [72.52, 35.85],
+          [73.12, 36.68],
+          [73.92, 36.98],
+          [74.55, 37.08]
+        ]]
+      }
+    }
+  ]
+}

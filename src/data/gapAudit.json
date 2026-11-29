@@ -1,0 +1,189 @@
+{
+  "audit_items": [
+    {
+      "id": "audit-sindh-711",
+      "era": "early-arab-ghaznavid",
+      "expected_event_name": "Umayyad Conquest of Sindh (Debal & Brahmanabad, 711–712)",
+      "expected_year": "711–712 CE",
+      "matched_event_ids": ["sindh-debal-711"],
+      "notes": "Cross-checked between Al-Baladhuri and Chach Nama (marked partly legendary)."
+    },
+    {
+      "id": "audit-mathura-1018",
+      "era": "early-arab-ghaznavid",
+      "expected_event_name": "Mahmud of Ghazni's Sack of Mathura & Kannauj",
+      "expected_year": "1018 CE",
+      "matched_event_ids": ["mathura-kannauj-1018"],
+      "notes": "Confirmed via Utbi's Kitab-i-Yamini and Al-Biruni."
+    },
+    {
+      "id": "audit-somnath-1026",
+      "era": "early-arab-ghaznavid",
+      "expected_event_name": "Raid on Somnath Temple",
+      "expected_year": "1026 CE",
+      "matched_event_ids": ["somnath-1026"],
+      "notes": "Includes full Historians' Debate panel (Thapar, Wink, Eaton, Jain)."
+    },
+    {
+      "id": "audit-nalanda-1193",
+      "era": "delhi-regional-sultanates",
+      "expected_event_name": "Nalanda, Odantapuri & Vikramshila Destruction",
+      "expected_year": "c. 1193–1202 CE",
+      "matched_event_ids": ["nalanda-odantapuri-1193"],
+      "notes": "Verified through Minhaj-i-Siraj and Dharmasvamin."
+    },
+    {
+      "id": "audit-kashmir-sikandar",
+      "era": "delhi-regional-sultanates",
+      "expected_event_name": "Kashmir Under Sultan Sikandar",
+      "expected_year": "1389–1413 CE",
+      "matched_event_ids": ["kashmir-sikandar-1389"],
+      "notes": "Paired with contextual record of Zain-ul-Abidin's restoration (1420–1470)."
+    },
+    {
+      "id": "audit-timur-1398",
+      "era": "delhi-regional-sultanates",
+      "expected_event_name": "Timur's Invasion & Sack of Delhi",
+      "expected_year": "1398 CE",
+      "matched_event_ids": ["timur-delhi-1398"],
+      "notes": "Verified via Yazdi's Zafarnama and Peter Jackson."
+    },
+    {
+      "id": "audit-goa-inquisition",
+      "era": "portuguese-colonial",
+      "expected_event_name": "Portuguese Temple Demolitions & Goa Inquisition",
+      "expected_year": "1540–1812 CE",
+      "matched_event_ids": ["goa-inquisition-1540"],
+      "notes": "Documented via Archivo Portuguez-Oriental, Dellon, and Priolkar."
+    },
+    {
+      "id": "audit-aurangzeb-1669",
+      "era": "mughal-empire",
+      "expected_event_name": "Kashi Vishwanath & Mathura Keshava Rai Demolitions + Jizya 1679",
+      "expected_year": "1669–1679 CE",
+      "matched_event_ids": ["aurangzeb-kashi-mathura-1669", "aurangzeb-jizya-1679"],
+      "notes": "Paired with contextual record of Akbar's Vrindavan grants and Chittor 1568."
+    },
+    {
+      "id": "audit-bengal-1770",
+      "era": "british-eic",
+      "expected_event_name": "Great Bengal Famine (1770) & Sannyasi-Fakir Suppression",
+      "expected_year": "1769–1800 CE",
+      "matched_event_ids": ["bengal-famine-1770", "sannyasi-fakir-suppression-1770"],
+      "notes": "Tagged 'Indians broadly (Hindus among victims)' for precision."
+    },
+    {
+      "id": "audit-1857-reprisals",
+      "era": "british-eic",
+      "expected_event_name": "1857 Uprising Reprisals, Temple Endowments & Indenture",
+      "expected_year": "1810–1858 CE",
+      "matched_event_ids": ["reprisals-1857", "eic-temple-endowments-1810", "colonial-indenture-1834"],
+      "notes": "Covers fiscal, legal, labor, and military repression under East India Company."
+    },
+    {
+      "id": "audit-crown-famines-1919",
+      "era": "british-crown",
+      "expected_event_name": "1876–78 Famine, Jallianwala Bagh (1919) & Bengal Famine (1943)",
+      "expected_year": "1876–1944 CE",
+      "matched_event_ids": ["great-famine-1876", "jallianwala-bagh-1919", "bengal-famine-1943"],
+      "notes": "Sourced via Famine Commissions, Hunter Report, Mike Davis, Amartya Sen, and Madhusree Mukerjee."
+    },
+    {
+      "id": "audit-malabar-1921",
+      "era": "british-crown",
+      "expected_event_name": "Malabar (Moplah) Rebellion Violence",
+      "expected_year": "1921 CE",
+      "matched_event_ids": ["malabar-1921"],
+      "notes": "Documented via Madras Archives, Ambedkar, Dale, and Panikkar."
+    },
+    {
+      "id": "audit-direct-action-partition",
+      "era": "partition-post-independence",
+      "expected_event_name": "Direct Action Day, Noakhali (1946) & Partition Violence (1947)",
+      "expected_year": "1946–1948 CE",
+      "matched_event_ids": ["direct-action-noakhali-1946", "partition-punjab-sindh-1947"],
+      "notes": "Includes context of reciprocal violence across East/West Punjab and Bihar."
+    },
+    {
+      "id": "audit-1971-bangladesh",
+      "era": "partition-post-independence",
+      "expected_event_name": "1971 Bangladesh War Targeted Atrocities Against Bengali Hindus",
+      "expected_year": "1971 CE",
+      "matched_event_ids": ["bangladesh-1971"],
+      "notes": "Sourced via US Blood Telegram, Hamoodur Rahman Commission, Bass, and Bose."
+    },
+    {
+      "id": "audit-kashmir-1990",
+      "era": "contemporary-period",
+      "expected_event_name": "Kashmiri Pandit Exodus (1990) & Contemporary Pakistan/Bangladesh/Afghanistan Minorities",
+      "expected_year": "1989–2024 CE",
+      "matched_event_ids": ["kashmiri-pandit-exodus-1990", "pakistan-sindh-blasphemy-conversions-1992", "bangladesh-minorities-2001-2024", "afghan-hindu-sikh-exodus-1992"],
+      "notes": "Sourced via NHRC India, HRCP, ASK Bangladesh, and UNAMA."
+    }
+  ],
+  "possible_omissions": [
+    {
+      "id": "omit-malik-kafur-1310",
+      "era": "delhi-regional-sultanates",
+      "region": "tamil_nadu",
+      "title": "Malik Kafur's Southern Campaigns (Dwarasamudra, Chidambaram, Srirangam & Madurai, 1310–1311 CE)",
+      "period": "1310–1311 CE",
+      "reason_flagged": "Tamil Nadu & Karnataka cells in Sultanate era currently marked 'no source found' in sample release; major primary accounts exist.",
+      "candidate_sources": "Amir Khusrau (Khaza'in al-Futuh), Koyil Olugu, Madhuravijayam, Richard Eaton (2000)."
+    },
+    {
+      "id": "omit-talikota-1565",
+      "era": "delhi-regional-sultanates",
+      "region": "karnataka",
+      "title": "Post-Battle Sack of Vijayanagara / Hampi (1565 CE)",
+      "period": "1565 CE",
+      "reason_flagged": "Major Deccan-Karnataka urban destruction and temple desecration event pending full double-source verification entry.",
+      "candidate_sources": "Ferishta, Cesare Federici, Robert Sewell, Richard Eaton & Phillip Wagoner (Power, Memory, Architecture)."
+    },
+    {
+      "id": "omit-tipu-malabar-coorg-1788",
+      "era": "british-eic",
+      "region": "kerala",
+      "title": "Tipu Sultan's Campaigns in Coorg, Malabar, and Mangalore (1784–1790 CE)",
+      "period": "1784–1790 CE",
+      "reason_flagged": "Heavily contested historiographical topic requiring dual entry: forced conversions/temple raids in Malabar & Coorg alongside protective grants to Sringeri Matha.",
+      "candidate_sources": "Kirmani (Nishan-i-Haidari), Tipu's Persian correspondence, Kate Brittlebank, Mohibbul Hasan."
+    },
+    {
+      "id": "omit-kalapahad-odisha-1568",
+      "era": "mughal-empire",
+      "region": "odisha",
+      "title": "Bengal Sultanate (Sulaiman Karrani / Kalapahad) Raid on Puri Jagannath & Konark (1568 CE)",
+      "period": "1568 CE",
+      "reason_flagged": "Odisha region lacks a 16th-century sourced event in the initial 25-event release.",
+      "candidate_sources": "Madala Panji, Akbarnama, Hermann Kulke (Kings and Cults)."
+    },
+    {
+      "id": "omit-east-bengal-1950",
+      "era": "partition-post-independence",
+      "region": "bangladesh_post_1947",
+      "title": "1950 East Bengal (Barisal, Dhaka, Sylhet) Riots & Refugee Wave",
+      "period": "February–March 1950 CE",
+      "reason_flagged": "Triggered the Nehru–Liaquat Pact and displaced over 1 million Bengali Hindus; scheduled for Phase 2 ingestion.",
+      "candidate_sources": "Jogendra Nath Mandal Resignation Letter (Oct 1950), Indian Parliamentary Debates (1950), Joya Chatterji."
+    },
+    {
+      "id": "omit-orissa-famine-1866",
+      "era": "british-crown",
+      "region": "odisha",
+      "title": "Orissa Famine of 1866 (Na'anka Durbhiksha)",
+      "period": "1866 CE",
+      "reason_flagged": "Killed roughly one-third of Odisha's population (~1 million) due to colonial administrative refusal to import rice during monsoon closure.",
+      "candidate_sources": "Report of the Commissioners Appointed to Enquire into the Famine in Bengal and Orissa (1867); Bidyut Mohanty."
+    },
+    {
+      "id": "omit-assam-mughal-1662",
+      "era": "mughal-empire",
+      "region": "assam",
+      "title": "Mir Jumla's Invasion of Assam & Destruction of Temples at Garhgaon (1662–1663 CE)",
+      "period": "1662–1663 CE",
+      "reason_flagged": "Assam region currently has zero filled cells in the matrix; primary chronicles (Fathiyya-i-Ibriyya & Ahom Buranjis) await coding.",
+      "candidate_sources": "Shihabuddin Talish (Fathiyya-i-Ibriyya), Ahom Buranjis, Edward Gait, Jadunath Sarkar."
+    }
+  ]
+}

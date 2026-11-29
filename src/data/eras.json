@@ -1,0 +1,142 @@
+[
+  {
+    "id": "early-arab-ghaznavid",
+    "name": "Early Arab & Ghaznavid Campaigns",
+    "name_hi": "प्रारंभिक अरब एवं गजनवी अभियान",
+    "start_year": 700,
+    "end_year": 1192,
+    "boundary_layer_id": "era_700_1192",
+    "summary": "From the Umayyad conquest of Sindh (711–712 CE) through the Ghaznavid raids across Punjab, the Gangetic plain, and Gujarat, terminating with the Ghurid victories at Tarain.",
+    "summary_hi": "सिंध पर उमय्यद विजय (711–712 ई.) से लेकर पंजाब, गंगा के मैदान और गुजरात में गजनवी अभियानों तथा तराइन के युद्धों तक का कालखंड।",
+    "key_dynamics": [
+      "Umayyad military conquest of Sindh and establishment of dhimmi/jizya frameworks",
+      "Ghaznavid plundering campaigns targeting major urban shrines (Mathura, Kannauj, Somnath)",
+      "Early Hindu Shahi resistance in Gandhara and Punjab",
+      "Contextual intra-regional spoliation documented in Kalhana's Rajatarangini"
+    ]
+  },
+  {
+    "id": "delhi-regional-sultanates",
+    "name": "Delhi & Regional Sultanates",
+    "name_hi": "दिल्ली एवं क्षेत्रीय सल्तनत काल",
+    "start_year": 1192,
+    "end_year": 1526,
+    "boundary_layer_id": "era_1192_1526",
+    "summary": "Expansion of Ghurid and Delhi Sultanate armies across northern India, Bengal, and the Deccan, alongside regional sultanates in Kashmir, Gujarat, and the Deccan, and Timur's 1398 invasion.",
+    "summary_hi": "उत्तर भारत, बंगाल और दक्कन में ग़ोरी तथा दिल्ली सल्तनत का विस्तार, कश्मीर व अन्य क्षेत्रीय सल्तनतें, तथा तैमूर का 1398 का आक्रमण।",
+    "key_dynamics": [
+      "Destruction of Buddhist-Hindu monastic centers in Bihar and Bengal (Nalanda, Odantapuri, Vikramshila)",
+      "Fiscal imposition of jizya and periods of strict orthodox enforcement under Firuz Shah Tughlaq and Sikandar of Kashmir",
+      "Timur's sack of Delhi and mass execution of captives (1398)",
+      "Contextual restorations and patronage under rulers such as Zain-ul-Abidin in Kashmir"
+    ]
+  },
+  {
+    "id": "portuguese-colonial",
+    "name": "Portuguese Colonial Rule & Goa Inquisition",
+    "name_hi": "पुर्तगाली औपनिवेशिक शासन एवं गोवा इन्क्विजिशन",
+    "start_year": 1510,
+    "end_year": 1812,
+    "boundary_layer_id": "era_1526_1707",
+    "summary": "Portuguese Estado da Índia rule along the Konkan and Malabar coasts, characterized by temple demolition decrees (1540–1567), coercive conversion laws, and the formal Goa Inquisition tribunal (1560–1812).",
+    "summary_hi": "कोंकण और मालाबार तट पर पुर्तगाली शासन, मंदिर ध्वंस के आदेश, बलपूर्वक धर्मांतरण और गोवा इन्क्विजिशन न्यायाधिकरण (1560–1812)।",
+    "key_dynamics": [
+      "Systematic demolition of Hindu temples across Tiswadi, Salcete, and Bardez",
+      "Coercive legal disabilities, orphan conversion decrees, and ban on public Hindu rites",
+      "Inquisition trials for crypto-Hinduism and mass exodus to Kanara and Malabar"
+    ]
+  },
+  {
+    "id": "mughal-empire",
+    "name": "Mughal Empire",
+    "name_hi": "मुगल साम्राज्य काल",
+    "start_year": 1526,
+    "end_year": 1707,
+    "boundary_layer_id": "era_1526_1707",
+    "summary": "A complex imperial arc spanning Babur's campaigns, Akbar's abolition of jizya and temple grants alongside military sieges (Chittor 1568), Shah Jahan's selective temple orders, and Aurangzeb's 1669 general temple decree and 1679 reimposition of jizya.",
+    "summary_hi": "बाबर के अभियानों से अकबर के जज़िया उन्मूलन व सैन्य घेराबंदियों, शाहजहाँ के आदेशों और औरंगज़ेब द्वारा मंदिर ध्वंस व 1679 में जज़िया पुनः लागू करने तक का काल।",
+    "key_dynamics": [
+      "Stark policy contrasts between imperial reigns: Akbar's sulh-i-kul grants vs Aurangzeb's 1669 farmans",
+      "Demolition of major North Indian temples (Kashi Vishwanath 1669, Keshava Rai Mathura 1670)",
+      "Reimposition of jizya across imperial provinces in 1679"
+    ]
+  },
+  {
+    "id": "late-mughal-afghan",
+    "name": "Late Mughal Fragmentation & Afghan-Persian Invasions",
+    "name_hi": "उत्तर-मुगल काल एवं अफ़ग़ान-फ़ारसी आक्रमण",
+    "start_year": 1707,
+    "end_year": 1761,
+    "boundary_layer_id": "era_1757_1857",
+    "summary": "Imperial fragmentation marked by Nadir Shah's 1739 massacre in Delhi and Ahmad Shah Abdali's repeated invasions of Punjab, Mathura, Vrindavan, and Panipat, alongside Maratha-regional conflicts.",
+    "summary_hi": "मुगल साम्राज्य के विघटन के दौरान नादिर शाह द्वारा दिल्ली में कत्लेआम (1739) और अहमद शाह अब्दाली के मथुरा, वृंदावन व पंजाब पर आक्रमण।",
+    "key_dynamics": [
+      "Mass urban slaughter during Nadir Shah's occupation of Delhi (1739)",
+      "Targeted sack of pilgrim towns Mathura, Vrindavan, and Gokul by Afghan forces (1757)",
+      "Mass enslavement and displacement along the Punjab–Doab corridor"
+    ]
+  },
+  {
+    "id": "british-eic",
+    "name": "British East India Company Rule",
+    "name_hi": "ब्रिटिश ईस्ट इंडिया कंपनी शासन",
+    "start_year": 1757,
+    "end_year": 1857,
+    "boundary_layer_id": "era_1757_1857",
+    "summary": "Company fiscal extraction and military conquest from Plassey to the 1857 Uprising: policy-exacerbated Bengal Famine (1770), suppression of Sannyasi-Fakir resistance, seizure of temple endowments under Regulation XIX, deindustrialisation, indenture systems, and 1857 reprisals.",
+    "summary_hi": "प्लासी से 1857 तक कंपनी शासन: 1770 का बंगाल अकाल, संन्यासी-फ़कीर विद्रोह का दमन, मंदिर निधियों का अधिग्रहण, गिरमिटिया श्रम और 1857 का प्रतिशोध।",
+    "key_dynamics": [
+      "Extractive revenue maximization during ecological failure (Great Bengal Famine, 1770)",
+      "State control over temple endowments and missionary-influenced legal reforms (Caste Disabilities Removal Act 1850)",
+      "Deindustrialisation of textile centers and institutionalization of indentured labour (1834 onward)",
+      "Indiscriminate military reprisals across the Gangetic plain following the 1857 Uprising"
+    ]
+  },
+  {
+    "id": "british-crown",
+    "name": "British Crown Rule",
+    "name_hi": "ब्रिटिश क्राउन शासन",
+    "start_year": 1858,
+    "end_year": 1947,
+    "boundary_layer_id": "era_1858_1947",
+    "summary": "Direct Crown administration characterized by laissez-faire colonial famine policies (1876–78, 1943), violent suppression of protest (Jallianwala Bagh 1919), communalized electoral frameworks, Malabar rebellion violence (1921), and the 1946–47 communal breakdown.",
+    "summary_hi": "ब्रिटिश राज के अंतर्गत 1876–78 व 1943 के नीति-जनित अकाल, जलियाँवाला बाग़ (1919), मालाबार विद्रोह (1921) और 1946 की सांप्रदायिक हिंसा।",
+    "key_dynamics": [
+      "Export-oriented colonial grain policy and relief restriction during 1876–78 and 1943 famines",
+      "Military massacre of unarmed protesters at Jallianwala Bagh, Amritsar (1919)",
+      "Targeted communal violence against Hindus in Malabar (1921), Calcutta, and Noakhali (1946)",
+      "Separate electorates and administrative divide-and-rule accelerating Partition"
+    ]
+  },
+  {
+    "id": "partition-post-independence",
+    "name": "Partition & Post-Independence South Asia",
+    "name_hi": "विभाजन एवं स्वातंत्र्योत्तर दक्षिण एशिया",
+    "start_year": 1946,
+    "end_year": 1971,
+    "boundary_layer_id": "era_1947_2025",
+    "summary": "Catastrophic Partition violence and forced displacement across Punjab, Sindh, and Bengal (1947), post-Partition pogroms in East Bengal (1950), and the targeted mass killing and exodus of Bengali Hindus during the 1971 Bangladesh Liberation War.",
+    "summary_hi": "1947 के विभाजन की हिंसा व विस्थापन, 1950 के पूर्वी बंगाल दंगे, तथा 1971 के बांग्लादेश मुक्ति संग्राम में बंगाली हिंदुओं का लक्षित उत्पीड़न।",
+    "key_dynamics": [
+      "Mass killings, abductions, and forced migration of millions across the Radcliffe Line (1947)",
+      "Operation Searchlight and systematic targeting of Hindu quarters and refugees in East Pakistan (1971)",
+      "Structural demographic decline of Hindu minorities in West and East Pakistan"
+    ]
+  },
+  {
+    "id": "contemporary-period",
+    "name": "Contemporary Period",
+    "name_hi": "समकालीन कालखंड",
+    "start_year": 1972,
+    "end_year": 2025,
+    "boundary_layer_id": "era_1947_2025",
+    "summary": "Modern state discrimination, militant insurgency, and minority vulnerability: the 1990 exodus of Kashmiri Pandits, post-1992 and 2001/2021 attacks on Hindu communities in Bangladesh, blasphemy-law violence and forced conversions in Sindh/Pakistan, and near-total exodus of Afghan Hindus and Sikhs.",
+    "summary_hi": "1990 में कश्मीरी पंडितों का पलायन, पाकिस्तान में ईशनिंदा कानून व बलपूर्वक धर्मांतरण, बांग्लादेश में अल्पसंख्यक हमले और अफ़ग़ानिस्तान से पलायन।",
+    "key_dynamics": [
+      "Targeted assassinations and mass displacement of Kashmiri Pandits from the Kashmir Valley (1989–1990)",
+      "Mob violence linked to blasphemy accusations and abductions of minor Hindu girls in Sindh, documented by HRCP",
+      "Recurrent attacks on Hindu temples and neighborhoods in Bangladesh during political transitions",
+      "Collapse of historic Hindu and Sikh communities in Kabul, Kandahar, and Jalalabad"
+    ]
+  }
+]

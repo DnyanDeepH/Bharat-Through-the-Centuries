@@ -1,0 +1,1497 @@
+[
+  {
+    "id": "sindh-debal-711",
+    "title": "Umayyad Conquest of Debal and Brahmanabad (Sindh)",
+    "title_hi": "देबल और ब्राह्मणबाद (सिंध) पर उमय्यद विजय",
+    "date_start": 711,
+    "date_end": 712,
+    "date_display": "711–712 CE",
+    "date_uncertainty": "Exact months debated; 711–712 CE corroborated by Al-Baladhuri",
+    "place": "Debal & Brahmanabad, Sindh",
+    "lat": 24.75,
+    "lng": 67.55,
+    "era": "early-arab-ghaznavid",
+    "region": "sindh",
+    "type": ["massacre", "temple_destruction", "enslavement", "jizya_tax"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Umayyad expeditionary army under Muhammad ibn Qasim (ordered by Al-Hajjaj ibn Yusuf)",
+    "perpetrator_category": "arab_ghaznavid",
+    "victims": "Garrison defenders, temple priests, and urban civilians of Debal and Brahmanabad",
+    "casualty_range": {
+      "low": 4000,
+      "high": 16000,
+      "basis": "Al-Baladhuri records a three-day slaughter of fighting men at Debal and capture of temple attendants; Chach Nama cites 6,000–16,000 killed at Brahmanabad, though historians treat the upper figure as rhetorical exaggeration."
+    },
+    "summary": "Following the Umayyad siege of the port of Debal in 711 CE, Muhammad ibn Qasim's army demolished the central temple spire, executed male defenders, enslaved captives, and subsequently imposed jizya across Sindh after defeating Raja Dahir at Aror. Notably, following the Brahmanabad settlement, Hindu and Buddhist subjects were extended dhimmi-like protected status upon paying jizya, allowing several temples to remain standing.",
+    "summary_hi": "711 ई. में देबल बंदरगाह की घेराबंदी के बाद मुहम्मद बिन कासिम की सेना ने प्रमुख मंदिर को ध्वस्त किया, पुरुष रक्षकों का वध किया और बंदियों को दास बनाया। राजा दाहिर की पराजय के बाद सिंध में जज़िया लागू किया गया, हालांकि ब्राह्मणबाद समझौते के बाद कर-भुगतान के बदले कई मंदिरों को सुरक्षित रहने की अनुमति दी गई।",
+    "confidence": "disputed",
+    "primary_sources": [
+      {
+        "source_id": "al-baladhuri",
+        "citation": "Al-Baladhuri, Futuh al-Buldan (c. 869 CE), Section on the Conquest of al-Sind.",
+        "note": "Earliest extant Arabic chronicle; more restrained than later Persian recensions."
+      },
+      {
+        "source_id": "chach-nama",
+        "citation": "Ali Kufi, Chach Nama (1216 CE), trans. Mirza Kalichbeg Fredunbeg.",
+        "note": "Partly legendary retrospective chronicle composed five centuries later; casualty figures must be read cautiously."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "wink-al-hind",
+        "citation": "André Wink, Al-Hind: The Making of the Indo-Islamic World, Vol. 1 (Brill, 1990), pp. 201–209."
+      }
+    ],
+    "debate_note": "Historians emphasize the dual character of the Sindh campaign: violent military conquest and temple destruction at Debal, followed by pragmatic fiscal accommodation (the 'Brahmanabad Settlement') extending protected tax-paying status to non-Muslim subjects.",
+    "historians_positions": [
+      {
+        "historian": "André Wink",
+        "work": "Al-Hind, Vol. 1 (1990)",
+        "position": "Highlights severe initial violence and enslavement at Debal alongside pragmatic fiscal integration of Brahmin revenue administrators."
+      },
+      {
+        "historian": "Manan Ahmed Asif",
+        "work": "A Book of Conquest (2016)",
+        "position": "Argues Chach Nama is a 13th-century political romance rather than a literal 8th-century transcript, requiring cross-checking with Al-Baladhuri."
+      }
+    ],
+    "status": "published",
+    "reviewer": "Editorial Board — Medieval South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "mathura-kannauj-1018",
+    "title": "Ghaznavid Raid on Mathura and Kannauj",
+    "title_hi": "मथुरा और कन्नौज पर गजनवी आक्रमण",
+    "date_start": 1018,
+    "date_end": 1019,
+    "date_display": "December 1018 – January 1019 CE",
+    "date_uncertainty": "Well-dated to winter 1018–1019 CE in contemporary Ghaznavid records",
+    "place": "Mathura & Kannauj, Gangetic Plain",
+    "lat": 27.49,
+    "lng": 77.67,
+    "era": "early-arab-ghaznavid",
+    "region": "gangetic_plain",
+    "type": ["temple_destruction", "massacre", "enslavement"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Ghaznavid raiding army under Sultan Mahmud of Ghazni",
+    "perpetrator_category": "arab_ghaznavid",
+    "victims": "Temple establishments and residents of Mathura, Mahaban, and Kannauj",
+    "casualty_range": {
+      "low": 5000,
+      "high": 50000,
+      "basis": "Utbi reports tens of thousands of captives driven back to Ghazni and wholesale destruction of Mathura's monumental temples; exact civilian mortality is unrecorded and captive counts reflect court panegyric inflation."
+    },
+    "summary": "During his twelfth Indian campaign, Mahmud of Ghazni marched across the Yamuna to Mathura, a major sacred city of Vaishnava worship. Court secretary Al-Utbi recorded Mahmud's astonishment at the monumental stone architecture before ordering the temples stripped of gold and silver images, burned, and razed, followed by the sack of Kannauj and mass enslavement of prisoners.",
+    "summary_hi": "अपने बारहवें भारतीय अभियान के दौरान महमूद गजनवी ने यमुना पार कर वैष्णव तीर्थ मथुरा पर आक्रमण किया। दरबारी इतिहासकार उतबी के अनुसार महमूद ने विशाल प्रस्तर मंदिरों को लुटवाया, आग लगवाई और कन्नौज की लूट के साथ बड़ी संख्या में निवासियों को बंदी बनाया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "utbi-yamini",
+        "citation": "Al-Utbi, Kitab-i-Yamini (c. 1020 CE), account of the Mathura and Kannauj expedition."
+      },
+      {
+        "source_id": "al-biruni",
+        "citation": "Al-Biruni, Kitab Tarikh al-Hind (c. 1030 CE), Vol. 1, p. 22 (Sachau trans.), noting the devastation of northern Hindu centers."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "wink-al-hind",
+        "citation": "André Wink, Al-Hind, Vol. 2: The Slave Kings and the Islamic Conquest (1997), pp. 124–131."
+      }
+    ],
+    "debate_note": "Scholars agree on the extensive material destruction of Mathura and the massive slave haul documented by Al-Utbi and Al-Biruni, while debating the balance between fiscal plunder to fund Central Asian wars and religious iconoclasm.",
+    "status": "published",
+    "reviewer": "Editorial Board — Medieval South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "somnath-1026",
+    "title": "Ghaznavid Raid and Desecration of Somnath Temple",
+    "title_hi": "सोमनाथ मंदिर पर गजनवी आक्रमण एवं विध्वंस",
+    "date_start": 1026,
+    "date_end": 1026,
+    "date_display": "January 1026 CE",
+    "date_uncertainty": "Confirmed to January 1026 CE by Al-Biruni (contemporary)",
+    "place": "Prabhas Patan (Somnath), Gujarat",
+    "lat": 20.888,
+    "lng": 70.401,
+    "era": "early-arab-ghaznavid",
+    "region": "gujarat",
+    "type": ["temple_destruction", "massacre"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Ghaznavid army under Sultan Mahmud of Ghazni",
+    "perpetrator_category": "arab_ghaznavid",
+    "victims": "Temple defenders, Brahmin priests, and residents of Prabhas Patan",
+    "casualty_range": {
+      "low": 5000,
+      "high": 50000,
+      "basis": "Later Persian chronicles (Ibn al-Athir, Ferishta) claim 50,000 defenders killed; modern historians treat 50,000 as a conventional medieval hyperbole while affirming heavy slaughter during the storming of the fortified coastal shrine."
+    },
+    "summary": "Mahmud of Ghazni crossed the Thar Desert to storm the fortified Shaiva shrine of Somnath on the Saurashtra coast. Contemporary scholar Al-Biruni confirms Mahmud ordered the upper part of the stone linga broken and pieces transported to Ghazni, while seizing vast temple wealth. Later chronicles amplified the episode into a foundational trope of medieval Indo-Persian historiography.",
+    "summary_hi": "महमूद गजनवी ने थार मरुस्थल पार कर सौराष्ट्र तट के सुदृढ़ शैव तीर्थ सोमनाथ पर आक्रमण किया। समकालीन विद्वान अल-बरूनी ने पुष्टि की कि महमूद ने शिवलिंग को खंडित करवाया और इसके टुकड़े गजनी ले गया। बाद के इतिहासकारों ने इस घटना का व्यापक विवरण दिया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "al-biruni",
+        "citation": "Al-Biruni, Kitab Tarikh al-Hind (c. 1030 CE), Vol. 2, pp. 102–104 (Sachau trans.)."
+      },
+      {
+        "source_id": "ferishta",
+        "citation": "Ferishta, Tarikh-i-Ferishta (c. 1606 CE); embellished retrospective narrative (flagged for legendary additions)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "thapar-2004",
+        "citation": "Romila Thapar, Somanatha: The Many Voices of a History (Penguin, 2004)."
+      },
+      {
+        "source_id": "eaton-2000",
+        "citation": "Richard M. Eaton, 'Temple Desecration and Indo-Muslim States', Journal of Islamic Studies 11:3 (2000)."
+      }
+    ],
+    "debate_note": "One of the most debated events in South Asian history: the raid and desecration are universally attested, but historians debate its long-term local trauma versus later colonial and nationalist framing.",
+    "historians_positions": [
+      {
+        "historian": "Romila Thapar",
+        "work": "Somanatha: The Many Voices of a History (2004)",
+        "position": "Demonstrates that Turko-Persian accounts grew more dramatic over centuries while Sanskrit inscriptions at Veraval record rapid temple rebuilding and continued Arab merchant ties."
+      },
+      {
+        "historian": "André Wink",
+        "work": "Al-Hind, Vol. 2 (1997)",
+        "position": "Situates the raid within both Ghaznavid fiscal monetization of temple gold and deliberate political-religious prestige seeking from the Abbasid Caliphate."
+      },
+      {
+        "historian": "Meenakshi Jain",
+        "work": "Flight of Deities and Rebirth of Temples (2019)",
+        "position": "Emphasizes that Jaina and Sanskrit literary texts (e.g., Kanhadade Prabandha) and repeated subsequent raids demonstrate genuine regional memory of desecration."
+      }
+    ],
+    "status": "published",
+    "reviewer": "Editorial Board — Medieval South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "kashmir-harsha-contextual-1089",
+    "title": "Contextual Record: Temple Spoliation by King Harsha of Kashmir",
+    "title_hi": "संदर्भात्मक अभिलेख: कश्मीर के राजा हर्ष द्वारा मंदिर लूट",
+    "date_start": 1089,
+    "date_end": 1101,
+    "date_display": "1089–1101 CE",
+    "date_uncertainty": "Well-dated in Kalhana's Rajatarangini (written 1148–49 CE)",
+    "place": "Srinagar & Kashmir Valley",
+    "lat": 34.083,
+    "lng": 74.797,
+    "era": "early-arab-ghaznavid",
+    "region": "kashmir",
+    "type": ["contextual_hindu_ruler", "temple_destruction"],
+    "target_scope": "Contextual historical record",
+    "perpetrator": "King Harsha of the Lohara dynasty (a Hindu ruler) and his special officer, the Devotpatananayaka",
+    "perpetrator_category": "hindu_ruler_contextual",
+    "victims": "Hindu and Buddhist temples across Kashmir (sparing only four major shrines)",
+    "casualty_range": {
+      "low": 0,
+      "high": 500,
+      "basis": "Kalhana documents fiscal expropriation and ritual defilement of temple images rather than mass slaughter of laypeople; casualties were limited to political clashes."
+    },
+    "summary": "Included for historiographical rigor and balance: the Kashmiri Brahmin chronicler Kalhana recorded that the Hindu monarch Harsha (r. 1089–1101), facing fiscal collapse, created an official post titled 'Devotpatananayaka' (Officer for the Uprooting of Gods) to strip and defile temple icons throughout Kashmir—an act Kalhana bitterly denounced by calling Harsha a 'Turushka' (Turk).",
+    "summary_hi": "ऐतिहासिक संतुलन के लिए सम्मिलित: कश्मीरी इतिहासकार कल्हण ने राजतरंगिणी में लिखा कि हिंदू राजा हर्ष (1089–1101) ने राजकोष संकट के कारण 'देवोत्पाटननायक' नामक अधिकारी नियुक्त कर कश्मीर के अनेक मंदिरों की मूर्तियाँ तुड़वाईं और धन लूटा।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "kalhana-rajatarangini",
+        "citation": "Kalhana, Rajatarangini (1148–49 CE), Book VII, verses 1080–1095 (M. A. Stein trans.)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "eaton-2000",
+        "citation": "Richard M. Eaton, 'Temple Desecration and Indo-Muslim States' (2000), citing royal temple looting in pre-Sultanate Indian politics."
+      },
+      {
+        "source_id": "thapar-2004",
+        "citation": "Romila Thapar, Somanatha (2004), discussing Kalhana's condemnation of Harsha's fiscal iconoclasm."
+      }
+    ],
+    "debate_note": "Essential comparative context showing that royal looting of temples for state treasury also occurred under certain Hindu rulers, though Kalhana's fierce outrage proves such acts were regarded as deeply transgressive within Sanskritic norms.",
+    "status": "published",
+    "reviewer": "Editorial Board — Comparative Historiography Desk",
+    "last_updated": "2025-02-14",
+    "is_contextual": true
+  },
+  {
+    "id": "nalanda-odantapuri-1193",
+    "title": "Ghurid Raids on Odantapuri, Nalanda, and Vikramshila Monastic Centers",
+    "title_hi": "ओदंतपुरी, नालंदा और विक्रमशिला महाविहारों पर ग़ोरी आक्रमण",
+    "date_start": 1193,
+    "date_end": 1202,
+    "date_display": "c. 1193–1202 CE",
+    "date_uncertainty": "Exact year of Bakhtiyar Khalji's Bihar raids debated between 1193 and 1200 CE",
+    "place": "Bihar Sharif (Odantapuri), Nalanda & Bhagalpur (Vikramshila), Gangetic Plain",
+    "lat": 25.136,
+    "lng": 85.443,
+    "era": "delhi-regional-sultanates",
+    "region": "gangetic_plain",
+    "type": ["massacre", "temple_destruction"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "Ghurid cavalry force under Ikhtiyar al-Din Muhammad Bakhtiyar Khalji",
+    "perpetrator_category": "sultanate",
+    "victims": "Buddhist and Brahmanical scholars, monks, and students at the Bihar mahaviharas",
+    "casualty_range": {
+      "low": 1000,
+      "high": 10000,
+      "basis": "Minhaj-i-Siraj states 'most of the inhabitants were shaven-headed Brahmans [monks] and they were all slain' at the Bihar fort-monastery; Tibetan monk Dharmasvamin (1234 CE) found Nalanda largely ruined with only ~70 monks remaining."
+    },
+    "summary": "Ikhtiyar al-Din Bakhtiyar Khalji raided the fortified monastic complexes of Bihar (primarily Odantapuri, with Vikramshila and Nalanda severely damaged in the same wave). Minhaj-i-Siraj's Tabaqat-i-Nasiri describes the killing of resident scholars and the discovery of vast manuscript libraries that none among the captors could read. Tibetan pilgrim Dharmasvamin confirmed Nalanda's devastated state in 1234 CE.",
+    "summary_hi": "बख्तियार ख़िलजी की सेना ने बिहार के प्रमुख विहारों (ओदंतपुरी, विक्रमशिला और नालंदा) पर आक्रमण किया। मिन्हाज-ए-सिराज की तबक़ात-ए-नासिरी और 1234 ई. में आए तिब्बती यात्री धर्मस्वामिन के वृत्तांत विद्वानों की हत्या और पुस्तकालयों के विनाश की पुष्टि करते हैं।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "minhaj-tabaqat",
+        "citation": "Minhaj-i-Siraj Juzjani, Tabaqat-i-Nasiri (1260 CE), trans. H. G. Raverty, Vol. 1, pp. 551–552."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "wink-al-hind",
+        "citation": "André Wink, Al-Hind, Vol. 2 (1997), pp. 147–148, 348–350."
+      },
+      {
+        "source_id": "jackson-1999",
+        "citation": "Peter Jackson, The Delhi Sultanate (Cambridge University Press, 1999), pp. 19–22."
+      }
+    ],
+    "debate_note": "Historians agree on Bakhtiyar Khalji's violent sack of Odantapuri and severe disruption of Bihar's monastic networks, while noting that Dharmasvamin's 1234 account shows Nalanda retained a small surviving scholarly community for several decades before final abandonment.",
+    "status": "published",
+    "reviewer": "Editorial Board — Medieval South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "firuz-tughlaq-jizya-1360",
+    "title": "Firuz Shah Tughlaq's Jizya Extension to Brahmins and Temple Demolitions",
+    "title_hi": "फिरोज़ शाह तुगलक द्वारा ब्राह्मणों पर जज़िया एवं मंदिर ध्वंस",
+    "date_start": 1360,
+    "date_end": 1376,
+    "date_display": "1360–1376 CE",
+    "date_uncertainty": "Well-dated across Firuz Shah's reign (1351–1388 CE)",
+    "place": "Delhi, Puri (Odisha) & Nagarkot (Kangra)",
+    "lat": 28.613,
+    "lng": 77.209,
+    "era": "delhi-regional-sultanates",
+    "region": "gangetic_plain",
+    "type": ["jizya_tax", "temple_destruction", "state_discrimination"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Delhi Sultanate administration under Sultan Firuz Shah Tughlaq",
+    "perpetrator_category": "sultanate",
+    "victims": "Brahmins of Delhi (previously exempt from jizya) and targeted shrines in Puri and Delhi environs",
+    "casualty_range": {
+      "low": 100,
+      "high": 2000,
+      "basis": "Primary impact was fiscal coercion, public execution of a Brahmin accused of preaching to Muslims in Delhi, and destruction of newly constructed temples; mass battle casualties were lower than during invasion campaigns."
+    },
+    "summary": "Breaking with earlier Delhi Sultans who had exempted Brahmins from the poll tax, Firuz Shah Tughlaq extended jizya to Brahmins in Delhi; when Brahmins staged a hunger strike outside his palace, other Hindu guilds stepped in to pay their assessment. In his own Futuhat-i-Firuz Shahi, the Sultan records demolishing new temples in Malwa, Gohana, and Delhi's suburbs and attacking the Jagannath complex during his 1360–61 Odisha campaign.",
+    "summary_hi": "पूर्ववर्ती सुल्तानों की नीति से हटकर फिरोज़ शाह तुगलक ने दिल्ली के ब्राह्मणों पर भी जज़िया कर लागू किया और अपनी आत्मकथा फुतुहात-ए-फिरोज़शाही में गोहाना व दिल्ली के आसपास नवनिर्मित मंदिरों को गिराने तथा उड़ीसा अभियान में जगन्नाथ परिसर पर हमले का उल्लेख किया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "barani-afif",
+        "citation": "Shams-i-Siraj Afif, Tarikh-i-Firuz Shahi (c. 1399 CE), pp. 382–384; Firuz Shah Tughlaq, Futuhat-i-Firuz Shahi."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "jackson-1999",
+        "citation": "Peter Jackson, The Delhi Sultanate (Cambridge University Press, 1999), pp. 285–290."
+      }
+    ],
+    "debate_note": "Peter Jackson notes that Firuz Shah's ostentatious orthodoxy was closely tied to securing legitimacy from the ulema after a contested succession, even while he simultaneously patronized Sanskrit-to-Persian translations.",
+    "status": "published",
+    "reviewer": "Editorial Board — Medieval South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "kashmir-sikandar-1389",
+    "title": "Iconoclastic Campaign and Exodus Under Sultan Sikandar of Kashmir",
+    "title_hi": "कश्मीर के सुल्तान सिकंदर के काल में मंदिर ध्वंस एवं पलायन",
+    "date_start": 1389,
+    "date_end": 1413,
+    "date_display": "1389–1413 CE",
+    "date_uncertainty": "Spans the later half of Sikandar's reign (1389–1413 CE)",
+    "place": "Martand, Bijbehara & Srinagar, Kashmir",
+    "lat": 33.746,
+    "lng": 75.22,
+    "era": "delhi-regional-sultanates",
+    "region": "kashmir",
+    "type": ["temple_destruction", "forced_conversion", "jizya_tax", "exodus"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Kashmir Sultanate under Sultan Sikandar Shah Miri and his minister Suhabhatta (Saif-ud-Din)",
+    "perpetrator_category": "sultanate",
+    "victims": "Kashmiri Hindu population and major temples including Martand Sun Temple, Vijeshvara, and Chakradhara",
+    "casualty_range": {
+      "low": 500,
+      "high": 10000,
+      "basis": "Jonaraja emphasizes systematic temple destruction, imposition of jizya, prohibition of Hindu rites, forced conversions, and mass flight of Brahmin families out of the valley rather than quantifiable battlefield slaughter."
+    },
+    "summary": "Under the influence of incoming Kubrawi preachers and his converted minister Suhabhatta, Sultan Sikandar Shah Miri ordered the destruction of major stone temples across the Kashmir Valley—including the Sun Temple at Martand—banned public Hindu festivals, imposed jizya, and pressured Kashmiri Brahmins to convert or flee across the mountain passes.",
+    "summary_hi": "सुल्तान सिकंदर शाह मीरी और उसके मंत्री सुहभट्ट के शासनकाल में मार्तंड सूर्य मंदिर सहित कश्मीर घाटी के अनेक प्राचीन मंदिरों को ध्वस्त किया गया, जज़िया लगाया गया और कश्मीरी हिंदुओं को धर्मांतरण अथवा घाटी से पलायन के लिए विवश किया गया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "jonaraja-rajatarangini",
+        "citation": "Jonaraja, Dvitiya Rajatarangini (c. 1459 CE), verses 590–665 (J. C. Dutt / Walter Slaje trans.)."
+      },
+      {
+        "source_id": "ferishta",
+        "citation": "Ferishta, Tarikh-i-Ferishta (c. 1606 CE), Kashmir section."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "eaton-2000",
+        "citation": "Richard M. Eaton, 'Temple Desecration and Indo-Muslim States' (2000); corroborated by Mohibbul Hasan, Kashmir under the Sultans (1959)."
+      }
+    ],
+    "debate_note": "Contemporary Sanskrit (Jonaraja) and later Persian chronicles independently corroborate Sikandar's severe persecution; historians note Jonaraja's account is especially credible because Jonaraja served and praised Sikandar's tolerant son Zain-ul-Abidin.",
+    "status": "published",
+    "reviewer": "Editorial Board — Medieval South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "timur-delhi-1398",
+    "title": "Timur's Invasion of Punjab and Mass Sack of Delhi",
+    "title_hi": "तैमूर का पंजाब आक्रमण एवं दिल्ली का महाविध्वंस",
+    "date_start": 1398,
+    "date_end": 1399,
+    "date_display": "October 1398 – January 1399 CE",
+    "date_uncertainty": "Exact campaign itinerary dated in Zafarnama",
+    "place": "Bhatner, Loni & Delhi, Gangetic Plain",
+    "lat": 28.65,
+    "lng": 77.23,
+    "era": "delhi-regional-sultanates",
+    "region": "gangetic_plain",
+    "type": ["massacre", "enslavement", "temple_destruction"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "Timurid imperial army under Amir Timur",
+    "perpetrator_category": "afghan_persian",
+    "victims": "Hindu captives executed before Delhi and both Hindu and Muslim civilians during the sack of Delhi",
+    "casualty_range": {
+      "low": 50000,
+      "high": 150000,
+      "basis": "Yazdi's Zafarnama claims up to 100,000 Hindu prisoners executed before the Battle of Delhi plus mass urban slaughter across Bhatner, Delhi, and Haridwar; modern historians treat 100,000 as inflated while confirming one of the deadliest urban massacres in medieval South Asia."
+    },
+    "summary": "Invading northern India in 1398 CE, Timur's forces massacred garrisons at Bhatner and Loni, executed tens of thousands of captured Hindu prisoners prior to engaging Sultan Mahmud Tughlaq outside Delhi, and then subjected Delhi itself to a multi-day sack that devastated both Hindu and Muslim quarters and deported thousands of artisans as slaves to Samarkand.",
+    "summary_hi": "1398 ई. के आक्रमण में तैमूर की सेना ने भटनेर व लोनी में कत्लेआम किया, दिल्ली युद्ध से पूर्व बड़ी संख्या में हिंदू बंदियों का वध किया और तत्पश्चात दिल्ली की कई दिनों तक लूट व नरसंहार किया, जिसमें हिंदू और मुस्लिम दोनों नागरिक मारे गए।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "yazdi-zafarnama",
+        "citation": "Sharaf ad-Din Ali Yazdi, Zafarnama (c. 1425 CE), Book IV, Indian campaign."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "jackson-1999",
+        "citation": "Peter Jackson, The Delhi Sultanate (Cambridge University Press, 1999), pp. 311–314."
+      }
+    ],
+    "debate_note": "Historians distinguish between Timur's targeted execution of Hindu captives at Loni/Jahan-Numa and the indiscriminate sack of Delhi's mixed Hindu-Muslim civilian population, which collapsed the Tughlaq state for decades.",
+    "status": "published",
+    "reviewer": "Editorial Board — Medieval South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "kashmir-zain-ul-abidin-contextual-1420",
+    "title": "Contextual Record: Sultan Zain-ul-Abidin's Abolition of Jizya & Temple Restorations",
+    "title_hi": "संदर्भात्मक अभिलेख: सुल्तान ज़ैन-उल-आबिदीन द्वारा जज़िया समाप्ति एवं मंदिर पुनर्निर्माण",
+    "date_start": 1420,
+    "date_end": 1470,
+    "date_display": "1420–1470 CE",
+    "date_uncertainty": "Well-dated reign (1420–1470 CE)",
+    "place": "Srinagar, Kashmir",
+    "lat": 34.12,
+    "lng": 74.83,
+    "era": "delhi-regional-sultanates",
+    "region": "kashmir",
+    "type": ["contextual_protection"],
+    "target_scope": "Contextual historical record",
+    "perpetrator": "Sultan Zain-ul-Abidin (Budshah) of Kashmir — protective state policy",
+    "perpetrator_category": "sultanate",
+    "victims": "Returning Kashmiri Pandit exiles and reconstructed Hindu shrines (beneficiaries)",
+    "casualty_range": {
+      "low": 0,
+      "high": 0,
+      "basis": "Documented protective and restorative state policy; no persecution casualties."
+    },
+    "summary": "Included for historical balance: immediately following the persecutions of Sultan Sikandar and Ali Shah, Sultan Zain-ul-Abidin ('Budshah', r. 1420–1470) recalled exiled Kashmiri Brahmins, abolished jizya, outlawed forced conversion, funded reconstruction of damaged temples, and commissioned Persian translations of the Mahabharata and Rajatarangini.",
+    "summary_hi": "ऐतिहासिक संतुलन के लिए सम्मिलित: सुल्तान सिकंदर के उत्पीड़न के विपरीत, उसके पुत्र सुल्तान ज़ैन-उल-आबिदीन (1420–1470) ने निर्वासित कश्मीरी पंडितों को वापस बुलाया, जज़िया समाप्त किया, क्षतिग्रस्त मंदिरों का पुनर्निर्माण कराया और महाभारत का फ़ारसी अनुवाद करवाया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "jonaraja-rajatarangini",
+        "citation": "Jonaraja, Dvitiya Rajatarangini (c. 1459 CE), verses 750–920."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "lorenzen-talbot-habib",
+        "citation": "Mohibbul Hasan, Kashmir under the Sultans (1959); discussed in Richard Eaton and Irfan Habib's regional studies."
+      }
+    ],
+    "debate_note": "Demonstrates that medieval Indo-Islamic rulers did not follow a single uniform religious policy; individual rulers' ideological choices and political coalitions produced dramatically different outcomes.",
+    "status": "published",
+    "reviewer": "Editorial Board — Comparative Historiography Desk",
+    "last_updated": "2025-02-14",
+    "is_contextual": true
+  },
+  {
+    "id": "goa-inquisition-1540",
+    "title": "Portuguese Temple Demolitions and the Goa Inquisition",
+    "title_hi": "पुर्तगाली मंदिर ध्वंस एवं गोवा इन्क्विजिशन",
+    "date_start": 1540,
+    "date_end": 1812,
+    "date_display": "1540–1812 CE (Inquisition formal tribunal 1560–1812)",
+    "date_uncertainty": "Exact viceregal decree dates and Inquisition auto-da-fé ledgers preserved",
+    "place": "Old Goa, Salcete & Bardez, Goa",
+    "lat": 15.501,
+    "lng": 73.912,
+    "era": "portuguese-colonial",
+    "region": "goa",
+    "type": ["temple_destruction", "forced_conversion", "state_discrimination", "exodus"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Portuguese Estado da Índia Crown authorities and the Holy Office of the Goa Inquisition",
+    "perpetrator_category": "portuguese_colonial",
+    "victims": "Goan Hindus, New Christian converts prosecuted for retaining Hindu customs, and Jewish/Muslim minorities",
+    "casualty_range": {
+      "low": 100,
+      "high": 1500,
+      "basis": "Partial surviving auto-da-fé records (1560–1774) document 16,172+ trials, with at least 57–121 burned alive in person and hundreds dead in prison/torture; main archival ledgers were burned after 1812, while tens of thousands fled with deities to Ponda and Kanara."
+    },
+    "summary": "Beginning with Viceroy decrees in 1540–1567, Portuguese authorities demolished hundreds of Hindu temples across Tiswadi, Salcete, and Bardez, banned public Hindu rituals and marriage rites, enacted laws seizing Hindu orphans for baptism, and established the Goa Inquisition (1560–1812). Thousands of Goan Hindus migrated into neighboring Maratha and Kanara territories carrying temple deities such as Shantadurga and Mangesh.",
+    "summary_hi": "1540–1567 के पुर्तगाली राजकीय आदेशों द्वारा तिसवाड़ी, साल्सेट और बार्देज़ के सैकड़ों मंदिर ध्वस्त किए गए, हिंदू अनुष्ठानों पर प्रतिबंध लगा और 1560–1812 तक गोवा इन्क्विजिशन चला। हजारों गोवावासियों ने अपने देवताओं सहित पड़ोसी क्षेत्रों में पलायन किया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "portuguese-goa-archives",
+        "citation": "Archivo Portuguez-Oriental (ed. Cunha Rivara); Charles Dellon, Relation de l'Inquisition de Goa (1687)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "priolkar-1961",
+        "citation": "A. K. Priolkar, The Goa Inquisition (Bombay University Press, 1961); corroborated by C. R. Boxer and Rowena Robinson."
+      }
+    ],
+    "debate_note": "Well-documented in Portuguese state archives; historians note the Inquisition formally had jurisdiction over baptized Christians (prosecuting crypto-Hinduism), while parallel Crown decrees directly targeted unbaptized Hindus with temple demolition, property confiscation, and banishment.",
+    "status": "published",
+    "reviewer": "Editorial Board — Early Modern Colonial Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "chittor-siege-1568",
+    "title": "Mughal Siege and Post-Capture Massacre at Chittorgarh",
+    "title_hi": "चित्तौड़गढ़ की मुगल घेराबंदी एवं नरसंहार",
+    "date_start": 1568,
+    "date_end": 1568,
+    "date_display": "February 1568 CE",
+    "date_uncertainty": "Exact date confirmed: 24 February 1568 CE",
+    "place": "Chittorgarh, Rajputana",
+    "lat": 24.888,
+    "lng": 74.645,
+    "era": "mughal-empire",
+    "region": "rajputana",
+    "type": ["massacre", "enslavement"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Mughal imperial army under Emperor Akbar",
+    "perpetrator_category": "mughal",
+    "victims": "Rajput defenders and rural peasant refugees sheltered inside Chittorgarh fort",
+    "casualty_range": {
+      "low": 20000,
+      "high": 30000,
+      "basis": "Abul Fazl's Akbarnama records ~8,000 Rajput warriors killed in battle and ~30,000 non-combatant peasants inside the fort ordered slain in the general massacre (qatl-i-amm)."
+    },
+    "summary": "Following a four-month siege of Mewar's hill fortress of Chittorgarh, Emperor Akbar ordered a general massacre after the breach of the walls. Official court historian Abul Fazl recorded that approximately 30,000 peasants who had assisted the defense were killed and others enslaved, while Akbar issued a victory fathnama framed in traditional ghazi rhetoric—contrasting starkly with his later conciliatory policies.",
+    "summary_hi": "मेवाड़ के चित्तौड़गढ़ दुर्ग की चार माह की घेराबंदी के बाद सम्राट अकबर ने दुर्ग पतन पर कत्ल-ए-आम का आदेश दिया। अबुल फ़ज़ल के अकबरनामा के अनुसार युद्ध में राजपूत योद्धाओं के अतिरिक्त दुर्ग में शरण लिए लगभग 30,000 कृषकों का वध किया गया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "akbarnama",
+        "citation": "Abul Fazl, Akbarnama (c. 1590 CE), Vol. II, pp. 475–477 (Beveridge trans.); Akbar's Fathnama-i-Chittor (1568)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "lorenzen-talbot-habib",
+        "citation": "Irfan Habib, Akbar and His India (Oxford University Press, 1997); Satish Chandra, Medieval India."
+      }
+    ],
+    "debate_note": "Historians emphasize Chittor (1568) as proof that even Akbar—later celebrated for sulh-i-kul—used extreme military terror and jihadist victory rhetoric to crush defiant Rajput kingdoms early in his reign.",
+    "status": "published",
+    "reviewer": "Editorial Board — Mughal Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "akbar-vrindavan-grants-contextual-1564",
+    "title": "Contextual Record: Akbar's Abolition of Jizya & Vrindavan Temple Grants",
+    "title_hi": "संदर्भात्मक अभिलेख: अकबर द्वारा जज़िया उन्मूलन एवं वृंदावन मंदिर अनुदान",
+    "date_start": 1564,
+    "date_end": 1598,
+    "date_display": "1564–1598 CE",
+    "date_uncertainty": "Farmans and Akbarnama dates preserved in archival originals",
+    "place": "Mathura & Vrindavan, Gangetic Plain",
+    "lat": 27.58,
+    "lng": 77.7,
+    "era": "mughal-empire",
+    "region": "gangetic_plain",
+    "type": ["contextual_protection"],
+    "target_scope": "Contextual historical record",
+    "perpetrator": "Mughal Imperial Chancery under Emperor Akbar — protective state policy",
+    "perpetrator_category": "mughal",
+    "victims": "Vaishnava temples (Govindadeva, Madan Mohan, Gopinath) and Hindu pilgrims (beneficiaries)",
+    "casualty_range": {
+      "low": 0,
+      "high": 0,
+      "basis": "Archival tax-free land grants (madad-i-maash) and abolition of pilgrim tax (1563) and jizya (1564)."
+    },
+    "summary": "Included for historical context: Mughal imperial farmans preserved in Vrindavan and Jaipur archives confirm Emperor Akbar abolished the pilgrim tax (1563) and jizya (1564), banned forcible conversion of war prisoners, and granted revenue-free land endowments to 35 temples in the Mathura–Vrindavan region.",
+    "summary_hi": "ऐतिहासिक संदर्भ हेतु सम्मिलित: वृंदावन व जयपुर अभिलेखागार के राजकीय फरमान पुष्टि करते हैं कि अकबर ने तीर्थयात्रा कर (1563) और जज़िया (1564) समाप्त किया तथा मथुरा–वृंदावन के 35 मंदिरों को कर-मुक्त भूमि अनुदान प्रदान किए।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "akbarnama",
+        "citation": "Abul Fazl, Akbarnama, Vol. II; Vrindavan Imperial Farmans (1565–1598), ed. Tarapada Mukherjee & Irfan Habib."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "lorenzen-talbot-habib",
+        "citation": "Irfan Habib & Tarapada Mukherjee, 'Akbar and the Temples of Mathura and its Environs', PIHC (1987)."
+      }
+    ],
+    "debate_note": "Provides vital contrast within the Mughal dynasty itself—showing how imperial religious policy shifted dramatically between Akbar's institutional pluralism and Aurangzeb's orthodox turn a century later.",
+    "status": "published",
+    "reviewer": "Editorial Board — Comparative Historiography Desk",
+    "last_updated": "2025-02-14",
+    "is_contextual": true
+  },
+  {
+    "id": "aurangzeb-kashi-mathura-1669",
+    "title": "Aurangzeb's Demolitions of Kashi Vishwanath (Banaras) and Keshava Rai (Mathura)",
+    "title_hi": "औरंगज़ेब द्वारा काशी विश्वनाथ (बनारस) और केशवराय (मथुरा) मंदिरों का ध्वंस",
+    "date_start": 1669,
+    "date_end": 1670,
+    "date_display": "April 1669 – January 1670 CE",
+    "date_uncertainty": "Exact dates recorded in imperial akhbarat compiled in Maasir-i-Alamgiri",
+    "place": "Varanasi (Banaras) & Mathura, Gangetic Plain",
+    "lat": 25.311,
+    "lng": 83.011,
+    "era": "mughal-empire",
+    "region": "gangetic_plain",
+    "type": ["temple_destruction", "state_discrimination"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Mughal Imperial administration under Emperor Aurangzeb Alamgir",
+    "perpetrator_category": "mughal",
+    "victims": "Major Hindu sacred complexes at Banaras (Vishwanath) and Mathura (Keshava Rai) and local worshippers",
+    "casualty_range": {
+      "low": 0,
+      "high": 1000,
+      "basis": "Official records document state-ordered architectural demolition and mosque construction on the temple sites rather than mass civilian slaughter; localized clashes occurred during the Jat uprising in the Mathura region."
+    },
+    "summary": "On 9 April 1669, Aurangzeb issued an imperial order to provincial governors to demolish Hindu schools and temples where heterodox teachings were reported. Official Mughal records in Maasir-i-Alamgiri confirm the demolition of the Vishwanath Temple in Banaras (September 1669) and the grand Keshava Rai Temple built by Bir Singh Deo Bundela in Mathura (January 1670), with mosques erected on both sites.",
+    "summary_hi": "9 अप्रैल 1669 के राजकीय आदेश के बाद आधिकारिक मुगल वृत्तांत मआसिर-ए-आलमगीरी के अनुसार सितंबर 1669 में बनारस के काशी विश्वनाथ मंदिर और जनवरी 1670 में मथुरा के भव्य केशवराय मंदिर को ध्वस्त कर उन स्थलों पर मस्जिदें बनाई गईं।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "maasir-i-alamgiri",
+        "citation": "Saqi Mustad Khan, Maasir-i-Alamgiri (1710 CE), trans. Jadunath Sarkar, pp. 51–55, 60–61."
+      },
+      {
+        "source_id": "bernier-manucci",
+        "citation": "Niccolao Manucci, Storia do Mogor (c. 1705 CE), Vol. II, corroborating the Mathura and Banaras demolitions."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "eaton-2000",
+        "citation": "Richard M. Eaton, 'Temple Desecration and Indo-Muslim States' (2000), cataloging both events."
+      },
+      {
+        "source_id": "sarkar-truschke-jain",
+        "citation": "Jadunath Sarkar, History of Aurangzib, Vol. 3; Audrey Truschke, Aurangzeb (2017); Meenakshi Jain, Flight of Deities (2019)."
+      }
+    ],
+    "debate_note": "The factual occurrence of both demolitions is undisputed; historians sharply debate Aurangzeb's primary motives—orthodox religious zeal versus punitive political retaliation against rebellious regional patrons (Bundelas, Jats, and Banaras factions).",
+    "historians_positions": [
+      {
+        "historian": "Jadunath Sarkar & Meenakshi Jain",
+        "work": "History of Aurangzib (1916); Flight of Deities (2019)",
+        "position": "View the 1669 general order, Kashi/Mathura demolitions, and 1679 jizya reimposition as a coherent orthodox religious policy aimed at asserting Islamic supremacy."
+      },
+      {
+        "historian": "Richard Eaton & Audrey Truschke",
+        "work": "Temple Desecration (2000); Aurangzeb (2017)",
+        "position": "Argue Aurangzeb selectively destroyed temples linked to political rebels while issuing protective farmans (e.g., Benares 1659, Umananda Guwahati) to loyal temples."
+      }
+    ],
+    "status": "published",
+    "reviewer": "Editorial Board — Mughal Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "aurangzeb-jizya-1679",
+    "title": "Reimposition of Jizya Poll Tax Across the Mughal Empire",
+    "title_hi": "मुगल साम्राज्य में जज़िया कर की पुनः स्थापना",
+    "date_start": 1679,
+    "date_end": 1707,
+    "date_display": "April 1679 – 1707 CE",
+    "date_uncertainty": "Exact proclamation date recorded: 2 April 1679 CE",
+    "place": "Delhi, Rajputana & Imperial Provinces",
+    "lat": 28.656,
+    "lng": 77.241,
+    "era": "mughal-empire",
+    "region": "rajputana",
+    "type": ["jizya_tax", "state_discrimination"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Mughal Imperial Treasury under Emperor Aurangzeb",
+    "perpetrator_category": "mughal",
+    "victims": "Non-Muslim (predominantly Hindu) urban artisans, merchants, and peasants across Mughal subahs",
+    "casualty_range": {
+      "low": 10,
+      "high": 200,
+      "basis": "Fiscal and legal discrimination affecting millions of taxpayers; Niccolao Manucci and Khafi Khan record deaths during the elephant dispersal of protesting Delhi citizens outside the Red Fort."
+    },
+    "summary": "Over a century after Akbar's abolition, Aurangzeb reimposed the discriminatory jizya poll tax on non-Muslim subjects in April 1679, creating a dedicated class of tax collectors (amins) and sparking massive protests in Delhi as well as an eloquent written remonstrance attributed to Shivaji and Rajput rulers.",
+    "summary_hi": "अकबर द्वारा समाप्ति के एक शताब्दी बाद अप्रैल 1679 में औरंगज़ेब ने गैर-मुस्लिम प्रजा पर जज़िया कर पुनः लागू किया। दिल्ली में नागरिकों के विरोध प्रदर्शनों को दबाया गया और राजपूत व मराठा शासकों ने इसका कड़ा विरोध किया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "maasir-i-alamgiri",
+        "citation": "Saqi Mustad Khan, Maasir-i-Alamgiri (1710 CE), p. 108."
+      },
+      {
+        "source_id": "bernier-manucci",
+        "citation": "Niccolao Manucci, Storia do Mogor, Vol. II, detailing collection abuses and Delhi protests."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "sarkar-truschke-jain",
+        "citation": "Satish Chandra, 'Jizyah and the State in India during the 17th Century', JESHO (1969); Jadunath Sarkar, Vol. 3."
+      }
+    ],
+    "debate_note": "Satish Chandra links the 1679 reimposition to both deepening fiscal crisis during the Deccan wars and Aurangzeb's desire to rally orthodox Muslim opinion during the Rathore–Sisodia Rajput conflict.",
+    "status": "published",
+    "reviewer": "Editorial Board — Mughal Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "nadir-shah-delhi-1739",
+    "title": "Nadir Shah's Qatl-e-Aam (Massacre) in Delhi",
+    "title_hi": "नादिर शाह द्वारा दिल्ली में कत्ल-ए-आम",
+    "date_start": 1739,
+    "date_end": 1739,
+    "date_display": "22 March 1739 CE",
+    "date_uncertainty": "Exact date universally corroborated in Mughal, Persian, and Dutch East India records",
+    "place": "Chandni Chowk & Shahjahanabad (Delhi)",
+    "lat": 28.656,
+    "lng": 77.23,
+    "era": "late-mughal-afghan",
+    "region": "gangetic_plain",
+    "type": ["massacre", "enslavement"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "Afsharid Persian invading army under Nadir Shah",
+    "perpetrator_category": "afghan_persian",
+    "victims": "Unarmed Hindu and Muslim residents of Chandni Chowk, Dariba, and Paharganj in Delhi",
+    "casualty_range": {
+      "low": 20000,
+      "high": 30000,
+      "basis": "Contemporary eyewitnesses (Anand Ram Mukhlis, Mirza Mahdi, Dutch VOC factor) estimate 20,000–30,000 civilians killed within six hours on 22 March 1739."
+    },
+    "summary": "Following an uprising by Delhi residents that killed several hundred Persian soldiers, Nadir Shah seated himself at the Sunehri Masjid in Chandni Chowk and ordered a six-hour general massacre across surrounding commercial wards. Thousands of unarmed Hindu and Muslim merchants and families were slaughtered, and the Peacock Throne and immense wealth were carried off to Iran.",
+    "summary_hi": "दिल्ली के नागरिकों और फ़ारसी सैनिकों के बीच झड़प के बाद 22 मार्च 1739 को नादिर शाह ने चाँदनी चौक की सुनहरी मस्जिद में बैठकर छह घंटे के कत्ल-ए-आम का आदेश दिया, जिसमें 20,000 से 30,000 निहत्थे हिंदू व मुस्लिम नागरिक मारे गए।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "elliot-dowson",
+        "citation": "Anand Ram Mukhlis, Tazkira (1739–48), trans. in Elliot & Dowson Vol. VIII; corroborated by Persian chronicle Tarikh-i-Jahangusha-i-Nadiri."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "sarkar-truschke-jain",
+        "citation": "Jadunath Sarkar, Nadir Shah in India (1925); Michael Axworthy, The Sword of Persia (2006)."
+      }
+    ],
+    "debate_note": "Strictly categorized as indiscriminate imperial conquest violence affecting Delhi's mixed Hindu and Muslim civilian population equally.",
+    "status": "published",
+    "reviewer": "Editorial Board — 18th Century Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "abdali-mathura-vrindavan-1757",
+    "title": "Ahmad Shah Abdali's Sack of Mathura, Vrindavan, and Gokul",
+    "title_hi": "अहमद शाह अब्दाली द्वारा मथुरा, वृंदावन और गोकुल का विध्वंस",
+    "date_start": 1757,
+    "date_end": 1757,
+    "date_display": "February–March 1757 CE",
+    "date_uncertainty": "Dated to late February – early March 1757 CE in Maratha and Mughal newsletters",
+    "place": "Mathura, Vrindavan & Gokul, Gangetic Plain",
+    "lat": 27.52,
+    "lng": 77.71,
+    "era": "late-mughal-afghan",
+    "region": "gangetic_plain",
+    "type": ["massacre", "temple_destruction", "abduction", "enslavement"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Durrani Afghan detachment under Sardar Jahan Khan (ordered by Ahmad Shah Abdali)",
+    "perpetrator_category": "afghan_persian",
+    "victims": "Unarmed Vaishnava pilgrims, ascetics (Bairagis), and residents of Mathura and Vrindavan",
+    "casualty_range": {
+      "low": 5000,
+      "high": 15000,
+      "basis": "Contemporary Persian historian Ghulam Hasan Samin (eyewitness in Abdali's camp) and Maratha dispatches describe thousands of slain pilgrims and severed heads tallied for bounty along the Yamuna."
+    },
+    "summary": "During his fourth Indian invasion, Ahmad Shah Abdali dispatched General Jahan Khan against the unfortified pilgrim cities of Mathura and Vrindavan during the Holi festival season. Eyewitness chronicler Ghulam Hasan Samin recorded the slaughter of unarmed pilgrims and Vaishnava ascetics, temple desecration, and abduction of women, while Naga sadhus resisted the advance at Gokul.",
+    "summary_hi": "अपने चौथे भारतीय आक्रमण में अहमद शाह अब्दाली ने सरदार जहाँ ख़ान को होली के समय मथुरा व वृंदावन भेजा। अब्दाली के शिविर के प्रत्यक्षदर्शी इतिहासकार गुलाम हसन समीन ने निहत्थे तीर्थयात्रियों व वैष्णव साधुओं के नरसंहार और मंदिर ध्वंस का विवरण दर्ज किया है।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "elliot-dowson",
+        "citation": "Ghulam Hasan Samin, eyewitness account (trans. William Irvine, Indian Antiquary 1907); Selections from the Peshwa Daftar."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "sarkar-truschke-jain",
+        "citation": "Jadunath Sarkar, Fall of the Mughal Empire, Vol. II (1934), pp. 116–122."
+      }
+    ],
+    "debate_note": "Well-corroborated across Afghan-camp eyewitness accounts, Mughal chronicles, and Maratha diplomatic letters.",
+    "status": "published",
+    "reviewer": "Editorial Board — 18th Century Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "bengal-famine-1770",
+    "title": "Great Bengal Famine Under East India Company Revenue Extraction",
+    "title_hi": "ईस्ट इंडिया कंपनी की कर-नीति के अंतर्गत 1770 का महाबंगाल अकाल",
+    "date_start": 1769,
+    "date_end": 1773,
+    "date_display": "1769–1773 CE",
+    "date_uncertainty": "Peak mortality occurred in 1770 CE",
+    "place": "Murshidabad, Birbhum, Purnia & Lower Bengal",
+    "lat": 24.18,
+    "lng": 88.27,
+    "era": "british-eic",
+    "region": "bengal",
+    "type": ["famine_policy", "state_discrimination"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "British East India Company (Fort William Diwani administration)",
+    "perpetrator_category": "british_eic",
+    "victims": "Rural peasantry, weavers, and artisans across Bengal and Bihar (both Hindu and Muslim)",
+    "casualty_range": {
+      "low": 1200000,
+      "high": 10000000,
+      "basis": "Governor-General Warren Hastings estimated one-third of Bengal's population (~10 million) perished in his 1772 report; modern demographers (Tim Dyson, Rajat Datta) place mortality lower at 1.2–5 million, still catastrophic."
+    },
+    "summary": "Five years after acquiring the Diwani (tax collection rights) of Bengal, Bihar, and Orissa following Plassey and Buxar, the East India Company dramatically raised land revenue demands and enforced collection ruthlessly even as consecutive monsoon failures struck in 1769–70. Warren Hastings reported to London in 1772 that revenue collections actually increased in 1771 despite the death of up to one-third of Bengal's cultivators.",
+    "summary_hi": "बंगाल की दीवानी प्राप्त करने के पाँच वर्ष बाद 1769–70 में सूखा पड़ने पर भी ईस्ट इंडिया कंपनी ने भूमि कर में वृद्धि कर कठोर वसूली जारी रखी। वारेन हेस्टिंग्स की 1772 की रिपोर्ट में बंगाल की एक-तिहाई आबादी के नष्ट होने का उल्लेख है।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "eic-parliamentary-papers",
+        "citation": "Warren Hastings' Dispatch to the Court of Directors, 3 November 1772; House of Commons Select Committee Reports (1773)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "sen-1981-mukerjee-2010",
+        "citation": "Amartya Sen, Poverty and Famines (1981), Ch. 4; William Dalrymple, The Anarchy (2019), pp. 215–222."
+      }
+    ],
+    "debate_note": "Historians debate whether total deaths were closer to 2 million (Rajat Datta) or 7–10 million (Hastings' contemporary estimate), but agree that Company fiscal extraction and grain speculation turned a drought into an unprecedented demographic collapse.",
+    "status": "published",
+    "reviewer": "Editorial Board — Colonial Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "sannyasi-fakir-suppression-1770",
+    "title": "East India Company Suppression of the Sannyasi–Fakir Rebellion",
+    "title_hi": "ईस्ट इंडिया कंपनी द्वारा संन्यासी–फ़कीर विद्रोह का दमन",
+    "date_start": 1770,
+    "date_end": 1800,
+    "date_display": "1770–1800 CE",
+    "date_uncertainty": "Protracted counter-insurgency across three decades",
+    "place": "Rangpur, Dinajpur & Murshidabad, Bengal",
+    "lat": 25.55,
+    "lng": 88.65,
+    "era": "british-eic",
+    "region": "bengal",
+    "type": ["revolt_suppression", "massacre", "state_discrimination"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "British East India Company military columns under Warren Hastings",
+    "perpetrator_category": "british_eic",
+    "victims": "Dashanami Naga Sannyasis, Madariya Fakirs, and famine-displaced Bengali peasants",
+    "casualty_range": {
+      "low": 1500,
+      "high": 5000,
+      "basis": "Compiled from EIC military dispatches documenting summary executions of ascetic bands and peasant insurgents across North Bengal and Bihar."
+    },
+    "summary": "Following Company bans on traditional pilgrimage alms-gathering, imposition of pilgrim taxes, and extreme revenue exactions during the 1770 famine, bands of Hindu Dashanami Sannyasis and Muslim Fakirs joined displaced peasants to raid Company treasuries. Warren Hastings declared traveling armed ascetics outlaws and authorized military columns to execute captured rebels and restrict Hindu pilgrimage corridors.",
+    "summary_hi": "तीर्थयात्रा प्रतिबंधों और 1770 अकाल के दौरान भारी कर-वसूली के विरोध में हिंदू दशनामी संन्यासियों, फ़कीरों और विस्थापित किसानों ने कंपनी के विरुद्ध विद्रोह किया, जिसे वारेन हेस्टिंग्स ने सैन्य अभियानों और दमनकारी आदेशों से कुचला।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "eic-parliamentary-papers",
+        "citation": "Bengal Secret Consultations (1771–1774); W. W. Hunter, Annals of Rural Bengal (1868)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "dharampal-1983",
+        "citation": "Atis K. Dasgupta, The Fakir and Sannyasi Uprisings (1992); Suranjan Chatterjee & Dharampal archival studies."
+      }
+    ],
+    "debate_note": "Notable as an early anti-colonial resistance linking Hindu ascetic orders, Muslim fakirs, and displaced cultivators against East India Company monetization of pilgrimage and agrarian life.",
+    "status": "published",
+    "reviewer": "Editorial Board — Colonial Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "eic-temple-endowments-1810",
+    "title": "Colonial Seizure of Temple Endowments & Legal Disabilities (Reg. XIX of 1810, Act XXI of 1850)",
+    "title_hi": "मंदिर निधियों का औपनिवेशिक अधिग्रहण एवं विधिक हस्तक्षेप (1810–1850)",
+    "date_start": 1810,
+    "date_end": 1850,
+    "date_display": "1810–1850 CE",
+    "date_uncertainty": "Exact statutory enactment dates in EIC Regulations",
+    "place": "Madras, Thanjavur, Puri & Calcutta",
+    "lat": 13.082,
+    "lng": 80.27,
+    "era": "british-eic",
+    "region": "tamil_nadu",
+    "type": ["state_discrimination", "forced_conversion"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "British East India Company Legislative Councils (Bengal & Madras Presidencies)",
+    "perpetrator_category": "british_eic",
+    "victims": "Hindu temples, temple-funded pathshalas (indigenous schools), and Hindu inheritance law institutions",
+    "casualty_range": {
+      "low": 0,
+      "high": 0,
+      "basis": "Institutional, fiscal, and legal policy rather than direct physical casualties; affected thousands of temples and village educational endowments across Madras and Bengal."
+    },
+    "summary": "Through Bengal Regulation XIX (1810) and Madras Regulation VII (1817), the East India Company assumed direct state control over Hindu temple endowments and lands, diverting surplus revenues and dismantling the fiscal foundation of village pathshalas documented by Dharampal. Concurrently, the Charter Act of 1813 opened India to evangelical missionaries and the Caste Disabilities Removal Act (1850) altered Hindu inheritance law specifically to protect property rights of converts to Christianity.",
+    "summary_hi": "बंगाल रेगुलेशन XIX (1810) और मद्रास रेगुलेशन VII (1817) के माध्यम से कंपनी ने हिंदू मंदिरों की भूमि व निधियों पर सरकारी नियंत्रण स्थापित किया, जिससे देशी पाठशालाओं की वित्तीय व्यवस्था नष्ट हुई। 1850 के अधिनियम ने ईसाई धर्मांतरण को प्रोत्साहित करने हेतु उत्तराधिकार कानून बदला।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "eic-parliamentary-papers",
+        "citation": "Bengal Regulation XIX of 1810; Madras Regulation VII of 1817; Act XXI of 1850 (British Parliamentary Papers)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "dharampal-1983",
+        "citation": "Dharampal, The Beautiful Tree: Indigenous Indian Education in the Eighteenth Century (1983); Chandra Mallampalli, Christians and Public Life in Colonial South India (2004)."
+      }
+    ],
+    "debate_note": "Scholars note that while Company officers initially managed temple revenues pragmatically, evangelical lobbying in Britain forced legal shifts (1813, 1850) that provoked deep Hindu anxiety and contributed to the 1857 Uprising.",
+    "status": "published",
+    "reviewer": "Editorial Board — Colonial Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "colonial-indenture-1834",
+    "title": "Colonial Deindustrialisation & System of Indentured Labour (Girmitiya)",
+    "title_hi": "औपनिवेशिक विऔद्योगीकरण एवं गिरमिटिया अनुबंधित श्रम प्रणाली",
+    "date_start": 1834,
+    "date_end": 1917,
+    "date_display": "1834–1917 CE",
+    "date_uncertainty": "Official colonial emigration registers span 1834–1917 CE",
+    "place": "Calcutta, Bhojpur (Bihar/UP) & Madras Ports",
+    "lat": 22.572,
+    "lng": 88.363,
+    "era": "british-eic",
+    "region": "bengal",
+    "type": ["forced_labour_indenture", "state_discrimination", "exodus"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "British Colonial Emigration Agencies and Plantation Syndicates under EIC & Crown statutes",
+    "perpetrator_category": "british_eic",
+    "victims": "Over 1.3 million impoverished Indian laborers (roughly 80–85% Hindu peasants and displaced weavers from Bihar, Eastern UP, and Tamil Nadu)",
+    "casualty_range": {
+      "low": 150000,
+      "high": 300000,
+      "basis": "Colonial shipping logs and plantation mortality registers record high shipboard death rates (up to 17% on early voyages) and severe plantation mortality across Mauritius, Fiji, Trinidad, and British Guiana."
+    },
+    "summary": "Following British tariff policies that devastated Indian handloom weaving and agrarian revenue pressure in the Gangetic plain and Madras, over 1.3 million Indians—predominantly impoverished Hindu villagers—were recruited (often through deception by arkatis) into five-year penal labor contracts across British sugar colonies, a system historian Hugh Tinker termed 'a new system of slavery.'",
+    "summary_hi": "ब्रिटिश शुल्क नीतियों से भारतीय हस्तशिल्प के पतन और कृषक दरिद्रता के बीच 1834–1917 के दौरान 13 लाख से अधिक भारतीय (लगभग 80–85% हिंदू ग्रामीण) गिरमिटिया अनुबंध के अंतर्गत मॉरीशस, फ़िजी, कैरेबियाई और दक्षिण अफ़्रीकी बागानों में कठोर श्रम हेतु भेजे गए।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "eic-parliamentary-papers",
+        "citation": "British Parliamentary Papers on Indian Coolie Emigration (1838–1915); Sanderson Committee Report (1910)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "dalrymple-mukherjee-wagner",
+        "citation": "Hugh Tinker, A New System of Slavery: The Export of Indian Labour Overseas 1830–1920 (Oxford University Press, 1974); Brij V. Lal, Girmitiyas."
+      }
+    ],
+    "debate_note": "Categorized as 'Indians broadly (Hindus among victims)': while non-sectarian in legal form, demographic records show roughly four-fifths of girmitiyas were Hindus who faced social ostracism, penal labor laws, and loss of religious rites on colonial plantations.",
+    "status": "published",
+    "reviewer": "Editorial Board — Colonial Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "reprisals-1857",
+    "title": "British Military Reprisals Following the 1857 Uprising",
+    "title_hi": "1857 के विद्रोह के उपरांत ब्रिटिश सैन्य प्रतिशोध",
+    "date_start": 1857,
+    "date_end": 1858,
+    "date_display": "June 1857 – July 1858 CE",
+    "date_uncertainty": "Exact campaign dates preserved in British military dispatches",
+    "place": "Delhi, Allahabad, Kanpur & Jhansi, Gangetic Plain",
+    "lat": 26.449,
+    "lng": 80.331,
+    "era": "british-eic",
+    "region": "gangetic_plain",
+    "type": ["revolt_suppression", "massacre", "temple_destruction"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "British East India Company & Crown forces (incl. Brig. Gen. James Neill and Sir Hugh Rose)",
+    "perpetrator_category": "british_eic",
+    "victims": "Indian sepoys and unarmed Hindu and Muslim civilians across Allahabad, Kanpur, Delhi, and Jhansi",
+    "casualty_range": {
+      "low": 100000,
+      "high": 800000,
+      "basis": "Direct military executions and city sacks killed tens of thousands (e.g., ~5,000 in Jhansi, ~26,000+ in Delhi's recapture); Amaresh Misra and demographic studies estimate broader war, village burning, and famine excess mortality up to ~800,000."
+    },
+    "summary": "Following insurgent killings of British civilians at Kanpur and Delhi, British columns under officers such as Brigadier-General James Neill carried out indiscriminate reprisals: burning entire villages along the Grand Trunk Road, blowing prisoners from cannons, forcing Hindu and Muslim captives to violate ritual taboos before hanging, and slaughtering thousands of civilians during the storming of Delhi and Jhansi.",
+    "summary_hi": "1857 के विद्रोह के दमन में जनरल नील और ह्यू रोज़ के नेतृत्व में ब्रिटिश सेनाओं ने इलाहाबाद, कानपुर, दिल्ली और झाँसी में व्यापक प्रतिशोध किया—गाँव जलाए गए, बंदियों को तोपों से उड़ाया गया और हजारों निहत्थे हिंदू-मुस्लिम नागरिकों का वध हुआ।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "eic-parliamentary-papers",
+        "citation": "Parliamentary Papers Relating to the Mutinies in the East Indies (1857–58); William Howard Russell, My Diary in India (1860)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "dalrymple-mukherjee-wagner",
+        "citation": "William Dalrymple, The Last Mughal (2006); Rudrangshu Mukherjee, Spectre of Violence (1998)."
+      }
+    ],
+    "debate_note": "Both sides committed severe atrocities during 1857; historians emphasize the vast asymmetry in scale and state sanction during British counter-insurgency reprisals, which targeted Hindu and Muslim populations alike.",
+    "status": "published",
+    "reviewer": "Editorial Board — Colonial Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "great-famine-1876",
+    "title": "The Great Famine of 1876–1878 Under British Crown Laissez-Faire Policy",
+    "title_hi": "ब्रिटिश क्राउन की नीतियों के अंतर्गत 1876–1878 का महा-अकाल",
+    "date_start": 1876,
+    "date_end": 1878,
+    "date_display": "1876–1878 CE",
+    "date_uncertainty": "Census-verified mortality across 1871–1881 decennial interval",
+    "place": "Madras Presidency, Mysore & Bombay Deccan",
+    "lat": 14.68,
+    "lng": 77.6,
+    "era": "british-crown",
+    "region": "karnataka",
+    "type": ["famine_policy"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "British Crown Government of India under Viceroy Lord Lytton and Sir Richard Temple",
+    "perpetrator_category": "british_crown",
+    "victims": "Rural peasantry across Madras, Mysore, Hyderabad, and Bombay Presidencies (predominantly Hindu agrarian communities)",
+    "casualty_range": {
+      "low": 5500000,
+      "high": 8200000,
+      "basis": "The official 1880 Indian Famine Commission reported 5.25–5.5 million excess deaths in British territories alone; including princely states like Mysore, demographers (Tim Dyson, Mike Davis) place total excess mortality at 5.5–8.2 million."
+    },
+    "summary": "When severe El Niño monsoon failure struck southern and western India in 1876, Viceroy Lord Lytton prohibited interference with free-market grain exports—sending record quantities of Indian wheat to Britain—while Famine Commissioner Sir Richard Temple instituted the 'Temple Wage' in hard-labor relief camps providing fewer calories than required to sustain human life.",
+    "summary_hi": "1876 में दक्षिण व पश्चिम भारत में भीषण सूखे के दौरान वायसराय लॉर्ड लिटन ने ब्रिटेन को अनाज निर्यात जारी रखा और राहत शिविरों में कठोर श्रम के बदले अत्यंत अल्प भोजन ('टेम्पल वेज') दिया, जिससे 55 से 82 लाख भारतीयों की मृत्यु हुई।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "famine-commission-reports",
+        "citation": "Report of the Indian Famine Commission, Part I (London: HMSO, 1880); William Digby, The Famine Campaign in Southern India (1878)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "davis-2001",
+        "citation": "Mike Davis, Late Victorian Holocausts: El Niño Famines and the Making of the Third World (Verso, 2001), pp. 25–59."
+      }
+    ],
+    "debate_note": "Historians agree drought triggered the crisis, while Mike Davis and economic historians demonstrate that colonial laissez-faire ideology, grain exports, and punitive relief camp rules multiplied mortality dramatically.",
+    "status": "published",
+    "reviewer": "Editorial Board — Colonial Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "jallianwala-bagh-1919",
+    "title": "Jallianwala Bagh Massacre, Amritsar",
+    "title_hi": "जलियाँवाला बाग़ हत्याकांड, अमृतसर",
+    "date_start": 1919,
+    "date_end": 1919,
+    "date_display": "13 April 1919 CE (Baisakhi)",
+    "date_uncertainty": "Exact date and hour established by Hunter Committee",
+    "place": "Amritsar, Punjab",
+    "lat": 31.62,
+    "lng": 74.88,
+    "era": "british-crown",
+    "region": "punjab",
+    "type": ["massacre", "revolt_suppression"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "British Indian Army detachment under Brig. Gen. Reginald Dyer (backed by Lt. Gov. Michael O'Dwyer)",
+    "perpetrator_category": "british_crown",
+    "victims": "Unarmed Baisakhi pilgrims and anti-Rowlatt Act protesters (Hindus, Sikhs, and Muslims)",
+    "casualty_range": {
+      "low": 379,
+      "high": 1500,
+      "basis": "Official Hunter Committee counted 379 dead and ~1,200 wounded; the Indian National Congress inquiry and Amritsar Civil Surgeon Dr. Smith estimated 1,000–1,500 fatalities from 1,650 rounds fired into the walled enclosure."
+    },
+    "summary": "On Baisakhi (13 April 1919), Brigadier-General Reginald Dyer marched troops into the enclosed Jallianwala Bagh in Amritsar, blocked the main exit, and without warning ordered continuous rifle fire for ten minutes into an unarmed crowd of Hindu, Sikh, and Muslim protesters and festival visitors. Subsequent Punjab martial law imposed public floggings and the humiliating 'crawling order.'",
+    "summary_hi": "13 अप्रैल 1919 (बैसाखी) को ब्रिगेडियर-जनरल रेजिनाल्ड डायर ने अमृतसर के जलियाँवाला बाग़ का मुख्य द्वार बंद कर बिना चेतावनी निहत्थे हिंदू, सिख और मुस्लिम नागरिकों पर दस मिनट तक गोलियाँ चलवाईं, जिसमें सैकड़ों से एक हजार से अधिक लोग मारे गए।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "hunter-committee-1920",
+        "citation": "Report of the Disorders Inquiry Committee (Hunter Committee, 1920); Report of the Commissioners Appointed by the Punjab Sub-Committee of the Indian National Congress (1920)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "dalrymple-mukherjee-wagner",
+        "citation": "Kim A. Wagner, Amritsar 1919: An Empire of Fear and the Making of a Massacre (Yale University Press, 2019)."
+      }
+    ],
+    "debate_note": "Categorized as 'Indians broadly (Hindus among victims)' because the unarmed gathering explicitly embodied Hindu-Sikh-Muslim unity against the Rowlatt Act; casualty totals remain bounded between the Hunter Committee (379) and INC/medical estimates (~1,000+).",
+    "status": "published",
+    "reviewer": "Editorial Board — Modern South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "malabar-1921",
+    "title": "Malabar (Moplah) Rebellion Violence Against Hindus",
+    "title_hi": "मालाबार (मोपला) विद्रोह में हिंदुओं के विरुद्ध हिंसा",
+    "date_start": 1921,
+    "date_end": 1922,
+    "date_display": "August 1921 – January 1922 CE",
+    "date_uncertainty": "Well-documented in Madras Presidency judicial and census records",
+    "place": "Ernad & Walluvanad (Malappuram), Kerala",
+    "lat": 11.073,
+    "lng": 76.074,
+    "era": "british-crown",
+    "region": "kerala",
+    "type": ["massacre", "forced_conversion", "temple_destruction", "exodus"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Armed factions of Mappila insurgents during the 1921 Khilafat-agrarian uprising",
+    "perpetrator_category": "regional_or_mob",
+    "victims": "Malabar Hindu landlords and non-landlord Hindu peasants/artisans (Tiyyas, Nairs, Namboodiris)",
+    "casualty_range": {
+      "low": 600,
+      "high": 2500,
+      "basis": "Official Madras government records confirmed ~600+ Hindu civilians murdered and ~2,500 forcibly converted; Arya Samaj relief agencies and contemporary witnesses (incl. Annie Besant and B. R. Ambedkar) reported higher figures up to ~2,500 killed and ~100,000 displaced."
+    },
+    "summary": "Originating as an anti-British Khilafat and agrarian tenancy uprising in South Malabar, segments of the rebellion turned systematically against local Hindu communities across Ernad and Walluvanad. Hundreds of Hindu men, women, and children were murdered (including at Tuvvur well), dozens of temples desecrated, ~2,500 forcibly converted, and tens of thousands forced into refugee camps in Calicut before British military suppression.",
+    "summary_hi": "ब्रिटिश-विरोधी ख़िलाफ़त व कृषक आंदोलन के रूप में आरंभ हुए मालाबार विद्रोह के एक हिस्से ने एर्नाड और वल्लुवनाड में स्थानीय हिंदुओं को निशाना बनाया—सैकड़ों हत्याएँ, मंदिर ध्वंस, लगभग 2,500 बलपूर्वक धर्मांतरण और हजारों लोगों का पलायन दर्ज है।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "eic-parliamentary-papers",
+        "citation": "Madras Government Judicial Proceedings (1921–22); G. R. F. Tottenham, The Mapilla Rebellion 1921–22 (Madras, 1922); B. R. Ambedkar, Pakistan or the Partition of India (1945), Ch. 7."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "dalrymple-mukherjee-wagner",
+        "citation": "Stephen F. Dale, Islamic Society on the South Asian Frontier (Oxford, 1980); K. N. Panikkar, Against Lord and State (1989)."
+      }
+    ],
+    "debate_note": "Historians debate the relative weight of agrarian landlord-tenant grievances (K. N. Panikkar) versus religious millenarianism and targeted communal violence (Stephen Dale, B. R. Ambedkar), while acknowledging the documented killings and forced conversions of poor as well as wealthy Hindus.",
+    "status": "published",
+    "reviewer": "Editorial Board — Modern South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "bengal-famine-1943",
+    "title": "The Bengal Famine of 1943",
+    "title_hi": "1943 का बंगाल अकाल",
+    "date_start": 1943,
+    "date_end": 1944,
+    "date_display": "1943–1944 CE",
+    "date_uncertainty": "Peak starvation and epidemic mortality occurred mid-1943 to early 1944",
+    "place": "Midnapore, Dacca, Noakhali & Calcutta, Bengal",
+    "lat": 22.42,
+    "lng": 87.32,
+    "era": "british-crown",
+    "region": "bengal",
+    "type": ["famine_policy"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "British War Cabinet (Churchill administration) and British Colonial Government of India/Bengal",
+    "perpetrator_category": "british_crown",
+    "victims": "Rural landless laborers, fishermen, and artisans across undivided Bengal (both Hindu and Muslim)",
+    "casualty_range": {
+      "low": 2100000,
+      "high": 3000000,
+      "basis": "The 1945 Woodhead Commission estimated 1.5 million; Nobel laureate Amartya Sen and demographer Tim Dyson recalculated excess mortality from starvation and malaria at 2.1–3.0 million."
+    },
+    "summary": "Triggered by wartime inflation, the Japanese occupation of Burma, British 'boat and rice denial' policies in coastal Bengal, inter-provincial trade barriers, and the British War Cabinet's repeated refusal to divert shipping for emergency grain imports, the 1943 Bengal Famine killed between 2.1 and 3 million Bengali Hindus and Muslims.",
+    "summary_hi": "द्वितीय विश्वयुद्ध की मुद्रास्फीति, औपनिवेशिक 'नाव एवं चावल निषेध' नीति, अंतर-प्रांतीय व्यापार बाधाओं और ब्रिटिश युद्ध मंत्रिमंडल द्वारा खाद्यान्न आयात न भेजने के कारण 1943 के बंगाल अकाल में 21 से 30 लाख हिंदू व मुस्लिम बंगालियों की मृत्यु हुई।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "famine-commission-reports",
+        "citation": "Famine Inquiry Commission (Woodhead Commission), Report on Bengal (1945); Transfer of Power Documents, Vol. IV."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "sen-1981-mukerjee-2010",
+        "citation": "Amartya Sen, Poverty and Famines (Oxford, 1981); Madhusree Mukerjee, Churchill's Secret War (2010)."
+      }
+    ],
+    "debate_note": "Amartya Sen established that total food availability did not fall catastrophically compared to 1941, proving wartime entitlement collapse; Madhusree Mukerjee highlights Churchill's War Cabinet's explicit refusal of relief shipping requests from Viceroys Linlithgow and Wavell.",
+    "status": "published",
+    "reviewer": "Editorial Board — Colonial Studies Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "direct-action-noakhali-1946",
+    "title": "Direct Action Day (Calcutta) and Noakhali–Tippera Violence",
+    "title_hi": "डायरेक्ट एक्शन डे (कलकत्ता) और नोआखाली–त्रिपुरा हिंसा",
+    "date_start": 1946,
+    "date_end": 1946,
+    "date_display": "August – October 1946 CE",
+    "date_uncertainty": "Exact dates documented: Calcutta 16–19 Aug; Noakhali 10–17 Oct 1946",
+    "place": "Calcutta & Noakhali–Tippera, Bengal",
+    "lat": 22.87,
+    "lng": 91.1,
+    "era": "partition-post-independence",
+    "region": "bengal",
+    "type": ["riot", "massacre", "forced_conversion", "abduction", "exodus"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Armed communal mobs during Bengal Muslim League's Direct Action call (with severe retaliatory violence in Calcutta and later Bihar)",
+    "perpetrator_category": "regional_or_mob",
+    "victims": "Hindus and Muslims in Calcutta (Aug 1946); rural Bengali Hindu minority in Noakhali & Tippera (Oct 1946)",
+    "casualty_range": {
+      "low": 4500,
+      "high": 10000,
+      "basis": "Calcutta riots killed ~4,000–5,000 (both Hindu and Muslim); Noakhali–Tippera official records confirmed 200–300 verified murders while relief agencies and Governor Burrows' dispatches estimated ~1,000–5,000 killed, tens of thousands forcibly converted, and ~50,000+ displaced."
+    },
+    "summary": "The All-India Muslim League's call for Direct Action Day on 16 August 1946 sparked four days of catastrophic street slaughter in Calcutta between armed Muslim and Hindu gangs. Two months later (October 1946), organized mobs in rural Noakhali and Tippera systematically attacked the Hindu minority, burning homes, destroying temples, abducting women, and imposing mass forced conversions—prompting Mahatma Gandhi's famous four-month peace march through Noakhali, and tragically sparking retaliatory anti-Muslim violence in Bihar.",
+    "summary_hi": "16 अगस्त 1946 को डायरेक्ट एक्शन डे के आह्वान से कलकत्ता में भयावह सांप्रदायिक हिंसा भड़की। अक्टूबर 1946 में नोआखाली व त्रिपुरा में संगठित भीड़ ने अल्पसंख्यक हिंदुओं पर हमले, आगजनी, अपहरण और बलपूर्वक धर्मांतरण किए, जिसके पश्चात महात्मा गांधी ने वहाँ शांति यात्रा की।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "partition-noakhali-records",
+        "citation": "Transfer of Power Documents, Vol. VIII; Governor Frederick Burrows' Dispatches to Viceroy Wavell (Oct 1946); Mahatma Gandhi's Noakhali Prayer Addresses (Collected Works)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "talbot-singh-2009",
+        "citation": "Joya Chatterji, Bengal Divided (Cambridge, 1994); Ian Talbot & Gurharpal Singh, The Partition of India (2009); Rakesh Batabyal, Communalism in Bengal (2005)."
+      }
+    ],
+    "debate_note": "Historians emphasize the tragic chain reaction of 1946: Calcutta (mutual mass slaughter) -> Noakhali (targeted anti-Hindu pogroms and forced conversions) -> Bihar (retaliatory anti-Muslim massacres), which made Partition politically irreversible.",
+    "status": "published",
+    "reviewer": "Editorial Board — Modern South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "partition-punjab-sindh-1947",
+    "title": "Partition Massacres, Abductions, and Exodus Across Punjab & Sindh",
+    "title_hi": "1947 विभाजन के दौरान पंजाब और सिंध में नरसंहार, अपहरण व पलायन",
+    "date_start": 1947,
+    "date_end": 1948,
+    "date_display": "March 1947 – January 1948 CE",
+    "date_uncertainty": "Peak violence occurred August–November 1947 across the Radcliffe Line",
+    "place": "Rawalpindi, Lahore, Multan, Sheikhupura & Karachi",
+    "lat": 31.55,
+    "lng": 74.34,
+    "era": "partition-post-independence",
+    "region": "pakistan_post_1947",
+    "type": ["massacre", "exodus", "abduction", "forced_conversion", "riot"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "Organized armed militias, communal mobs, and partisan police/troops on both sides of the Partition boundary",
+    "perpetrator_category": "regional_or_mob",
+    "victims": "Hindus and Sikhs in West Punjab, NWFP, and Sindh (and Muslims in East Punjab) — 12–15 million uprooted overall",
+    "casualty_range": {
+      "low": 200000,
+      "high": 1000000,
+      "basis": "Total Partition deaths across all communities are estimated by demographers (Ian Talbot, Urvashi Butalia, G. D. Khosla) between 200,000 and 1,000,000 (consensus ~500,000–1,000,000), with ~75,000–100,000 women abducted and ~4.5–5 million Hindus and Sikhs expelled from West Pakistan."
+    },
+    "summary": "Beginning with the March 1947 Rawalpindi attacks on Sikh and Hindu villages and escalating across the hasty British withdrawal in August 1947, organized ethnic cleansing engulfed both halves of Punjab. Refugee trains were ambushed, tens of thousands of women abducted, and virtually the entire Hindu and Sikh population of West Punjab—followed by major waves from Sindh after the January 1948 Karachi riots—was forced into permanent exile, mirroring catastrophic reciprocal violence against Muslims in East Punjab.",
+    "summary_hi": "मार्च 1947 के रावलपिंडी हमलों से प्रारंभ होकर अगस्त 1947 में विभाजन के दौरान पंजाब के दोनों ओर भयावह नरसंहार हुआ। पश्चिम पंजाब और सिंध से लगभग 45–50 लाख हिंदू व सिख स्थायी रूप से विस्थापित हुए और हजारों महिलाओं का अपहरण हुआ; पूर्वी पंजाब में भी मुसलमानों के विरुद्ध गंभीर हिंसा हुई।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "partition-noakhali-records",
+        "citation": "Justice G. D. Khosla, Stern Reckoning (1949); Transfer of Power Documents, Vol. XII; Central Recovery Operation abduction ledgers (India/Pakistan)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "talbot-singh-2009",
+        "citation": "Ian Talbot & Gurharpal Singh, The Partition of India (Cambridge University Press, 2009); Yasmin Khan, The Great Partition (2007)."
+      }
+    ],
+    "debate_note": "Modern Partition scholarship insists on documenting the reciprocal nature of 1947 ethnic cleansing across both East and West Punjab while accounting for the near-complete demographic erasure of Hindus and Sikhs in West Punjab.",
+    "status": "published",
+    "reviewer": "Editorial Board — Modern South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "bangladesh-1971",
+    "title": "Targeted Massacres & Exodus of Bengali Hindus During 1971 Liberation War",
+    "title_hi": "1971 बांग्लादेश मुक्ति संग्राम के दौरान बंगाली हिंदुओं का लक्षित नरसंहार एवं पलायन",
+    "date_start": 1971,
+    "date_end": 1971,
+    "date_display": "March – December 1971 CE",
+    "date_uncertainty": "Exact 9-month span (25 March – 16 December 1971)",
+    "place": "Dhaka (Jagannath Hall, Shankharibazar) & Chuknagar (Khulna), Bangladesh",
+    "lat": 22.845,
+    "lng": 89.54,
+    "era": "partition-post-independence",
+    "region": "bangladesh_post_1947",
+    "type": ["massacre", "exodus", "abduction", "temple_destruction", "forced_conversion"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Pakistan Armed Forces (Operation Searchlight) and auxiliary paramilitaries (Razakars, Al-Badr)",
+    "perpetrator_category": "modern_state_or_militant",
+    "victims": "Bengali Hindus specifically singled out (alongside Bengali Muslim nationalists and intellectuals)",
+    "casualty_range": {
+      "low": 300000,
+      "high": 3000000,
+      "basis": "Total war casualties are heavily debated (Bangladesh govt: 3 million; independent demographers like Rudolph Rummel/Gary Bass: 300,000–1.5 million; Sarmila Bose: 50,000–100,000). Declassified US Blood Telegram cables confirm Bengali Hindus were systematically targeted and constituted ~80% of the 10 million refugees who fled to India."
+    },
+    "summary": "Launching Operation Searchlight on 25 March 1971, the Pakistan Army and local Razakar auxiliaries attacked Dhaka University's Hindu Jagannath Hall, razed the Ramna Kali Mandir, massacred thousands of fleeing Hindu refugees at Chuknagar (Khulna), and singled out Hindu males for execution at checkpoints. US Consul General Archer Blood's famous 'Blood Telegram' explicitly reported a policy of selective genocide against Bengali Hindus, driving ~8 million Hindus among 10 million refugees into India.",
+    "summary_hi": "25 मार्च 1971 को ऑपरेशन सर्चलाइट के अंतर्गत पाकिस्तानी सेना और रज़ाकारों ने ढाका विश्वविद्यालय के जगन्नाथ हॉल, रमना काली मंदिर और चुकनगर (खुलना) में बंगाली हिंदुओं का लक्षित नरसंहार किया। अमेरिकी राजनयिक आर्चर ब्लड के टेलीग्राम के अनुसार भारत आए 1 करोड़ शरणार्थियों में लगभग 80% बंगाली हिंदू थे।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "bangladesh-1971-records",
+        "citation": "Archer Blood, US Consulate Dacca Cable ('Selective Genocide', 28 March & 6 April 1971); Hamoodur Rahman Commission Supplementary Report (1974)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "bass-2013-bose-2011",
+        "citation": "Gary J. Bass, The Blood Telegram (Knopf, 2013); Richard Sisson & Leo Rose, War and Secession (1990); Sarmila Bose, Dead Reckoning (2011)."
+      }
+    ],
+    "debate_note": "While total death tolls remain contested across Bangladesh official figures (3M), scholarly estimates (300k–1.5M), and revisionist lower counts, declassified US cables and the Hamoodur Rahman Commission conclusively document the systematic targeting of Bengali Hindus.",
+    "status": "published",
+    "reviewer": "Editorial Board — Contemporary South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "kashmiri-pandit-exodus-1990",
+    "title": "Targeted Assassinations and Mass Exodus of Kashmiri Pandits",
+    "title_hi": "कश्मीरी पंडितों की लक्षित हत्याएँ एवं सामूहिक पलायन",
+    "date_start": 1989,
+    "date_end": 1990,
+    "date_display": "September 1989 – Spring 1990 CE",
+    "date_uncertainty": "Peak departure occurred January–April 1990",
+    "place": "Srinagar, Anantnag & Baramulla, Kashmir",
+    "lat": 34.084,
+    "lng": 74.797,
+    "era": "contemporary-period",
+    "region": "kashmir",
+    "type": ["exodus", "massacre", "temple_destruction"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Armed Islamist insurgent groups (incl. JKLF, Hizbul Mujahideen, and allied militant factions)",
+    "perpetrator_category": "modern_state_or_militant",
+    "victims": "Indigenous Kashmiri Pandit (Hindu) community of the Kashmir Valley",
+    "casualty_range": {
+      "low": 219,
+      "high": 1341,
+      "basis": "J&K Police and RTI records confirmed 219–228 Kashmiri Pandits killed by militants between 1989 and 2004; community organizations (Panun Kashmir / Kashmiri Pandit Sangharsh Samiti) document 399 to ~1,341 fatalities. Between 100,000 and 160,000+ Pandits (~95% of the valley's Hindu population) were permanently displaced."
+    },
+    "summary": "Beginning in late 1989 with the targeted assassinations of prominent Kashmiri Pandits (including Tika Lal Taploo, Justice Neelkanth Ganjoo, and Lassa Kaul), followed by threatening newspaper notices (Al-Safa) and mosque-loudspeaker ultimatums on 19 January 1990, an estimated 95% of the Kashmir Valley's indigenous Hindu community fled to Jammu and Delhi. India's National Human Rights Commission (1999) concluded that acts akin to genocide were committed against the community.",
+    "summary_hi": "1989 के अंत में प्रमुख कश्मीरी पंडितों (टीका लाल टपलू, न्यायाधीश नीलकंठ गंजू आदि) की लक्षित हत्याओं और 19 जनवरी 1990 की धमकियों के बाद कश्मीर घाटी की लगभग 95% कश्मीरी पंडित आबादी (1 से 1.6 लाख से अधिक लोग) जम्मू व दिल्ली पलायन करने को विवश हुई।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "kashmir-1990-records",
+        "citation": "National Human Rights Commission of India, Order on Kashmiri Migrants (11 June 1999); J&K Relief Commissioner Migrant Registration Data."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "evans-2002-pandita-2013",
+        "citation": "Alexander Evans, 'A Departure from History: Kashmiri Pandits, 1990–2001', Contemporary South Asia 11:1 (2002); Rahul Pandita, Our Moon Has Blood Clots (2013)."
+      }
+    ],
+    "debate_note": "Both official J&K records and independent scholars confirm the near-total ethnic cleansing of the valley's Pandit minority; debates center on exact homicide counts and the administrative role of Governor Jagmohan versus militant intimidation.",
+    "status": "published",
+    "reviewer": "Editorial Board — Contemporary South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "pakistan-sindh-blasphemy-conversions-1992",
+    "title": "Blasphemy-Law Mob Violence, Temple Attacks & Forced Conversions in Sindh/Pakistan",
+    "title_hi": "सिंध/पाकिस्तान में ईशनिंदा हिंसा, मंदिर हमले एवं बलपूर्वक धर्मांतरण",
+    "date_start": 1992,
+    "date_end": 2024,
+    "date_display": "1992–2024 CE (documented recurring pattern)",
+    "date_uncertainty": "Annual incident records compiled by HRCP and Pakistani parliamentary committees",
+    "place": "Ghotki, Umerkot, Larkana & Karak, Pakistan",
+    "lat": 28.006,
+    "lng": 69.315,
+    "era": "contemporary-period",
+    "region": "pakistan_post_1947",
+    "type": ["blasphemy_violence", "forced_conversion", "abduction", "temple_destruction", "state_discrimination"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Extremist mob factions, local seminary networks (e.g. Bharchundi Sharif), and discriminatory statutory frameworks",
+    "perpetrator_category": "modern_state_or_militant",
+    "victims": "Sindhi and Punjabi Hindu minorities, particularly Dalit/scheduled-caste Hindu minor girls and temple custodians",
+    "casualty_range": {
+      "low": 50,
+      "high": 300,
+      "basis": "HRCP and Movement for Solidarity and Peace document dozens of lynchings/targeted killings, dozens of temple attacks (e.g., 1992 post-Ayodhya, Larkana 2014, Ghotki 2019, Karak Shri Paramhans Samadhi 2020), and an estimated 300–1,000 minority girls forcibly converted/married annually across Pakistan."
+    },
+    "summary": "Independent monitoring by the Human Rights Commission of Pakistan (HRCP) and parliamentary inquiries document recurring mob attacks triggered by blasphemy allegations (Section 295-C)—including the 2019 Ghotki riots and 2020 burning of the Karak samadhi—alongside systematic abductions and underage forced conversions of Hindu girls in interior Sindh.",
+    "summary_hi": "पाकिस्तान मानवाधिकार आयोग (HRCP) की वार्षिक रिपोर्टों में सिंध व खैबर पख्तूनख्वा में ईशनिंदा आरोपों के बहाने भीड़ हिंसा, घोटकी (2019) व करक (2020) मंदिर हमलों तथा नाबालिग हिंदू लड़कियों के अपहरण व बलपूर्वक धर्मांतरण का निरंतर अभिलेखीकरण है।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "hrcp-minority-reports",
+        "citation": "Human Rights Commission of Pakistan (HRCP), State of Human Rights in Pakistan (Annual Reports, 1992–2024); National Commission for Human Rights Pakistan."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "hrcp-minority-reports",
+        "citation": "Farahnaz Ispahani, Purifying the Land of the Pure: A History of Pakistan's Religious Minorities (Oxford University Press, 2017); USCIRF Annual Reports."
+      }
+    ],
+    "debate_note": "HRCP and Pakistani civil society organizations themselves emphasize the failure of provincial assemblies to enforce anti-forced-conversion bills despite repeated judicial condemnations.",
+    "status": "published",
+    "reviewer": "Editorial Board — Contemporary South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "bangladesh-minorities-2001-2024",
+    "title": "Post-Election & Festival Attacks on Hindu Communities in Bangladesh (2001, 2021, 2024)",
+    "title_hi": "बांग्लादेश में हिंदू समुदायों और पूजा पंडालों पर हमले (2001, 2021, 2024)",
+    "date_start": 2001,
+    "date_end": 2024,
+    "date_display": "2001–2024 CE (major spikes in 2001, 2013, 2021, 2024)",
+    "date_uncertainty": "Exact incident dates logged by Ain o Salish Kendra (ASK) and Bangladesh judicial commission",
+    "place": "Comilla, Noakhali, Rangpur & Bhola, Bangladesh",
+    "lat": 23.46,
+    "lng": 91.18,
+    "era": "contemporary-period",
+    "region": "bangladesh_post_1947",
+    "type": ["riot", "temple_destruction", "blasphemy_violence", "state_discrimination", "exodus"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Political party cadres, Islamist extremist mobs, and local land-grabbers during periods of political unrest",
+    "perpetrator_category": "regional_or_mob",
+    "victims": "Bangladeshi Hindu minority communities, Durga Puja pandals, and rural Hindu homesteads",
+    "casualty_range": {
+      "low": 100,
+      "high": 500,
+      "basis": "Bangladesh's 2011 Judicial Inquiry Commission, Ain o Salish Kendra (ASK), and UN human rights monitors document over 3,600 attacks on Hindu homes, businesses, and temples between 2013 and 2021, plus 2021 Durga Puja attacks (Comilla/Noakhali) and August 2024 political-transition attacks."
+    },
+    "summary": "Monitoring by Bangladeshi rights group Ain o Salish Kendra (ASK), the 2011 Judicial Commission on the 2001 post-election pogroms, and international observers document recurrent waves of violence against Bangladeshi Hindus—including the 2001 election reprisals, the 2021 Durga Puja attacks sparked by a staged blasphemy rumor in Comilla, and widespread attacks on minority homes and shrines during the August 2024 political upheaval. Bangladesh's Hindu population share declined from ~22% in 1951 to ~7.95% in the 2022 census.",
+    "summary_hi": "आइन ओ सालिश केंद्र (ASK) और बांग्लादेश न्यायिक आयोग की रिपोर्टों में 2001 के चुनावोत्तर हमलों, 2021 में कोमिला में दुर्गा पूजा पंडालों पर ईशनिंदा अफवाह के बाद हुई हिंसा और अगस्त 2024 के राजनीतिक उथल-पुथल के दौरान हिंदू घरों व मंदिरों पर हमलों का दस्तावेजीकरण है।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "hrcp-minority-reports",
+        "citation": "Ain o Salish Kendra (ASK) Annual Minority Violence Reports (2001–2024); Bangladesh High Court Judicial Inquiry Commission Report (2011)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "hrcp-minority-reports",
+        "citation": "Abul Barkat et al., Deprivation of Hindu Minority in Bangladesh: Living with Vested Property (2008); Ali Riaz, Religion and Politics in South Asia."
+      }
+    ],
+    "debate_note": "Bangladeshi scholars highlight the interaction of the Vested Property Act (descended from Pakistan's 1965 Enemy Property Ordinance), electoral polarization, and social-media blasphemy rumors in driving chronic demographic out-migration.",
+    "status": "published",
+    "reviewer": "Editorial Board — Contemporary South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "afghan-hindu-sikh-exodus-1992",
+    "title": "Collapse and Near-Total Exodus of Afghan Hindu & Sikh Communities",
+    "title_hi": "अफ़ग़ान हिंदू एवं सिख समुदायों का विस्थापन और पलायन",
+    "date_start": 1992,
+    "date_end": 2023,
+    "date_display": "1992–2023 CE",
+    "date_uncertainty": "Spans civil war (1992), first Taliban rule (1996–2001), ISIS-K attacks (2018–2022), and post-2021 exodus",
+    "place": "Kabul, Jalalabad & Kandahar (Gandhara / Afghanistan)",
+    "lat": 34.525,
+    "lng": 69.178,
+    "era": "contemporary-period",
+    "region": "gandhara_afghanistan",
+    "type": ["exodus", "massacre", "state_discrimination", "temple_destruction"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Mujahideen factions, Taliban regime (1996–2001, 2021–), and ISIS-Khorasan militants",
+    "perpetrator_category": "modern_state_or_militant",
+    "victims": "Historic Afghan Hindu and Sikh merchant and temple communities (population fell from ~200,000+ in 1970s to <100 by 2023)",
+    "casualty_range": {
+      "low": 150,
+      "high": 1000,
+      "basis": "Includes 1992 civil-war shelling of Kabul temples, 2018 Jalalabad suicide bombing (19 killed), 2020 Kabul Gurdwara Har Rai Sahib attack (25 killed), and 2022 Karte Parwan attack, combined with property confiscation and near-complete emigration."
+    },
+    "summary": "Once numbering over 200,000 across Kabul, Jalalabad, Ghazni, and Kandahar, Afghanistan's historic Hindu and Sikh communities faced systematic property seizure during the 1992 Mujahideen civil war, discriminatory yellow-badge edicts under the 2001 Taliban regime, and lethal ISIS-K terrorist attacks in 2018–2022—reducing the community inside Afghanistan to fewer than a few dozen individuals by 2023.",
+    "summary_hi": "1970 के दशक में लगभग 2 लाख की आबादी वाले अफ़ग़ानिस्तान के ऐतिहासिक हिंदू व सिख समुदाय 1992 के गृहयुद्ध, तालिबान शासन के भेदभावपूर्ण आदेशों और 2018–2022 के आईएसआईएस-के आतंकी हमलों के कारण लगभग पूर्णतः पलायन कर चुके हैं।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "hrcp-minority-reports",
+        "citation": "UNAMA Human Rights Reports on Afghanistan (2018–2023); USCIRF Afghanistan Religious Freedom Dossiers."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "hrcp-minority-reports",
+        "citation": "Inderjeet Singh, Afghan Hindus and Sikhs: History of a Thousand Years (2019); Roger Ballard, diaspora demographic surveys."
+      }
+    ],
+    "debate_note": "Demonstrates the near-total disappearance of a millennia-old Gandharan Hindu-Sikh presence within a single generation due to overlapping civil war, state discrimination, and extremist terrorism.",
+    "status": "published",
+    "reviewer": "Editorial Board — Contemporary South Asia Desk",
+    "last_updated": "2025-02-14"
+  },
+  {
+    "id": "unverified-local-oral-example",
+    "title": "[CMS Example — Unverified] Unsourced Local Oral Account of Medieval Shrine Abandonment",
+    "title_hi": "[CMS उदाहरण — असत्यापित] मध्यकालीन मंदिर परित्याग की अस्रोत स्थानीय मौखिक परंपरा",
+    "date_start": 1450,
+    "date_end": 1460,
+    "date_display": "c. 1450s CE (unverified)",
+    "date_uncertainty": "No primary chronicle or epigraphic date found",
+    "place": "Malwa Borderland (Unverified)",
+    "lat": 23.18,
+    "lng": 75.78,
+    "era": "delhi-regional-sultanates",
+    "region": "malwa",
+    "type": ["temple_destruction"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Unverified local raiding party",
+    "perpetrator_category": "sultanate",
+    "victims": "Local rural temple community (uncorroborated)",
+    "casualty_range": {
+      "low": 0,
+      "high": 0,
+      "basis": "No primary or modern scholarly citation located; retained solely in CMS unverified queue to demonstrate anti-hallucination gate."
+    },
+    "summary": "This draft entry illustrates the archive's Anti-Hallucination Policy: because it lacks both a verified primary source and a modern scholarly citation, it is automatically assigned status 'unverified' and strictly excluded from the public map and public statistics until corroborated.",
+    "summary_hi": "यह ड्राफ्ट प्रविष्टि अभिलेखागार के असत्यापित-अवरोध नियम को दर्शाती है: प्राथमिक और आधुनिक शोध स्रोत के अभाव में इसे सार्वजनिक मानचित्र से बाहर रखा गया है।",
+    "confidence": "traditional account",
+    "primary_sources": [],
+    "modern_sources": [],
+    "debate_note": "Hidden from public map per Anti-Hallucination Rule #3 (No source = status 'unverified').",
+    "status": "unverified",
+    "reviewer": "Pending Source Verification",
+    "last_updated": "2025-02-14"
+  }
+]
