@@ -38,13 +38,14 @@ export function TopNav({
   return (
     <header className="sticky top-0 z-30 bg-[#F8F6F1]/95 backdrop-blur-sm border-b border-[#DDD7CB]">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3 md:gap-8">
-        {/* Zone 1: Single-line brand wordmark */}
+        {/* Zone 1: Single-line Devanagari brand wordmark */}
         <button
           type="button"
           onClick={() => handleNav('atlas')}
-          className="font-serif text-lg sm:text-xl lg:text-2xl font-semibold tracking-tight text-[#1C1917] hover:text-[#7C2D12] transition-colors whitespace-nowrap truncate max-w-[195px] sm:max-w-none shrink text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A]"
+          aria-label="भारत"
+          className="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-[#1C1917] hover:text-[#7C2D12] transition-colors whitespace-nowrap shrink-0 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A]"
         >
-          {t.brand}
+          भारत
         </button>
 
         {/* Zone 2: 5 concise single-line text nav links */}

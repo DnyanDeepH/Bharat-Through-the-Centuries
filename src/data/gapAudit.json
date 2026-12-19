@@ -119,71 +119,99 @@
       "expected_year": "1989–2024 CE",
       "matched_event_ids": ["kashmiri-pandit-exodus-1990", "pakistan-sindh-blasphemy-conversions-1992", "bangladesh-minorities-2001-2024", "afghan-hindu-sikh-exodus-1992"],
       "notes": "Sourced via NHRC India, HRCP, ASK Bangladesh, and UNAMA."
+    },
+    {
+      "id": "audit-kangra-1009",
+      "era": "early-arab-ghaznavid",
+      "expected_event_name": "Mahmud of Ghazni's Capture of Kangra (Nagarkot, 1009 CE)",
+      "expected_year": "1009 CE",
+      "matched_event_ids": ["kangra-nagarkot-1009"],
+      "notes": "Fills Western Himalaya region cell; verified via Al-Utbi and André Wink."
+    },
+    {
+      "id": "audit-malik-kafur-1310",
+      "era": "delhi-regional-sultanates",
+      "expected_event_name": "Malik Kafur's Southern Campaigns (Chidambaram, Srirangam & Madurai)",
+      "expected_year": "1310–1311 CE",
+      "matched_event_ids": ["malik-kafur-south-1310"],
+      "notes": "Verified via Amir Khusrau's Khaza'in al-Futuh, Koyil Olugu, and Richard Eaton."
+    },
+    {
+      "id": "audit-talikota-1565",
+      "era": "mughal-empire",
+      "expected_event_name": "Post-Battle Sack of Vijayanagara / Hampi (1565 CE)",
+      "expected_year": "1565 CE",
+      "matched_event_ids": ["vijayanagara-talikota-1565"],
+      "notes": "Verified via Ferishta (flagged partly legendary for earlier eras) and Eaton & Wagoner (2014)."
+    },
+    {
+      "id": "audit-kalapahad-1568",
+      "era": "mughal-empire",
+      "expected_event_name": "Kalapahad's Raid on Puri Jagannath & Konark (1568 CE)",
+      "expected_year": "1568 CE",
+      "matched_event_ids": ["kalapahad-odisha-1568"],
+      "notes": "Cross-checked between Madala Panji, Akbarnama, and Hermann Kulke."
+    },
+    {
+      "id": "audit-mir-jumla-1662",
+      "era": "mughal-empire",
+      "expected_event_name": "Mir Jumla's Invasion of Ahom Assam & Garhgaon (1662–1663 CE)",
+      "expected_year": "1662–1663 CE",
+      "matched_event_ids": ["mir-jumla-assam-1662"],
+      "notes": "Fills Assam region cell; verified via Shihabuddin Talish and Edward Gait."
+    },
+    {
+      "id": "audit-tipu-paired-1788",
+      "era": "british-eic",
+      "expected_event_name": "Tipu Sultan: Malabar/Coorg Campaigns Paired with Sringeri Protection",
+      "expected_year": "1784–1793 CE",
+      "matched_event_ids": ["tipu-malabar-coorg-1788", "tipu-sringeri-contextual-1791"],
+      "notes": "Balanced dual entry capturing contested wartime coercion alongside Sringeri Matha restoration grants."
+    },
+    {
+      "id": "audit-orissa-famine-1866",
+      "era": "british-crown",
+      "expected_event_name": "Orissa Famine of 1866 (Na'anka Durbhiksha)",
+      "expected_year": "1866 CE",
+      "matched_event_ids": ["orissa-famine-1866"],
+      "notes": "Tagged 'Indians broadly (Hindus among victims)' via 1867 Campbell Commission Report and Bidyut Mohanty."
+    },
+    {
+      "id": "audit-east-bengal-1950",
+      "era": "partition-post-independence",
+      "expected_event_name": "1950 East Bengal (Barisal, Dhaka, Sylhet) Riots & Refugee Wave",
+      "expected_year": "1950 CE",
+      "matched_event_ids": ["east-bengal-1950"],
+      "notes": "Sourced via Jogendra Nath Mandal resignation letter, Parliamentary Debates, and Joya Chatterji."
     }
   ],
   "possible_omissions": [
     {
-      "id": "omit-malik-kafur-1310",
+      "id": "omit-madurai-sultanate-1342",
       "era": "delhi-regional-sultanates",
       "region": "tamil_nadu",
-      "title": "Malik Kafur's Southern Campaigns (Dwarasamudra, Chidambaram, Srirangam & Madurai, 1310–1311 CE)",
-      "period": "1310–1311 CE",
-      "reason_flagged": "Tamil Nadu & Karnataka cells in Sultanate era currently marked 'no source found' in sample release; major primary accounts exist.",
-      "candidate_sources": "Amir Khusrau (Khaza'in al-Futuh), Koyil Olugu, Madhuravijayam, Richard Eaton (2000)."
+      "title": "Madurai Sultanate Rule & Ibn Battuta Eyewitness Account (1335–1378 CE)",
+      "period": "1335–1378 CE",
+      "reason_flagged": "Distinct from Malik Kafur's 1311 raid; awaits dedicated dual-sourced entry synthesizing Ibn Battuta's Rihla and Gangadevi's Madhuravijayam.",
+      "candidate_sources": "Ibn Battuta (Rihla), Gangadevi (Madhuravijayam), K. A. Nilakanta Sastri."
     },
     {
-      "id": "omit-talikota-1565",
+      "id": "omit-gujarat-muzaffarid-1415",
       "era": "delhi-regional-sultanates",
-      "region": "karnataka",
-      "title": "Post-Battle Sack of Vijayanagara / Hampi (1565 CE)",
-      "period": "1565 CE",
-      "reason_flagged": "Major Deccan-Karnataka urban destruction and temple desecration event pending full double-source verification entry.",
-      "candidate_sources": "Ferishta, Cesare Federici, Robert Sewell, Richard Eaton & Phillip Wagoner (Power, Memory, Architecture)."
+      "region": "gujarat",
+      "title": "Gujarat Sultanate Campaigns at Sidhpur & Girnar (1415–1472 CE)",
+      "period": "1415–1472 CE",
+      "reason_flagged": "Phase 2 regional expansion item covering Ahmad Shah I and Mahmud Begada campaigns alongside Sanskrit praśasti inscriptions.",
+      "candidate_sources": "Mirat-i-Sikandari, Epigraphia Indica, Aparna Kapadia."
     },
     {
-      "id": "omit-tipu-malabar-coorg-1788",
+      "id": "omit-madras-deccan-1740",
       "era": "british-eic",
-      "region": "kerala",
-      "title": "Tipu Sultan's Campaigns in Coorg, Malabar, and Mangalore (1784–1790 CE)",
-      "period": "1784–1790 CE",
-      "reason_flagged": "Heavily contested historiographical topic requiring dual entry: forced conversions/temple raids in Malabar & Coorg alongside protective grants to Sringeri Matha.",
-      "candidate_sources": "Kirmani (Nishan-i-Haidari), Tipu's Persian correspondence, Kate Brittlebank, Mohibbul Hasan."
-    },
-    {
-      "id": "omit-kalapahad-odisha-1568",
-      "era": "mughal-empire",
-      "region": "odisha",
-      "title": "Bengal Sultanate (Sulaiman Karrani / Kalapahad) Raid on Puri Jagannath & Konark (1568 CE)",
-      "period": "1568 CE",
-      "reason_flagged": "Odisha region lacks a 16th-century sourced event in the initial 25-event release.",
-      "candidate_sources": "Madala Panji, Akbarnama, Hermann Kulke (Kings and Cults)."
-    },
-    {
-      "id": "omit-east-bengal-1950",
-      "era": "partition-post-independence",
-      "region": "bangladesh_post_1947",
-      "title": "1950 East Bengal (Barisal, Dhaka, Sylhet) Riots & Refugee Wave",
-      "period": "February–March 1950 CE",
-      "reason_flagged": "Triggered the Nehru–Liaquat Pact and displaced over 1 million Bengali Hindus; scheduled for Phase 2 ingestion.",
-      "candidate_sources": "Jogendra Nath Mandal Resignation Letter (Oct 1950), Indian Parliamentary Debates (1950), Joya Chatterji."
-    },
-    {
-      "id": "omit-orissa-famine-1866",
-      "era": "british-crown",
-      "region": "odisha",
-      "title": "Orissa Famine of 1866 (Na'anka Durbhiksha)",
-      "period": "1866 CE",
-      "reason_flagged": "Killed roughly one-third of Odisha's population (~1 million) due to colonial administrative refusal to import rice during monsoon closure.",
-      "candidate_sources": "Report of the Commissioners Appointed to Enquire into the Famine in Bengal and Orissa (1867); Bidyut Mohanty."
-    },
-    {
-      "id": "omit-assam-mughal-1662",
-      "era": "mughal-empire",
-      "region": "assam",
-      "title": "Mir Jumla's Invasion of Assam & Destruction of Temples at Garhgaon (1662–1663 CE)",
-      "period": "1662–1663 CE",
-      "reason_flagged": "Assam region currently has zero filled cells in the matrix; primary chronicles (Fathiyya-i-Ibriyya & Ahom Buranjis) await coding.",
-      "candidate_sources": "Shihabuddin Talish (Fathiyya-i-Ibriyya), Ahom Buranjis, Edward Gait, Jadunath Sarkar."
+      "region": "malwa",
+      "title": "Central India & Malwa Agrarian Disruptions / Pindari Raids (1795–1818 CE)",
+      "period": "1795–1818 CE",
+      "reason_flagged": "Malwa region currently lacks a published record in the late-18th/early-19th century archive slice.",
+      "candidate_sources": "John Malcolm (Memoir of Central India), Stewart Gordon (The Marathas)."
     }
   ]
 }

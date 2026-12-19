@@ -404,5 +404,77 @@
     "reliability": "modern_scholarship",
     "reliability_note": "Modern archival scholarship on British colonial reprisals in 1857, the 1919 Jallianwala Bagh massacre, and indenture systems (Hugh Tinker, A New System of Slavery).",
     "regions_covered": ["gangetic_plain", "punjab", "bengal", "kerala"]
+  },
+  {
+    "id": "amir-khusrau-khazain",
+    "title": "Khaza'in al-Futuh (Tarikh-i-Alai)",
+    "author": "Amir Khusrau Dehlawi",
+    "period_or_year": "1311 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Contemporary Khalji court prose chronicle recording Malik Kafur's southern expeditions to Dwarasamudra, Chidambaram, Srirangam, and Madurai.",
+    "caveats": "Written in ornate panegyric Persian praising Sultan Alauddin Khalji; treasure and casualty totals reflect rhetorical triumphalism.",
+    "regions_covered": ["deccan", "karnataka", "tamil_nadu"]
+  },
+  {
+    "id": "madala-panji",
+    "title": "Madala Panji (Puri Jagannath Temple Chronicle)",
+    "author": "Deula Karana & Tadhau Karana scribes (Puri)",
+    "period_or_year": "16th–18th c. CE (compiled palm-leaf annals)",
+    "category": "primary",
+    "reliability": "partly_legendary",
+    "reliability_note": "Temple institutional palm-leaf chronicle of Odisha recording rituals, royal grants, and the 1568 raid by Kalapahad's forces.",
+    "caveats": "Earlier dynasties include retrospective legend; 16th-century entries must be cross-checked with Akbarnama and contemporary inscriptions.",
+    "regions_covered": ["odisha"]
+  },
+  {
+    "id": "shihabuddin-talish",
+    "title": "Fathiyya-i-Ibriyya (Tarikh-i-Asham)",
+    "author": "Shihabuddin Ahmad Talish",
+    "period_or_year": "1663 CE",
+    "category": "primary",
+    "reliability": "contemporary_chronicle",
+    "reliability_note": "Eyewitness Persian campaign diary kept by a Mughal news-writer accompanying Mir Jumla's invasion of Ahom Assam.",
+    "regions_covered": ["assam", "bengal"]
+  },
+  {
+    "id": "tipu-sringeri-letters",
+    "title": "Tipu Sultan's Official Correspondence & Sringeri Sharada Peetham Letters (incl. Kirkpatrick 1811; B. L. Rice 1916)",
+    "author": "Tipu Sultan; Mysore Palace & Sringeri Matha Archives",
+    "period_or_year": "1784–1798 CE",
+    "category": "primary",
+    "reliability": "archival_official",
+    "reliability_note": "Authenticated royal letters and temple archive sanads documenting both stern punitive campaigns in Malabar/Coorg and protective grants restoring Sringeri Matha (1791–1793).",
+    "regions_covered": ["kerala", "karnataka"]
+  },
+  {
+    "id": "orissa-famine-1867-report",
+    "title": "Report of the Commissioners Appointed to Enquire into the Famine in Bengal and Orissa in 1866",
+    "author": "George Campbell (Chairman), Government of India",
+    "period_or_year": "1867",
+    "category": "primary",
+    "reliability": "commission_report",
+    "reliability_note": "Official British parliamentary inquiry documenting administrative failure to import rice, monsoon port closure, and massive mortality during the 1866 Na'anka Famine.",
+    "regions_covered": ["odisha", "bengal"]
+  },
+  {
+    "id": "eaton-wagoner-2014",
+    "title": "Power, Memory, Architecture: Contested Sites on India's Deccan Plateau, 1300–1600",
+    "author": "Richard M. Eaton & Phillip B. Wagoner",
+    "period_or_year": "2014 (Oxford University Press)",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Rigorous archaeological and archival analysis of Vijayanagara, Talikota (1565), and Deccan Sultanate political-architectural dynamics.",
+    "regions_covered": ["karnataka", "deccan", "tamil_nadu"]
+  },
+  {
+    "id": "kulke-brittlebank-mohanty",
+    "title": "Kings and Cults (Hermann Kulke); Tipu Sultan's Search for Legitimacy (Kate Brittlebank); Orissa Famine of 1866 (Bidyut Mohanty); A History of Assam (Edward Gait)",
+    "author": "Hermann Kulke (1993); Kate Brittlebank (1997); Mohibbul Hasan (1951); Bidyut Mohanty (1993); Edward Gait (1906)",
+    "period_or_year": "1906–1997",
+    "category": "modern",
+    "reliability": "modern_scholarship",
+    "reliability_note": "Peer-reviewed regional monographs covering Odisha temple cults, Tipu Sultan's dual Malabar/Sringeri record, the 1866 Orissa Famine, and Ahom–Mughal conflict in Assam.",
+    "regions_covered": ["odisha", "kerala", "karnataka", "assam"]
   }
 ]

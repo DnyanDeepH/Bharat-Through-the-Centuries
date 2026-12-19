@@ -1462,6 +1462,402 @@
     "last_updated": "2025-02-14"
   },
   {
+    "id": "kangra-nagarkot-1009",
+    "title": "Mahmud of Ghazni's Capture & Plunder of Kangra (Nagarkot) Fortress Temple",
+    "title_hi": "महमूद गजनवी द्वारा कांगड़ा (नगरकोट) दुर्ग एवं मंदिर की लूट",
+    "date_start": 1009,
+    "date_end": 1009,
+    "date_display": "1009 CE",
+    "date_uncertainty": "Dated to 400 AH (1009 CE) in contemporary Ghaznavid accounts",
+    "place": "Kangra / Nagarkot (Himachal Pradesh, Western Himalaya)",
+    "lat": 32.099,
+    "lng": 76.269,
+    "era": "early-arab-ghaznavid",
+    "region": "himalaya",
+    "type": ["temple_destruction", "massacre"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Ghaznavid army under Sultan Mahmud of Ghazni",
+    "perpetrator_category": "arab_ghaznavid",
+    "victims": "Hindu Shahi garrison defenders and priests of the Nagarkot hill shrine (Bhima-nagara)",
+    "casualty_range": {
+      "low": 100,
+      "high": 1000,
+      "basis": "Utbi emphasizes immense gold, silver, and jewel treasure seized from the lightly defended fortress treasury after Hindu Shahi defeat at Waihind; exact fatalities are unquantified in modern estimates."
+    },
+    "summary": "Following his victory over the Hindu Shahi ruler Anandapala, Mahmud of Ghazni marched into the Kangra Valley and seized the fortified mountain shrine of Nagarkot (Bhima-nagara). Contemporary secretary Al-Utbi describes vast accumulated bullion and sacred offerings removed to Ghazni, marking one of the earliest recorded Ghaznavid incursions into the Western Himalayan foothills.",
+    "summary_hi": "हिंदू शाही शासक आनंदपाल पर विजय के बाद महमूद गजनवी ने कांगड़ा घाटी के नगरकोट (भीमनगर) दुर्ग-मंदिर पर आक्रमण किया। समकालीन लेखक अल-उत्बी के अनुसार वहाँ से अपार धन-संपत्ति लूटी गई और यह पश्चिमी हिमालय में प्रारंभिक गजनवी अभियान था।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "utbi-yamini",
+        "citation": "Al-Utbi, Kitab-i-Yamini, account of the expedition against Bhima-nagara (Nagarkot, 1009 CE)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "wink-al-hind",
+        "citation": "André Wink, Al-Hind: The Making of the Indo-Islamic World, Vol. 2 (1997), ch. 4 on Ghaznavid hill-fort raids."
+      }
+    ],
+    "debate_note": "Modern historians note that Kangra's immense treasury reflected generations of royal Hindu Shahi deposits inside a natural hill citadel, explaining why Mahmud prioritized rapid seizure and transport rather than permanent Himalayan annexation.",
+    "status": "published",
+    "reviewer": "Editorial Board — Medieval North India Desk",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "id": "malik-kafur-south-1310",
+    "title": "Malik Kafur's Southern Campaigns (Dwarasamudra, Chidambaram, Srirangam & Madurai)",
+    "title_hi": "मलिक काफूर के दक्षिण अभियान (द्वारसमुद्र, चिदंबरम, श्रीरंगम और मदुरै)",
+    "date_start": 1310,
+    "date_end": 1311,
+    "date_display": "1310–1311 CE",
+    "date_uncertainty": "Well-dated campaign diary spanning late 1310 to April 1311 CE",
+    "place": "Srirangam, Chidambaram & Madurai (Tamil Nadu) and Dwarasamudra",
+    "lat": 10.862,
+    "lng": 78.69,
+    "era": "delhi-regional-sultanates",
+    "region": "tamil_nadu",
+    "type": ["temple_destruction", "massacre"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Delhi Sultanate expeditionary army under Malik Kafur (for Alauddin Khalji)",
+    "perpetrator_category": "sultanate",
+    "victims": "Temple priests, defenders, and urban shrine precincts across Hoysala and Pandya territories",
+    "casualty_range": {
+      "low": 500,
+      "high": 5000,
+      "basis": "Amir Khusrau records shrine plunder and fighting at Chidambaram, Srirangam, and Madurai without reliable civilian tallies; local temple chronicles preserve memory of icon evacuation and priest deaths."
+    },
+    "summary": "Sent south by Sultan Alauddin Khalji to extract tribute and treasure from the Hoysala and Pandya kingdoms, Malik Kafur's army reached Dwarasamudra and marched deep into Tamil Nadu. Court chronicler Amir Khusrau boasts of the stripping of golden roofs at Chidambaram and the sacking of shrines at Srirangam and Madurai (also recalled in the Srirangam temple chronicle Koyil Olugu), while Tamil sources record the later evacuation of the Ranganatha utsava murti for decades.",
+    "summary_hi": "अलाउद्दीन खिलजी के सेनापति मलिक काफूर ने 1310–1311 ई. में होयसल और पांड्य राज्यों पर अभियान किया। अमीर खुसरो की 'खज़ाइन-उल-फ़ुतूह' में चिदंबरम, श्रीरंगम और मदुरै के मंदिरों की लूट का वर्णन है, जबकि कोइल ओलुगु में देव-विग्रहों को सुरक्षित स्थान पर ले जाने का उल्लेख है।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "amir-khusrau-khazain",
+        "citation": "Amir Khusrau, Khaza'in al-Futuh (1311 CE), account of the Ma'bar expedition."
+      },
+      {
+        "source_id": "temple-inscriptions",
+        "citation": "Koyil Olugu (Srirangam temple chronicle) & Pandya-period lithic restoration inscriptions."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "eaton-2000",
+        "citation": "Richard M. Eaton, 'Temple Desecration and Indo-Muslim States' (2000); Peter Jackson, The Delhi Sultanate (1999)."
+      }
+    ],
+    "debate_note": "Historians emphasize that Malik Kafur's expedition was rapid, tribute-driven, and temporary, unlike later sustained conquest under the short-lived Madurai Sultanate (1335–1378 CE); both economic extraction and symbolic destruction of royal Pandya shrines are attested.",
+    "status": "published",
+    "reviewer": "Editorial Board — South India Desk",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "id": "vijayanagara-talikota-1565",
+    "title": "Post-Battle Sack & Destruction of Vijayanagara (Hampi)",
+    "title_hi": "तालीकोटा के पश्चात विजयनगर (हम्पी) का विध्वंस और लूट",
+    "date_start": 1565,
+    "date_end": 1565,
+    "date_display": "January–July 1565 CE",
+    "date_uncertainty": "Battle fought 23 January 1565; occupation and looting continued for several months",
+    "place": "Vijayanagara / Hampi (Karnataka)",
+    "lat": 15.335,
+    "lng": 76.46,
+    "era": "mughal-empire",
+    "region": "karnataka",
+    "type": ["temple_destruction", "massacre", "exodus"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Coalition armies of the Deccan Sultanates (Bijapur, Ahmadnagar, Golconda, Bidar)",
+    "perpetrator_category": "sultanate",
+    "victims": "Citizens, merchants, priests, and monumental temple complexes of Vijayanagara",
+    "casualty_range": {
+      "low": 10000,
+      "high": 40000,
+      "basis": "Includes battlefield casualties under Rama Raya and subsequent sack/displacement of one of the world's largest early-modern cities; European traveler Cesare Federici (1567) noted the city remained largely abandoned."
+    },
+    "summary": "Following the defeat and execution of regent Rama Raya at the Battle of Talikota (Rakshasi–Tangadi) in January 1565, allied forces of the Deccan Sultanates entered the undefended imperial capital of Vijayanagara. Over several months, royal palaces, bazaars, and major shrines including the Vitthala complex suffered burning, defacement, and looting; the Aravidu dynasty relocated south to Penukonda, and the sprawling capital never recovered.",
+    "summary_hi": "जनवरी 1565 में तालीकोटा (राक्षसी-तंगड़ी) के युद्ध में राम राय की पराजय के बाद दक्कन सल्तनतों की संयुक्त सेनाओं ने विजयनगर राजधानी में महीनों तक लूटपाट और विध्वंस किया। विट्ठल सहित अनेक मंदिर क्षतिग्रस्त हुए और राजधानी स्थायी रूप से उजड़ गई।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "ferishta",
+        "citation": "Muhammad Qasim Ferishta, Tarikh-i-Ferishta (c. 1606–1611 CE), account of the battle of Talikota and occupation of Vijayanagara."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "eaton-wagoner-2014",
+        "citation": "Richard M. Eaton & Phillip B. Wagoner, Power, Memory, Architecture (2014), analysis of Hampi's archaeological destruction and political aftermath."
+      }
+    ],
+    "debate_note": "Eaton and Wagoner distinguish between targeted destruction of Rama Raya's royal core and selective survival of structures such as Virupaksha Temple, arguing the coalition acted primarily to break imperial hegemony, while also acknowledging catastrophic civilian displacement and lasting damage to Hindu monumental heritage.",
+    "status": "published",
+    "reviewer": "Editorial Board — Deccan & South India Desk",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "id": "kalapahad-odisha-1568",
+    "title": "Bengal Sultanate Raid on Puri Jagannath & Konark Under Kalapahad",
+    "title_hi": "बंगाल सल्तनत (कालापहाड़) का पुरी जगन्नाथ और कोणार्क पर आक्रमण",
+    "date_start": 1568,
+    "date_end": 1568,
+    "date_display": "1568 CE",
+    "date_uncertainty": "Confirmed across Odisha temple annals and Mughal chronicles for 1568 CE",
+    "place": "Puri & Konark (Odisha)",
+    "lat": 19.805,
+    "lng": 85.818,
+    "era": "mughal-empire",
+    "region": "odisha",
+    "type": ["temple_destruction", "massacre"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Bengal Sultanate forces under Sulaiman Khan Karrani led by general Kalapahad",
+    "perpetrator_category": "sultanate",
+    "victims": "Puri Jagannath shrine clergy, Gajapati defenders, and coastal temples of Odisha",
+    "casualty_range": {
+      "low": 200,
+      "high": 2000,
+      "basis": "Exact civilian fatalities are not systematically tabulated; Madala Panji and regional histories document temple desecration, burning of sacred wooden images, and temporary cessation of Jagannath worship."
+    },
+    "summary": "After defeating Odisha's Gajapati ruler Mukunda Deva in 1568, forces of Bengal Sultan Sulaiman Khan Karrani under his commander Kalapahad advanced upon Puri. According to the temple chronicle Madala Panji and later regional accounts, the attackers desecrated the Jagannath temple precincts, destroyed the sacred wooden murtis after they had been hurriedly moved to hideouts, and damaged coastal shrines including Konark before ritual worship was restored decades later under the Khurda kings.",
+    "summary_hi": "1568 ई. में बंगाल के सुल्तान सुलेमान कररानी के सेनापति कालापहाड़ की सेना ने ओडिशा पर विजय के दौरान पुरी जगन्नाथ मंदिर परिसर को क्षति पहुँचाई। मदाला पांजी के अनुसार पूजा कुछ समय के लिए स्थगित हुई, जिसे बाद में खुरदा के राजाओं ने पुनः स्थापित किया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "madala-panji",
+        "citation": "Madala Panji (Puri Jagannath Temple Chronicle), entry on the 1568 CE Kalapahad raid and suspension of rites."
+      },
+      {
+        "source_id": "akbarnama",
+        "citation": "Abul Fazl, Akbarnama, notes on Sulaiman Karrani's conquest of Orissa (1568 CE)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "kulke-brittlebank-mohanty",
+        "citation": "Hermann Kulke, Kings and Cults: State Formation and Legitimation in India and Southeast Asia (1993), chapters on Puri and the Gajapati state."
+      }
+    ],
+    "debate_note": "Kulke notes that later oral tradition expanded Kalapahad's legendary role across dozens of unrelated ruined temples, yet core primary records converge on a genuine 1568 desecration of Puri Jagannath tied to ending independent Gajapati kingship.",
+    "status": "published",
+    "reviewer": "Editorial Board — Eastern India Desk",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "id": "mir-jumla-assam-1662",
+    "title": "Mir Jumla's Invasion of Ahom Assam & Garhgaon Occupation",
+    "title_hi": "मीर जुमला का असम आक्रमण और गड़गाँव पर अधिकार",
+    "date_start": 1662,
+    "date_end": 1663,
+    "date_display": "1662–1663 CE",
+    "date_uncertainty": "Campaign spanned January 1662 to Treaty of Ghilajharighat, January 1663",
+    "place": "Garhgaon & Sivasagar (Upper Assam)",
+    "lat": 26.94,
+    "lng": 94.75,
+    "era": "mughal-empire",
+    "region": "assam",
+    "type": ["temple_destruction", "enslavement", "massacre"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "Mughal Bengal expeditionary army under Subahdar Mir Jumla II (reign of Aurangzeb)",
+    "perpetrator_category": "mughal",
+    "victims": "Ahom kingdom population, royal household, and local shrines in Upper Assam",
+    "casualty_range": {
+      "low": 3000,
+      "high": 15000,
+      "basis": "Includes combat losses, monsoon famine/disease affecting both sides, and forced war indemnities and captives described in Fathiyya-i-Ibriyya and Ahom Buranjis."
+    },
+    "summary": "Following orders from Emperor Aurangzeb to punish Ahom border incursions into Kamrup, Mughal governor Mir Jumla led a massive land-and-river force up the Brahmaputra to capture the Ahom capital Garhgaon in March 1662. Eyewitness chronicler Shihabuddin Talish records rich plunder, the temporary occupation of royal precincts and demolition of select shrines/images, and harsh tribute demands before relentless monsoon rains and Ahom guerrilla resistance forced Mughal withdrawal after the Treaty of Ghilajharighat (1663).",
+    "summary_hi": "औरंगज़ेब के शासनकाल में बंगाल के सूबेदार मीर जुमला ने 1662 ई. में अहोम राजधानी गड़गाँव पर अधिकार किया। प्रत्यक्षदर्शी शहाबुद्दीन तालिश की 'फ़थिया-ए-इबरिया' में लूटपाट, कुछ मंदिरों को क्षति और कठिन युद्ध-संधि का उल्लेख है, यद्यपि मानसून व अहोम प्रतिरोध के बाद मुगल सेना लौट गई।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "shihabuddin-talish",
+        "citation": "Shihabuddin Talish, Fathiyya-i-Ibriyya (1663 CE), eyewitness journal of the Garhgaon campaign."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "kulke-brittlebank-mohanty",
+        "citation": "Edward Gait, A History of Assam (1906), ch. 6; corroborated by Jadunath Sarkar, History of Aurangzib, Vol. 3."
+      }
+    ],
+    "debate_note": "Scholars note that this campaign was primarily an imperial frontier expansion against the Ahom state, which later reversed Mughal gains decisively under Lachit Borphukan at Saraighat (1671 CE). Civilian hardship from occupation and tribute affected all Assam communities.",
+    "status": "published",
+    "reviewer": "Editorial Board — Eastern India Desk",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "id": "tipu-malabar-coorg-1788",
+    "title": "Tipu Sultan's Punitive Campaigns in Malabar & Kodagu (Coorg)",
+    "title_hi": "मालाबार और कोडागु (कूर्ग) में टीपू सुल्तान के दंडात्मक अभियान",
+    "date_start": 1784,
+    "date_end": 1790,
+    "date_display": "1784–1790 CE",
+    "date_uncertainty": "Peak deportations and conversions recorded between 1785 and 1789 CE",
+    "place": "Kozhikode (Malabar, Kerala) & Kodagu (Coorg)",
+    "lat": 11.258,
+    "lng": 75.78,
+    "era": "british-eic",
+    "region": "kerala",
+    "type": ["forced_conversion", "temple_destruction", "enslavement", "exodus"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Mysore Sultanate armies and provincial officials under Tipu Sultan",
+    "perpetrator_category": "regional_or_mob",
+    "victims": "Rebellious Nair landholders, Kodava families, and coastal Hindu temples (alongside Mangalorean Christians)",
+    "casualty_range": {
+      "low": 5000,
+      "high": 30000,
+      "basis": "Includes wartime deaths, forced deportations to Srirangapatnam, and coerced conversions attested in Tipu's own letters; modern historians debate exact totals and distinguish political rebellion suppression from broad religious policy."
+    },
+    "summary": "During campaigns to subdue persistent uprisings against Mysorean taxation and sovereignty in Kodagu (Coorg) and northern Malabar, Tipu Sultan's forces deported thousands of civilians to Srirangapatnam, forcibly converted captured Nair and Kodava elites, and damaged several prominent Malabar temples. Contemporary letters in Tipu's own Persian correspondence explicitly boast of these punitive measures in rebellious districts.",
+    "summary_hi": "मैसूर शासन के विरुद्ध कोडागु और उत्तरी मालाबार के विद्रोहों को दबाने के दौरान 1784–1790 ई. के बीच टीपू सुल्तान की सेना ने बड़ी संख्या में लोगों को निर्वासित किया, कई नायर व कोडवा परिवारों का बलपूर्वक धर्मांतरण किया और कुछ मंदिरों को क्षति पहुँचाई।",
+    "confidence": "disputed",
+    "primary_sources": [
+      {
+        "source_id": "tipu-sringeri-letters",
+        "citation": "Tipu Sultan's Persian correspondence (William Kirkpatrick, Select Letters of Tippoo Sultan, 1811), letters on Calicut & Coorg."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "kulke-brittlebank-mohanty",
+        "citation": "Kate Brittlebank, Tipu Sultan's Search for Legitimacy (1997); Mohibbul Hasan, History of Tipu Sultan (1951)."
+      }
+    ],
+    "debate_note": "One of the most contested topics in South Indian historiography. Historians note that Tipu combined harsh, explicitly religious punishment against rebellious frontier regions (Malabar, Coorg, Mangalore Christians) with simultaneous land grants and patronage to loyal Hindu institutions inside Mysore—see the paired contextual record on Sringeri Matha (1791).",
+    "status": "published",
+    "reviewer": "Editorial Board — South India Desk",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "id": "tipu-sringeri-contextual-1791",
+    "title": "[Contextual Balance] Tipu Sultan's Restoration Grants & Protection of Sringeri Sharada Peetham",
+    "title_hi": "[संदर्भात्मक संतुलन] टीपू सुल्तान द्वारा शृंगेरी शारदा पीठ का संरक्षण और पुनर्निर्माण अनुदान",
+    "date_start": 1791,
+    "date_end": 1793,
+    "date_display": "1791–1793 CE",
+    "date_uncertainty": "Over 30 Kannada letters preserved continuously in the Sringeri Matha archive",
+    "place": "Sringeri Sharada Peetham (Chikkamagaluru, Karnataka)",
+    "lat": 13.416,
+    "lng": 75.252,
+    "era": "british-eic",
+    "region": "karnataka",
+    "type": ["contextual_protection"],
+    "target_scope": "Contextual historical record",
+    "perpetrator": "Tipu Sultan (protective royal grant following Pindari raid)",
+    "perpetrator_category": "regional_or_mob",
+    "victims": "No casualties by Mysore — counteracts 1791 Maratha Pindari raid on the monastery",
+    "casualty_range": {
+      "low": 0,
+      "high": 0,
+      "basis": "Contextual protection record preserved to show complex, non-monolithic state behavior; documents royal silver, cloth, and cash grants to reconsecrate Goddess Sharada."
+    },
+    "summary": "After irregular Pindari cavalry attached to a Maratha army raided the Sringeri Sharada Peetham in 1791, displacing the Shankaracharya and looting the shrine, Tipu Sultan sent urgent Kannada letters expressing distress, dispatching funds, silver, garments, and grain for the reconsecration of the Goddess Sharada image and protection of the monastery. Included as a required comparative record alongside the Malabar and Coorg campaigns.",
+    "summary_hi": "1791 ई. में मराठा सेना के साथ जुड़े पिंडारियों की लूट के बाद टीपू सुल्तान ने शृंगेरी शारदा पीठ के शंकराचार्य को अनेक कन्नड़ पत्र लिखकर देवी शारदा की पुनः प्रतिष्ठा हेतु धन, चाँदी और सुरक्षा प्रदान की। यह अभिलेख मालाबार अभियानों के साथ संतुलित ऐतिहासिक संदर्भ हेतु शामिल है।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "tipu-sringeri-letters",
+        "citation": "Sringeri Matha Kannada Sanads & Letters (ed. B. L. Rice & R. Narasimhachar, Annual Report of Mysore Archaeological Dept., 1916)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "kulke-brittlebank-mohanty",
+        "citation": "Kate Brittlebank, Tipu Sultan's Search for Legitimacy (1997), ch. on royal temple patronage and Sringeri."
+      }
+    ],
+    "debate_note": "Together with Tipu Sultan's Malabar and Coorg records, the Sringeri archive demonstrates that 18th-century South Asian rulers routinely blended pragmatic sovereignty-based patronage inside their core realm with coercive violence on contested frontiers.",
+    "status": "published",
+    "reviewer": "Editorial Board — Comparative Balance Desk",
+    "last_updated": "2026-12-19",
+    "is_contextual": true
+  },
+  {
+    "id": "orissa-famine-1866",
+    "title": "Orissa Famine of 1866 (Na'anka Durbhiksha)",
+    "title_hi": "1866 का ओडिशा अकाल (न'अंक दुर्भिक्ष)",
+    "date_start": 1866,
+    "date_end": 1866,
+    "date_display": "1866 CE",
+    "date_uncertainty": "Official inquiry dates acute mortality peak from March to November 1866",
+    "place": "Cuttack & Puri (Odisha)",
+    "lat": 20.462,
+    "lng": 85.883,
+    "era": "british-crown",
+    "region": "odisha",
+    "type": ["famine_policy"],
+    "target_scope": "Indians broadly (Hindus among victims)",
+    "perpetrator": "British Crown Bengal Presidency administration under Sir Cecil Beadon",
+    "perpetrator_category": "british_crown",
+    "victims": "Rural agrarian population of coastal Odisha (roughly one-third of the province perished)",
+    "casualty_range": {
+      "low": 800000,
+      "high": 1200000,
+      "basis": "1867 Campbell Famine Commission estimated approximately one million deaths (~25–33% of coastal Odisha's population) following failed 1865 monsoon, grain exports, and delayed relief imports."
+    },
+    "summary": "Following a severe 1865 drought and depleted rice reserves caused by unchecked grain exports, British provincial officials in Calcutta dismissed local warnings and adhered to free-market non-intervention. When monsoon storms closed Odisha's ports in spring 1866, emergency rice imports arrived too late; the subsequent 1867 Famine Commission censured senior colonial administrators for catastrophic inaction that killed roughly one million people.",
+    "summary_hi": "1865 के सूखे और खाद्यान्न निर्यात के बाद ब्रिटिश प्रशासन ने चेतावनी को अनदेखा कर बाजार में हस्तक्षेप नहीं किया। 1866 के मानसून में बंदरगाह बंद होने से सहायता समय पर नहीं पहुँच सकी और लगभग दस लाख लोगों की मृत्यु हुई।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "orissa-famine-1867-report",
+        "citation": "Report of the Commissioners Appointed to Enquire into the Famine in Bengal and Orissa in 1866 (Calcutta, 1867)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "kulke-brittlebank-mohanty",
+        "citation": "Bidyut Mohanty, 'Orissa Famine of 1866: Demographic and Economic Consequences', Economic and Political Weekly (1993)."
+      }
+    ],
+    "debate_note": "Widely regarded by economic historians as a defining example of colonial entitlement failure and ideological laissez-faire doctrine under British Crown rule, prompting creation of India's later Famine Codes—which nonetheless failed to avert subsequent mass famines.",
+    "status": "published",
+    "reviewer": "Editorial Board — Colonial History Desk",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "id": "east-bengal-1950",
+    "title": "1950 East Bengal (Barisal, Dhaka & Sylhet) Anti-Hindu Riots & Refugee Wave",
+    "title_hi": "1950 के पूर्वी बंगाल (बारिशाल, ढाका व सिलहट) दंगे एवं शरणार्थी पलायन",
+    "date_start": 1950,
+    "date_end": 1950,
+    "date_display": "February–March 1950 CE",
+    "date_uncertainty": "Violence peaked February–March 1950, culminating in the April 1950 Nehru–Liaquat Pact",
+    "place": "Barisal, Dhaka & Sylhet (East Pakistan / Bangladesh)",
+    "lat": 22.701,
+    "lng": 90.353,
+    "era": "partition-post-independence",
+    "region": "bangladesh_post_1947",
+    "type": ["riot", "massacre", "exodus", "abduction"],
+    "target_scope": "Hindus specifically targeted",
+    "perpetrator": "Armed mobs and Ansar paramilitary units amid East Pakistan state inaction",
+    "perpetrator_category": "modern_state_or_militant",
+    "victims": "Bengali Hindu communities across Barisal (Muladi, Kalshira), Dhaka, Chittagong, and Sylhet",
+    "casualty_range": {
+      "low": 2500,
+      "high": 10000,
+      "basis": "Official figures remained contested; Jogendra Nath Mandal's October 1950 resignation letter cites widespread village burnings and killings, while over 1 million Bengali Hindu refugees crossed into West Bengal during 1950."
+    },
+    "summary": "Following police-militia clashes in Kalshira (Khulna) in late 1949 and retaliatory rumours across both Bengals, widespread anti-Hindu violence broke out across Dhaka, Barisal, Sylhet, and Chittagong in February–March 1950. Over one million Hindus fled into West Bengal and Tripura (alongside reciprocal anti-Muslim violence in West Bengal and Assam), prompting the Nehru–Liaquat Pact (April 1950) and the October 1950 resignation of Pakistan's Law Minister Jogendra Nath Mandal.",
+    "summary_hi": "फ़रवरी–मार्च 1950 में पूर्वी पाकिस्तान (बारिशाल, ढाका, सिलहट) में व्यापक हिंदू-विरोधी हिंसा भड़की, जिसके कारण 10 लाख से अधिक बंगाली हिंदू पश्चिम बंगाल और त्रिपुरा पलायन कर गए। इस घटना से नेहरू-लियाक़त समझौता हुआ और पाकिस्तान के कानून मंत्री जोगेंद्र नाथ मंडल ने इस्तीफ़ा दिया।",
+    "confidence": "well-documented",
+    "primary_sources": [
+      {
+        "source_id": "partition-noakhali-records",
+        "citation": "Jogendra Nath Mandal, Resignation Letter to PM Liaquat Ali Khan (8 October 1950) & Indian Parliamentary Debates on East Bengal (1950)."
+      }
+    ],
+    "modern_sources": [
+      {
+        "source_id": "talbot-singh-2009",
+        "citation": "Joya Chatterji, The Spoils of Partition: Bengal and India, 1947–1967 (2007); Ian Talbot & Gurharpal Singh, The Partition of India (2009)."
+      }
+    ],
+    "debate_note": "Historians emphasize that the 1950 riots—occurring three years after Partition—decisively broke minority confidence in East Pakistan, turning temporary flight into permanent structural out-migration despite the bilateral Nehru–Liaquat Pact.",
+    "status": "published",
+    "reviewer": "Editorial Board — Modern South Asia Desk",
+    "last_updated": "2026-12-19"
+  },
+  {
     "id": "unverified-local-oral-example",
     "title": "[CMS Example — Unverified] Unsourced Local Oral Account of Medieval Shrine Abandonment",
     "title_hi": "[CMS उदाहरण — असत्यापित] मध्यकालीन मंदिर परित्याग की अस्रोत स्थानीय मौखिक परंपरा",

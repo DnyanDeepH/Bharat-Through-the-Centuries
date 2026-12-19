@@ -39,6 +39,22 @@ import {
   getRecommendedBandwidth,
   packEventTimelinePoints,
 } from './centuriesDensity';
+import historicalRoutesRaw from '../data/historicalRoutes.json';
+import heritageAndStoriesRaw from '../data/heritageAndStories.json';
+import {
+  buildRegionalImpactCards,
+  buildRouteSvgPath,
+  filterHistoricalRoutes,
+  type HistoricalRoute,
+} from './visualStories';
+import { getPlateForEra, MINIATURE_PLATES } from './visualPlates';
+import {
+  filterTempleHeritageSites,
+  getAllTempleHeritageSites,
+  getFeaturedShowcaseHeritageSites,
+  getHeritageTraditionCounts,
+  getRelatedHeritageSitesForEvent,
+} from './templeHeritage';
 import type { HistoricalEra, HistoricalEvent, SourceEntry, GapAuditItem } from '../types/archive';
 
 const events = eventsRaw as HistoricalEvent[];
@@ -250,4 +266,103 @@ test('centuriesDensity engine computes valid KDE curves, century zoom distributi
   for (const p of packed) {
     assert.ok(p.lane >= 0 && p.lane < 3);
   }
+});
+
+test('visualStories routes, regional impact cards, miniature plates, and JSON referential integrity are valid', () => {
+  const pub = getPublicEvents(events);
+  const pubIds = new Set(pub.map((e) => e.id));
+  const eraIds = new Set(eras.map((e) => e.id));
+  const routes = historicalRoutesRaw as HistoricalRoute[];
+
+  assert.ok(routes.length >= 8, 'Expected at least 8 historical campaign & exodus routes');
+  for (const r of routes) {
+    assert.ok(
+      pubIds.has(r.linked_event_id),
+      `Route ${r.id} references unknown or unpublished event ID: ${r.linked_event_id}`
+    );
+    assert.ok(r.waypoints.length >= 2, `Route ${r.id} must have >= 2 waypoints`);
+    const geom = buildRouteSvgPath(r, ([lng, lat]) => [lng * 10, lat * 10]);
+    assert.ok(geom && geom.svgPath.startsWith('M '), `Route ${r.id} failed to produce a valid SVG path`);
+  }
+
+  // Filtering routes by category and year ceiling
+  const campaignsOnly = filterHistoricalRoutes(routes, 2025, false, 'campaign');
+  const exodusOnly = filterHistoricalRoutes(routes, 2025, false, 'exodus');
+  assert.ok(campaignsOnly.length >= 4);
+  assert.ok(exodusOnly.length >= 3);
+  assert.equal(campaignsOnly.length + exodusOnly.length, routes.length);
+
+  const upTo1400 = filterHistoricalRoutes(routes, 1400, true, 'all');
+  assert.ok(upTo1400.every((r) => r.start_year <= 1400));
+
+  // Verify guided story chapters and heritage sites link exclusively to published event IDs & valid eras
+  assert.equal(heritageAndStoriesRaw.guided_chapters.length, 6);
+  for (const ch of heritageAndStoriesRaw.guided_chapters) {
+    assert.ok(eraIds.has(ch.focus_era_id), `Chapter ${ch.id} references invalid era ID: ${ch.focus_era_id}`);
+    assert.ok(ch.linked_event_ids.length >= 2);
+    for (const id of ch.linked_event_ids) {
+      assert.ok(pubIds.has(id), `Chapter ${ch.id} references invalid event ID: ${id}`);
+    }
+  }
+
+  assert.equal(heritageAndStoriesRaw.heritage_sites.length, 8);
+  for (const site of heritageAndStoriesRaw.heritage_sites) {
+    assert.ok(site.linked_event_ids.length >= 1);
+    for (const id of site.linked_event_ids) {
+      assert.ok(pubIds.has(id), `Heritage site ${site.id} references invalid event ID: ${id}`);
+    }
+  }
+
+  // Every era resolves cleanly to a bespoke generated miniature plate
+  for (const era of eras) {
+    const plate = getPlateForEra(era.id);
+    assert.ok(plate.src.startsWith('/src/assets/images/'), `Invalid plate src for ${era.id}`);
+  }
+  assert.equal(Object.keys(MINIATURE_PLATES).length, 6);
+
+  // Regional impact cards aggregate cleanly
+  const cards = buildRegionalImpactCards(pub, 'en');
+  assert.ok(cards.length >= 8, 'Expected at least 8 regional impact profiles');
+  const sumEvents = cards.reduce((sum, c) => sum + c.eventCount, 0);
+  assert.equal(sumEvents, pub.length);
+  for (const card of cards) {
+    assert.ok(card.eventCount >= 1);
+    assert.ok(card.featuredEventId && pubIds.has(card.featuredEventId));
+  }
+});
+
+test('templeHeritage module provides 8 unique high-res architectural sites with cultural context, filtering, and event linking', () => {
+  const sites = getAllTempleHeritageSites();
+  assert.equal(sites.length, 8);
+  const featured = getFeaturedShowcaseHeritageSites();
+  assert.equal(featured.length, 4, 'Atlas Temple Heritage showcase must resolve all 4 featured sites');
+
+  const uniqueImages = new Set<string>();
+  const uniquePlateCodes = new Set<string>();
+  for (const site of sites) {
+    assert.ok(site.image_src.startsWith('/src/assets/images/') && site.image_src.endsWith('.jpg'));
+    assert.ok(site.cultural_context.length > 60, `Site ${site.id} needs rich cultural context`);
+    assert.ok(site.dynasty_patronage.length > 5);
+    assert.ok(site.scholarly_citation.length > 10);
+    uniqueImages.add(site.image_src);
+    uniquePlateCodes.add(site.plate_code);
+  }
+  assert.equal(uniqueImages.size, 8, 'Every temple heritage site should have its own unique high-res plate');
+  assert.equal(uniquePlateCodes.size, 8, 'Every temple heritage site should have a unique plate_code');
+
+  const tradCounts = getHeritageTraditionCounts(sites);
+  assert.ok(tradCounts.length >= 6);
+  const nagaraSites = filterTempleHeritageSites(sites, 'Nagara');
+  assert.equal(nagaraSites.length, 3);
+
+  const kashmirSearch = filterTempleHeritageSites(sites, 'all', 'Lalitaditya');
+  assert.equal(kashmirSearch.length, 1);
+  assert.equal(kashmirSearch[0].id, 'heritage-martand');
+
+  const somnathRelated = getRelatedHeritageSitesForEvent('somnath-1026');
+  assert.equal(somnathRelated.length, 1);
+  assert.equal(somnathRelated[0].id, 'heritage-somnath');
+
+  const kashiMathuraRelated = getRelatedHeritageSitesForEvent('aurangzeb-kashi-mathura-1669');
+  assert.equal(kashiMathuraRelated.length, 2);
 });

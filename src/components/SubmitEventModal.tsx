@@ -5,6 +5,7 @@ import type {
   EventTypeId,
   HistoricalEra,
   HistoricalEvent,
+  Language,
   PerpetratorCategory,
   RegionId,
   SourceEntry,
@@ -16,11 +17,13 @@ import {
   REGIONS,
 } from '../lib/constants';
 import { evaluatePublishGate, validateEventRecord } from '../lib/schema';
+import { UI_STRINGS } from '../lib/i18n';
 
 interface SubmitEventModalProps {
   open: boolean;
   eras: HistoricalEra[];
   sources: SourceEntry[];
+  lang: Language;
   onClose: () => void;
   onSubmitEvent: (event: HistoricalEvent) => void;
 }
@@ -29,9 +32,11 @@ export function SubmitEventModal({
   open,
   eras,
   sources,
+  lang,
   onClose,
   onSubmitEvent,
 }: SubmitEventModalProps) {
+  const t = UI_STRINGS[lang];
   const [title, setTitle] = useState('');
   const [dateStart, setDateStart] = useState('1568');
   const [dateEnd, setDateEnd] = useState('1568');
@@ -192,16 +197,16 @@ export function SubmitEventModal({
         <div className="sticky top-0 z-10 bg-[#FBF9F5] border-b border-[#DDD7CB] px-6 py-4 flex items-center justify-between gap-4">
           <div>
             <p className="text-[11px] font-mono uppercase tracking-wider text-[#78716C]">
-              Anti-Hallucination Submission Protocol
+              {t.submitModalEyebrow}
             </p>
             <h2 id="submit-event-title" className="font-serif text-2xl font-semibold text-[#1C1917]">
-              Submit a Historical Record
+              {t.submitModalTitle}
             </h2>
           </div>
           <button
             type="button"
             onClick={handleResetAndClose}
-            aria-label="Close submission form"
+            aria-label={t.closeLabel}
             className="p-2 text-[#57534E] hover:text-[#1C1917] hover:bg-[#EFECE4] rounded-sm"
           >
             <X className="w-5 h-5" />
@@ -232,7 +237,8 @@ export function SubmitEventModal({
                   <p className="text-xs mt-1 leading-relaxed">
                     {submittedRecord.status === 'unverified'
                       ? 'Because this submission lacks both a primary source and a modern scholarly citation, the Anti-Hallucination Gate automatically marked it "unverified" and excluded it from the public map.'
-                      : 'This record satisfies the dual-source schema and is ready for editorial promotion inside the Completeness & CMS tab.'}
+                      : 'This record satisfies the dual-source schema and is ready for editorial promotion inside the Completeness & CMS tab.'}{' '}
+                    <span className="font-medium">{t.localDraftSavedHint}</span>
                   </p>
                 </div>
               </div>
@@ -271,7 +277,7 @@ export function SubmitEventModal({
                   onClick={handleResetAndClose}
                   className="px-4 py-2 text-xs font-medium bg-[#1C1917] text-white hover:bg-[#7C2D12] rounded-sm"
                 >
-                  Done
+                  {t.doneBtn}
                 </button>
               </div>
             </div>
@@ -663,20 +669,23 @@ export function SubmitEventModal({
                 </div>
               </div>
 
-              <div className="pt-4 border-t border-[#DDD7CB] flex items-center justify-end gap-3">
-                <button
-                  type="button"
-                  onClick={handleResetAndClose}
-                  className="px-4 py-2 text-xs font-medium border border-[#DDD7CB] bg-white hover:bg-[#EFECE4] text-[#1C1917] rounded-sm"
-                >
-                  Cancel
-                </button>
-                <button
-                  type="submit"
-                  className="px-4 py-2 text-xs font-medium bg-[#7C2D12] hover:bg-[#9A3412] text-white rounded-sm"
-                >
-                  Validate &amp; Submit to CMS Queue
-                </button>
+              <div className="pt-4 border-t border-[#DDD7CB] flex flex-wrap items-center justify-between gap-3">
+                <span className="text-[11px] text-[#78716C]">{t.localDraftSavedHint}</span>
+                <div className="flex items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={handleResetAndClose}
+                    className="px-4 py-2 text-xs font-medium border border-[#DDD7CB] bg-white hover:bg-[#EFECE4] text-[#1C1917] rounded-sm"
+                  >
+                    {t.cancelBtn}
+                  </button>
+                  <button
+                    type="submit"
+                    className="px-4 py-2 text-xs font-medium bg-[#7C2D12] hover:bg-[#9A3412] text-white rounded-sm"
+                  >
+                    {t.submitBtn}
+                  </button>
+                </div>
               </div>
             </form>
           )}

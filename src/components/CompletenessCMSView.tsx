@@ -6,6 +6,7 @@ import {
   ShieldAlert,
   FileCheck,
   Search,
+  RotateCcw,
 } from 'lucide-react';
 import gapAuditRaw from '../data/gapAudit.json';
 import type {
@@ -25,12 +26,15 @@ import {
   getRegionTypeSlice,
 } from '../lib/completeness';
 import { evaluatePublishGate } from '../lib/schema';
+import { UI_STRINGS } from '../lib/i18n';
 
 interface CompletenessCMSViewProps {
   events: HistoricalEvent[];
   eras: HistoricalEra[];
   sources: SourceEntry[];
   lang: Language;
+  localChangesCount?: number;
+  onResetLocalChanges?: () => void;
   onSelectEvent: (event: HistoricalEvent) => void;
   onPromoteEvent: (eventId: string) => void;
   onOpenSubmit: () => void;
@@ -43,10 +47,13 @@ export function CompletenessCMSView({
   eras,
   sources,
   lang,
+  localChangesCount = 0,
+  onResetLocalChanges,
   onSelectEvent,
   onPromoteEvent,
   onOpenSubmit,
 }: CompletenessCMSViewProps) {
+  const t = UI_STRINGS[lang];
   const [subTab, setSubTab] = useState<CmsSubTab>('matrix');
   const [selectedEraId, setSelectedEraId] = useState<string>(eras[0]?.id ?? 'early-arab-ghaznavid');
   const [sourceQuery, setSourceQuery] = useState('');
@@ -115,7 +122,18 @@ export function CompletenessCMSView({
             </p>
           </div>
 
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+            {localChangesCount > 0 && onResetLocalChanges && (
+              <button
+                type="button"
+                data-testid="reset-local-changes-btn"
+                onClick={onResetLocalChanges}
+                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium border border-[#FECACA] bg-[#FEF2F2] hover:bg-[#FEE2E2] text-[#9A3412] rounded-sm transition-colors whitespace-nowrap"
+              >
+                <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
+                {t.resetLocalChanges} ({localChangesCount})
+              </button>
+            )}
             <button
               type="button"
               onClick={handleExportAllJson}

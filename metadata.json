@@ -2,5 +2,7 @@
   "name": "Bharat Through the Centuries",
   "description": "Sourced historical atlas, timeline, completeness engine, and archival database documenting persecution of Hindus and colonial-era atrocities across South Asia from 700 CE to the present.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }

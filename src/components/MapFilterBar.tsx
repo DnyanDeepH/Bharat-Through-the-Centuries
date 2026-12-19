@@ -46,7 +46,7 @@ export function MapFilterBar({
   return (
     <section
       aria-label="Archive filters and language controls"
-      className="bg-white border border-[#DDD7CB] p-3.5 sm:p-4 rounded-sm space-y-3"
+      className="bg-white border border-[#DDD7CB] px-3.5 py-3 rounded-sm space-y-2.5"
     >
       {/* Row 1: Search, Matching Count & Bilingual Toggle */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
@@ -73,7 +73,7 @@ export function MapFilterBar({
             data-testid="filtered-summary-count"
             className="text-xs font-mono tabular-nums text-[#57534E]"
           >
-            Showing {totalMatching} / {totalPublished} published records
+            {t.showingRecords} {totalMatching} / {totalPublished} {t.publishedRecords}
           </span>
 
           {hasActiveFilter && (
@@ -125,7 +125,7 @@ export function MapFilterBar({
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-3">
         <div>
           <label htmlFor="filter-era" className="block text-[11px] font-medium text-[#57534E] mb-1">
-            Historical Era
+            {t.filterEraLabel}
           </label>
           <select
             id="filter-era"
@@ -133,7 +133,7 @@ export function MapFilterBar({
             onChange={(e) => onUpdateFilters({ era: e.target.value })}
             className="w-full px-2.5 py-1.5 text-xs bg-[#FAF8F4] border border-[#DDD7CB] rounded-sm text-[#1C1917] focus:outline-none focus:border-[#7C2D12]"
           >
-            <option value="all">All Eras (700–2025)</option>
+            <option value="all">{t.allEras}</option>
             {eras.map((era) => (
               <option key={era.id} value={era.id}>
                 {lang === 'hi' ? era.name_hi : era.name} ({era.start_year}–{era.end_year})
@@ -147,7 +147,7 @@ export function MapFilterBar({
             htmlFor="filter-region"
             className="block text-[11px] font-medium text-[#57534E] mb-1"
           >
-            Region (Undivided Bharat)
+            {t.filterRegionLabel}
           </label>
           <select
             id="filter-region"
@@ -155,7 +155,7 @@ export function MapFilterBar({
             onChange={(e) => onUpdateFilters({ region: e.target.value })}
             className="w-full px-2.5 py-1.5 text-xs bg-[#FAF8F4] border border-[#DDD7CB] rounded-sm text-[#1C1917] focus:outline-none focus:border-[#7C2D12]"
           >
-            <option value="all">All Regions</option>
+            <option value="all">{t.allRegions}</option>
             {REGIONS.map((r) => (
               <option key={r.id} value={r.id}>
                 {r[lang]}
@@ -166,7 +166,7 @@ export function MapFilterBar({
 
         <div>
           <label htmlFor="filter-type" className="block text-[11px] font-medium text-[#57534E] mb-1">
-            Form / Event Type
+            {t.filterTypeLabel}
           </label>
           <select
             id="filter-type"
@@ -174,7 +174,7 @@ export function MapFilterBar({
             onChange={(e) => onUpdateFilters({ type: e.target.value })}
             className="w-full px-2.5 py-1.5 text-xs bg-[#FAF8F4] border border-[#DDD7CB] rounded-sm text-[#1C1917] focus:outline-none focus:border-[#7C2D12]"
           >
-            <option value="all">All Forms</option>
+            <option value="all">{t.allForms}</option>
             {ALL_EVENT_TYPES.map((et) => (
               <option key={et.id} value={et.id}>
                 {et[lang]}
@@ -188,7 +188,7 @@ export function MapFilterBar({
             htmlFor="filter-perpetrator"
             className="block text-[11px] font-medium text-[#57534E] mb-1"
           >
-            Actor / Authority Category
+            {t.filterActorLabel}
           </label>
           <select
             id="filter-perpetrator"
@@ -196,7 +196,7 @@ export function MapFilterBar({
             onChange={(e) => onUpdateFilters({ perpetratorCategory: e.target.value })}
             className="w-full px-2.5 py-1.5 text-xs bg-[#FAF8F4] border border-[#DDD7CB] rounded-sm text-[#1C1917] focus:outline-none focus:border-[#7C2D12]"
           >
-            <option value="all">All Actors</option>
+            <option value="all">{t.allActors}</option>
             {PERPETRATOR_CATEGORIES.map((p) => (
               <option key={p.id} value={p.id}>
                 {p[lang]}
@@ -210,7 +210,7 @@ export function MapFilterBar({
             htmlFor="filter-confidence"
             className="block text-[11px] font-medium text-[#57534E] mb-1"
           >
-            Source Confidence
+            {t.filterConfidenceLabel}
           </label>
           <select
             id="filter-confidence"
@@ -218,7 +218,7 @@ export function MapFilterBar({
             onChange={(e) => onUpdateFilters({ confidence: e.target.value })}
             className="w-full px-2.5 py-1.5 text-xs bg-[#FAF8F4] border border-[#DDD7CB] rounded-sm text-[#1C1917] focus:outline-none focus:border-[#7C2D12]"
           >
-            <option value="all">All Confidence Tiers</option>
+            <option value="all">{t.allConfidence}</option>
             {Object.entries(CONFIDENCE_LABELS).map(([k, v]) => (
               <option key={k} value={k}>
                 {v[lang]}
@@ -232,7 +232,7 @@ export function MapFilterBar({
             htmlFor="filter-scope"
             className="block text-[11px] font-medium text-[#57534E] mb-1"
           >
-            Target Scope Accuracy Tag
+            {t.filterScopeLabel}
           </label>
           <select
             id="filter-scope"
@@ -240,7 +240,7 @@ export function MapFilterBar({
             onChange={(e) => onUpdateFilters({ targetScope: e.target.value })}
             className="w-full px-2.5 py-1.5 text-xs bg-[#FAF8F4] border border-[#DDD7CB] rounded-sm text-[#1C1917] focus:outline-none focus:border-[#7C2D12]"
           >
-            <option value="all">All Target Scopes</option>
+            <option value="all">{t.allScopes}</option>
             {Object.entries(TARGET_SCOPE_LABELS).map(([k, v]) => (
               <option key={k} value={k}>
                 {v[lang]}

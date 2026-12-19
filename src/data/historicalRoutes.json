@@ -1,0 +1,174 @@
+[
+  {
+    "id": "route-umayyad-sindh-711",
+    "name": "Umayyad Makran–Debal–Brahmanabad Corridor",
+    "name_hi": "उमय्यद मकरान–देबल–ब्राह्मणाबाद अभियान मार्ग",
+    "category": "campaign",
+    "start_year": 711,
+    "end_year": 712,
+    "waypoints": [
+      [62.3, 25.4],
+      [67.5, 24.75],
+      [68.78, 25.88],
+      [71.47, 30.18]
+    ],
+    "linked_event_id": "sindh-debal-711",
+    "primary_source_note": "Al-Baladhuri, Futuh al-Buldan; Chach Nama (partly legendary)",
+    "summary": "Overland and coastal naval advance from Makran into Debal, Nirun, Brahmanabad, and Multan in Sindh."
+  },
+  {
+    "id": "route-ghaznavid-mathura-1018",
+    "name": "Ghaznavid Khyber–Mathura–Kannauj Campaign",
+    "name_hi": "गजनवी खैबर–मथुरा–कन्नौज अभियान मार्ग",
+    "category": "campaign",
+    "start_year": 1018,
+    "end_year": 1019,
+    "waypoints": [
+      [68.42, 33.55],
+      [71.55, 34.01],
+      [74.35, 31.55],
+      [77.67, 27.49],
+      [79.92, 27.05]
+    ],
+    "linked_event_id": "mathura-kannauj-1018",
+    "primary_source_note": "Al-Utbi, Kitab-i-Yamini; Al-Biruni, Kitab al-Hind",
+    "summary": "Winter trans-Indus raid descending through Punjab across the Yamuna to Mathura and Kannauj."
+  },
+  {
+    "id": "route-ghaznavid-somnath-1026",
+    "name": "Ghaznavid Multan–Thar–Somnath March",
+    "name_hi": "गजनवी मुल्तान–थार–सोमनाथ अभियान मार्ग",
+    "category": "campaign",
+    "start_year": 1025,
+    "end_year": 1026,
+    "waypoints": [
+      [68.42, 33.55],
+      [71.47, 30.18],
+      [71.95, 26.85],
+      [72.12, 23.85],
+      [70.4, 20.89]
+    ],
+    "linked_event_id": "somnath-1026",
+    "primary_source_note": "Al-Biruni (1030 CE); Gardizi, Zayn al-Akhbar; Thapar (2004)",
+    "summary": "Desert march from Ghazni via Multan and Anhilwara across Saurashtra to the coastal sanctuary of Prabhas Patan."
+  },
+  {
+    "id": "route-ghurid-gangetic-1193",
+    "name": "Ghurid Advance Across Gangetic Plain & Bihar",
+    "name_hi": "घोरी गंगा घाटी एवं बिहार अभियान मार्ग",
+    "category": "campaign",
+    "start_year": 1193,
+    "end_year": 1202,
+    "waypoints": [
+      [71.55, 34.01],
+      [77.22, 28.61],
+      [82.97, 25.31],
+      [85.44, 25.14],
+      [87.22, 25.25]
+    ],
+    "linked_event_id": "nalanda-odantapuri-1193",
+    "primary_source_note": "Minhaj-i-Siraj, Tabaqat-i-Nasiri; Dharmasvamin (1234 CE)",
+    "summary": "Eastern military raids through Delhi and Awadh into Odantapuri, Nalanda, and Vikramshila monastic centers."
+  },
+  {
+    "id": "route-timur-delhi-1398",
+    "name": "Timurid Samarkand–Multan–Delhi Invasion",
+    "name_hi": "तैमूर समरकंद–मुल्तान–दिल्ली आक्रमण मार्ग",
+    "category": "campaign",
+    "start_year": 1398,
+    "end_year": 1399,
+    "waypoints": [
+      [69.17, 34.52],
+      [71.47, 30.18],
+      [74.38, 29.58],
+      [77.22, 28.61]
+    ],
+    "linked_event_id": "timur-delhi-1398",
+    "primary_source_note": "Sharaf al-Din Ali Yazdi, Zafarnama; Malfuzat-i-Timuri",
+    "summary": "Rapid cavalry campaign via Kabul, Bhatner, and Loni culminating in the December 1398 sack of Delhi."
+  },
+  {
+    "id": "route-nadir-abdali-1739",
+    "name": "Persian & Afghan Khyber–Delhi–Mathura Corridors",
+    "name_hi": "नादिर शाह व अब्दाली खैबर–दिल्ली–मथुरा मार्ग",
+    "category": "campaign",
+    "start_year": 1739,
+    "end_year": 1757,
+    "waypoints": [
+      [65.71, 31.62],
+      [69.17, 34.52],
+      [74.35, 31.55],
+      [77.22, 28.61],
+      [77.67, 27.49]
+    ],
+    "linked_event_id": "abdali-mathura-vrindavan-1757",
+    "primary_source_note": "Tazkira-i-Anand Ram Mukhlis; Tarikh-i-Alamgir Sani; Jadunath Sarkar",
+    "summary": "Repeated 18th-century invasions through Kabul and Lahore reaching Delhi (1739) and Mathura–Vrindavan (1757)."
+  },
+  {
+    "id": "route-girmitiya-indenture-1834",
+    "name": "Colonial Girmitiya Indenture Maritime Departures",
+    "name_hi": "औपनिवेशिक गिरमिटिया समुद्री प्रवासन मार्ग",
+    "category": "exodus",
+    "start_year": 1834,
+    "end_year": 1917,
+    "waypoints": [
+      [84.12, 25.56],
+      [88.36, 22.57],
+      [87.9, 18.2],
+      [84.5, 11.5]
+    ],
+    "linked_event_id": "colonial-indenture-1834",
+    "primary_source_note": "British Parliamentary Papers on Emigration; Hugh Tinker (1974)",
+    "summary": "Recruitment of impoverished Bhojpuri, Awadhi, and Tamil peasants through Calcutta and Madras ports to overseas plantations."
+  },
+  {
+    "id": "route-partition-exodus-1947",
+    "name": "1947 Partition Punjab & Sindh Refugee Flows",
+    "name_hi": "1947 विभाजन पंजाब एवं सिंध शरणार्थी प्रवाह",
+    "category": "exodus",
+    "start_year": 1947,
+    "end_year": 1948,
+    "waypoints": [
+      [73.05, 33.68],
+      [74.35, 31.55],
+      [75.85, 30.9],
+      [77.22, 28.61]
+    ],
+    "linked_event_id": "partition-punjab-sindh-1947",
+    "primary_source_note": "East Punjab Liaison Agency Records; Yasmin Khan (2007); Ian Talbot",
+    "summary": "Mass overland kafila caravans and rail displacement of millions of Hindus and Sikhs from West Punjab and Sindh toward East Punjab and Delhi."
+  },
+  {
+    "id": "route-bangladesh-1971-exodus",
+    "name": "1971 East Bengal Refugee Flow into West Bengal & Tripura",
+    "name_hi": "1971 पूर्वी बंगाल से पश्चिम बंगाल व त्रिपुरा पलायन",
+    "category": "exodus",
+    "start_year": 1971,
+    "end_year": 1971,
+    "waypoints": [
+      [90.41, 23.81],
+      [89.54, 22.82],
+      [88.36, 22.57]
+    ],
+    "linked_event_id": "bangladesh-1971",
+    "primary_source_note": "Blood Telegram (US State Dept. 1971); Gary Bass (2013); UNHCR 1971",
+    "summary": "Flight of an estimated 8–10 million refugees—disproportionately Bengali Hindus—across the borders into West Bengal, Assam, and Tripura."
+  },
+  {
+    "id": "route-kashmir-exodus-1990",
+    "name": "1990 Kashmiri Pandit Displacement (Valley to Jammu & Delhi)",
+    "name_hi": "1990 कश्मीरी पंडित विस्थापन (घाटी से जम्मू व दिल्ली)",
+    "category": "exodus",
+    "start_year": 1989,
+    "end_year": 1990,
+    "waypoints": [
+      [74.79, 34.08],
+      [74.86, 32.72],
+      [77.22, 28.61]
+    ],
+    "linked_event_id": "kashmiri-pandit-exodus-1990",
+    "primary_source_note": "NHRC India Order (1999); Rahul Pandita (2013); Alexander Evans (2002)",
+    "summary": "Overnight departure of the majority of Kashmiri Pandit families from Srinagar, Anantnag, and Baramulla to relief camps in Jammu and Delhi."
+  }
+]

@@ -60,6 +60,19 @@ input[type="range"].archival-slider:focus-visible::-webkit-slider-thumb {
   outline-offset: 2px;
 }
 
+@keyframes route-flow-dash {
+  from {
+    stroke-dashoffset: 32;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-route-flow {
+  animation: route-flow-dash 2.2s linear infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

@@ -1,0 +1,335 @@
+{
+  "guided_chapters": [
+    {
+      "id": "chapter-01",
+      "chapter_number": "01",
+      "span_label": "700–1192 CE",
+      "title": "Frontier Corridors & Coastal Sanctuaries",
+      "title_hi": "सीमांत मार्ग एवं तटीय देवालय",
+      "plate_key": "early_medieval",
+      "focus_era_id": "early-arab-ghaznavid",
+      "focus_year_ceiling": 1192,
+      "pull_quote": "They utterly ruined the prosperity of the country, and performed there wonderful exploits, by which the Hindus became like atoms of dust scattered in all directions.",
+      "quote_source": "Al-Biruni, Kitab al-Hind (c. 1030 CE), trans. Sachau",
+      "narrative_paragraphs": [
+        "Between the early eighth century and the close of the twelfth, the northwestern gateways of Bharat—Makran, Gandhara, and the Khyber and Bolan passes—became conduits for sustained military incursions into Sindh, Punjab, Gujarat, and the upper Gangetic basin. Primary chronicles including Al-Baladhuri's Futuh al-Buldan and Al-Utbi's Kitab-i-Yamini document the capture of Debal (711 CE) and the Ghaznavid raids on Mathura (1018 CE) and Somnath (1026 CE).",
+        "At the same time, comparative historiography stresses accuracy over caricature. Kalhana's Sanskrit chronicle Rajatarangini records that King Harsha of Kashmir (1089–1101 CE) appointed an official to strip metal images from temples inside his own kingdom to refill the royal treasury—demonstrating why modern historians analyze religious ideology alongside state revenue extraction and political legitimacy."
+      ],
+      "key_takeaways": [
+        "Early campaigns followed the ancient Makran maritime coast and Uttarapatha overland corridor.",
+        "Al-Biruni's contemporary testimony records both physical devastation and the eastward flight of Sanskrit scholars to Kashmir and Banaras.",
+        "Contextual records such as King Harsha of Kashmir anchor comparative academic balance."
+      ],
+      "linked_event_ids": [
+        "sindh-debal-711",
+        "mathura-kannauj-1018",
+        "somnath-1026",
+        "kashmir-harsha-contextual-1089"
+      ]
+    },
+    {
+      "id": "chapter-02",
+      "chapter_number": "02",
+      "span_label": "1192–1526 CE",
+      "title": "Monastic Libraries, Sultanates & Himalayan Restorations",
+      "title_hi": "महाविहार, सल्तनत शासन एवं हिमालयी संरक्षण",
+      "plate_key": "sultanate_monastic",
+      "focus_era_id": "delhi-regional-sultanates",
+      "focus_year_ceiling": 1526,
+      "pull_quote": "Most of the inhabitants of the place were Brahmans with shaven heads; they were put to death, and a great number of books came under observation.",
+      "quote_source": "Minhaj-i-Siraj, Tabaqat-i-Nasiri (c. 1260 CE), on Odantapuri",
+      "narrative_paragraphs": [
+        "Following the Ghurid victories of the 1190s, rapid cavalry raids across Bihar struck eastern India's great monastic universities—Odantapuri, Vikramshila, and Nalanda—accelerated by the loss of royal agrarian endowments. Subsequent centuries saw shifting Delhi and regional sultanate policies ranging from Firuz Shah Tughlaq's extension of jizya to Brahmins to Timur's catastrophic 1398 sack of Delhi.",
+        "In Kashmir, Jonaraja's continuation of the Rajatarangini chronicles both the severe iconoclastic campaign under Sultan Sikandar (1389–1413 CE) and the remarkable reversal under his son Sultan Zain-ul-Abidin (1420–1470 CE), who abolished jizya, recalled exiled Pandits, and funded temple repairs and Sanskrit translations."
+      ],
+      "key_takeaways": [
+        "Eastern monastic institutions declined under combined military raids and collapse of state patronage.",
+        "Regional policy diverged sharply even within the same dynasty—contrasting Sultan Sikandar with Zain-ul-Abidin.",
+        "Timur's 1398 invasion devastated urban populations across Punjab and Delhi regardless of sect."
+      ],
+      "linked_event_ids": [
+        "nalanda-odantapuri-1193",
+        "firuz-tughlaq-jizya-1360",
+        "kashmir-sikandar-1389",
+        "timur-delhi-1398",
+        "kashmir-zain-ul-abidin-contextual-1420"
+      ]
+    },
+    {
+      "id": "chapter-03",
+      "chapter_number": "03",
+      "span_label": "1510–1707 CE",
+      "title": "Imperial Courts, Riverfront Ghats & the Goa Tribunal",
+      "title_hi": "राजदरबार, नदी घाट एवं गोवा इन्क्विजिशन",
+      "plate_key": "mughal_riverfront",
+      "focus_era_id": "mughal-empire",
+      "focus_year_ceiling": 1707,
+      "pull_quote": "His Majesty, eager to establish Islam, issued orders to the governors of all the provinces to demolish the schools and temples of the infidels.",
+      "quote_source": "Saqi Mustad Khan, Maasir-i-Alamgiri (1710 CE), on the April 1669 order",
+      "narrative_paragraphs": [
+        "The sixteenth and seventeenth centuries reveal stark contrasts in imperial governance across the subcontinent. Along the Konkan coast, Portuguese decrees systematically demolished hundreds of village temples in Goa, Salcete, and Bardez beginning in 1540, followed by the Goa Inquisition tribunal (1560–1812) policing crypto-Hindu practices.",
+        "Within the Mughal heartland, Emperor Akbar abolished jizya (1564) and issued documented imperial farmans granting revenue-free lands to Vrindavan's Vaishnava temples—even as his 1568 siege of Chittorgarh ended in mass slaughter. A century later, Aurangzeb reversed Akbar's pluralism, ordering the demolitions of Kashi Vishwanath (1669) and Mathura's Keshava Rai temple (1670) and reimposing jizya in 1679."
+      ],
+      "key_takeaways": [
+        "Portuguese colonial records (Arquivo Histórico Ultramarino) preserve detailed legal decrees of the Goa Inquisition.",
+        "Mughal records allow direct comparison between Akbar's Vrindavan grants and Aurangzeb's 1669–1679 decrees.",
+        "Historians debate the relative weight of political rebellion versus religious orthodoxy behind imperial temple orders."
+      ],
+      "linked_event_ids": [
+        "goa-inquisition-1540",
+        "akbar-vrindavan-grants-contextual-1564",
+        "chittor-siege-1568",
+        "aurangzeb-kashi-mathura-1669",
+        "aurangzeb-jizya-1679"
+      ]
+    },
+    {
+      "id": "chapter-04",
+      "chapter_number": "04",
+      "span_label": "1707–1857 CE",
+      "title": "Fragmentation, Revenue Extraction & Colonial Seizures",
+      "title_hi": "सत्ता विखंडन, राजस्व दोहन एवं औपनिवेशिक नीतियाँ",
+      "plate_key": "colonial_company",
+      "focus_era_id": "british-eic",
+      "focus_year_ceiling": 1857,
+      "pull_quote": "Notwithstanding the loss of at least one-third of the inhabitants of the province, the net collections of the year 1771 exceeded even those of 1768.",
+      "quote_source": "Warren Hastings to the Court of Directors, East India Company (3 Nov 1772)",
+      "narrative_paragraphs": [
+        "As central Mughal authority fragmented, northwestern invasions by Nadir Shah (1739) and Ahmad Shah Abdali (1757) struck Delhi, Mathura, and Vrindavan. Simultaneously, the British East India Company's assumption of Bengal's Diwani revenues ushered in an unprecedented era of fiscal extraction: during the Great Bengal Famine (1769–1773), land-tax collections were rigidly maintained even as millions perished.",
+        "Across the early nineteenth century, colonial statutes—including Bengal Regulation XIX of 1810, Madras Regulation VII of 1817, and the Caste Disabilities Removal Act XXI of 1850—brought temple endowments under Company oversight while industrial tariffs and agrarian dislocation fueled the overseas Girmitiya indenture system (1834–1917)."
+      ],
+      "key_takeaways": [
+        "Colonial records are explicitly tagged 'Indians broadly' where revenue/famine policies struck all communities, and 'Hindus specifically targeted' where temple endowment statutes applied.",
+        "The Sannyasi–Fakir uprisings (1770–1800) arose directly from famine distress and pilgrimage restrictions.",
+        "British military reprisals following the 1857 Uprising inflicted vast civilian casualties across the Gangetic Plain."
+      ],
+      "linked_event_ids": [
+        "nadir-shah-delhi-1739",
+        "abdali-mathura-vrindavan-1757",
+        "bengal-famine-1770",
+        "eic-temple-endowments-1810",
+        "colonial-indenture-1834",
+        "reprisals-1857"
+      ]
+    },
+    {
+      "id": "chapter-05",
+      "chapter_number": "05",
+      "span_label": "1858–1946 CE",
+      "title": "Crown Famines, Jallianwala Bagh & Rising Polarisation",
+      "title_hi": "ब्रिटिश क्राउन अकाल, जलियाँवाला बाग एवं सांप्रदायिक तनाव",
+      "plate_key": "colonial_company",
+      "focus_era_id": "british-crown",
+      "focus_year_ceiling": 1946,
+      "pull_quote": "Famine in British India was not a natural shortage of food, but an entitlement failure shaped by grain exports, wartime diversion, and laissez-faire ideology.",
+      "quote_source": "Synthesized from Amartya Sen (1981) & Mike Davis (2001)",
+      "narrative_paragraphs": [
+        "Under British Crown rule, repeated subsistence crises—including the Great Famine of 1876–1878 across Madras, Mysore, and the Deccan and the wartime Bengal Famine of 1943—claimed millions of Indian lives while grain exports or imperial war requisitions continued. On Baisakhi 1919, Brigadier-General Reginald Dyer's troops fired without warning on an unarmed crowd in Amritsar's Jallianwala Bagh.",
+        "Alongside anti-colonial struggle, separate electorates and political mobilisation deepened communal fault lines—erupting in the 1921 Malabar violence in Kerala and the August–October 1946 killings across Calcutta and Noakhali."
+      ],
+      "key_takeaways": [
+        "Famine Commission reports and Parliamentary Papers document the deadly gap between food availability and colonial relief policy.",
+        "The Hunter Committee Inquiry (1920) recorded the stark divergence between official and Congress casualty tallies at Jallianwala Bagh.",
+        "Calcutta and Noakhali (1946) formed the immediate catalyst to the Partition catastrophe."
+      ],
+      "linked_event_ids": [
+        "great-famine-1876",
+        "jallianwala-bagh-1919",
+        "malabar-1921",
+        "bengal-famine-1943",
+        "direct-action-noakhali-1946"
+      ]
+    },
+    {
+      "id": "chapter-06",
+      "chapter_number": "06",
+      "span_label": "1947–2025 CE",
+      "title": "Partition, 1971, Kashmir & Contemporary Minority Resilience",
+      "title_hi": "विभाजन, 1971, कश्मीर एवं समकालीन अल्पसंख्यक स्मृति",
+      "plate_key": "partition_memory",
+      "focus_era_id": "contemporary-period",
+      "focus_year_ceiling": 2025,
+      "pull_quote": "Our government has failed to denounce the suppression of democracy... and the selective genocide of Hindus.",
+      "quote_source": "Archer Blood, US Consul General in Dacca, 'The Blood Telegram' (6 April 1971)",
+      "narrative_paragraphs": [
+        "The 1947 Partition triggered one of modern history's largest forced displacements, uprooting over 14 million people across Punjab, Sindh, and Bengal amid massacres and abductions. Twenty-four years later, during the 1971 Bangladesh Liberation War, declassified diplomatic cables document how Pakistani military operations disproportionately targeted Bengali Hindus across Dhaka, Chuknagar, and rural districts.",
+        "In the contemporary era, documented records from India's National Human Rights Commission, the Human Rights Commission of Pakistan (HRCP), and international observers chronicle the 1990 exodus of Kashmiri Pandits, the near-total disappearance of Afghanistan's historic Hindu and Sikh communities, and recurring attacks on Hindu minorities in Pakistan and Bangladesh."
+      ],
+      "key_takeaways": [
+        "Partition massacres struck all communities; the archive carefully documents both shared human tragedy and targeted minority displacement.",
+        "Declassified diplomatic archives (1971) and human rights commission reports anchor modern verification.",
+        "Visualizing these trajectories alongside primary testimony preserves historical memory with sobriety and dignity."
+      ],
+      "linked_event_ids": [
+        "partition-punjab-sindh-1947",
+        "bangladesh-1971",
+        "kashmiri-pandit-exodus-1990",
+        "pakistan-sindh-blasphemy-conversions-1992",
+        "afghan-hindu-sikh-exodus-1992",
+        "bangladesh-minorities-2001-2024"
+      ]
+    }
+  ],
+  "heritage_sites": [
+    {
+      "id": "heritage-somnath",
+      "plate_code": "Fig. TH-01",
+      "site_name": "Somnath (Prabhas Patan)",
+      "site_name_hi": "सोमनाथ (प्रभास पाटन)",
+      "region": "Gujarat (Saurashtra)",
+      "architectural_style": "Māru-Gurjara / Coastal Nagara",
+      "tradition_category": "Nagara",
+      "period_built": "Early medieval (rebuilt repeatedly, incl. 12th c. Chaulukya & 1951 modern temple)",
+      "dynasty_patronage": "Maitraka, Gurjara-Pratihara & Chaulukya (Kumarapala)",
+      "plate_key": "early_medieval",
+      "image_src": "/src/assets/images/plate_early_medieval_1795945731134.jpg",
+      "image_alt": "Classical Indian archival folio of the coastal Māru-Gurjara Nagara sandstone sanctuary of Somnath overlooking the Arabian Sea at Prabhas Patan",
+      "svg_elevation": "nagara",
+      "cultural_context": "Revered as the first of the twelve Jyotirlingas, Prabhas Patan stood at the crossroads of Indian Ocean maritime trade and Shaiva pilgrimage networks, anchoring Sanskrit epigraphy and guild endowments across western India.",
+      "architectural_notes": "Characterized by a soaring curvilinear latina shikhara crowned with an amalaka disc, deeply recessed mandapa pillared halls, and coastal sandstone plinths facing the Arabian Sea.",
+      "historical_trajectory": "Raided by Mahmud of Ghazni in 1026 CE and subsequently by Delhi and Gujarat Sultanate armies; reconstructed repeatedly by Chaulukya patrons (notably Kumarapala) and in 1951.",
+      "scholarly_citation": "Romila Thapar, Somanatha (2004); M.A. Dhaky, Encyclopaedia of Indian Temple Architecture",
+      "linked_event_ids": ["somnath-1026"]
+    },
+    {
+      "id": "heritage-martand",
+      "plate_code": "Fig. TH-02",
+      "site_name": "Martand Sun Temple (Anantnag)",
+      "site_name_hi": "मार्तंड सूर्य मंदिर (अनंतनाग)",
+      "region": "Kashmir Valley",
+      "architectural_style": "Kashmiri Karkota Ashlar Stone",
+      "tradition_category": "Kashmiri Stone",
+      "period_built": "8th century CE (c. 725–756 CE)",
+      "dynasty_patronage": "Karkota Dynasty (Emperor Lalitaditya Muktapida)",
+      "plate_key": "sultanate_monastic",
+      "image_src": "/src/assets/images/temple_martand_kashmir_1795947618862.jpg",
+      "image_alt": "Archival architectural folio of the 8th-century Martand Sun Temple in Kashmir featuring carved limestone ashlar trefoil pediments, pyramidal tiered roof, and peristyle courtyard beneath Himalayan peaks",
+      "svg_elevation": "kashmiri",
+      "cultural_context": "Dedicated to Surya (Martand), the temple synthesized Gupta iconography, Gandharan masonry, and Kashmiri Shaiva-Saura learning on an elevated karewa plateau overlooking the entire Kashmir Valley.",
+      "architectural_notes": "Monumental limestone ashlar masonry combining Gandharan trefoil pediments, pyramidal tiered roofs, and an expansive 84-niche colonnaded peristyle courtyard.",
+      "historical_trajectory": "Standing as a pinnacle of Karkota-era engineering, the sanctuary suffered severe destruction during Sultan Sikandar's iconoclastic campaigns (1389–1413 CE) recorded by Jonaraja.",
+      "scholarly_citation": "Kalhana & Jonaraja, Rajatarangini; George Michell, The Hindu Temple (1988)",
+      "linked_event_ids": ["kashmir-sikandar-1389", "kashmir-zain-ul-abidin-contextual-1420"]
+    },
+    {
+      "id": "heritage-nalanda",
+      "plate_code": "Fig. TH-03",
+      "site_name": "Nalanda & Vikramshila Mahaviharas",
+      "site_name_hi": "नालंदा एवं विक्रमशिला महाविहार",
+      "region": "Magadha / Gangetic Plain (Bihar)",
+      "architectural_style": "Pala-era Monastic Brick & Stucco",
+      "tradition_category": "Monastic / Gangetic",
+      "period_built": "5th–12th century CE (Gupta & Pala patronage)",
+      "dynasty_patronage": "Imperial Guptas, Harshavardhana & Pala Dynasty",
+      "plate_key": "sultanate_monastic",
+      "image_src": "/src/assets/images/temple_nalanda_mahavihara_1795947622149.jpg",
+      "image_alt": "Archival architectural folio of the Nalanda Mahavihara residential university complex in Bihar with terraced red fired-brick quadrangles, votive stupas, cloisters, and scholars studying palm-leaf manuscripts",
+      "svg_elevation": "monastic",
+      "cultural_context": "Serving as trans-Asian residential universities sustained by royal revenue-free villages, Nalanda and Vikramshila drew philosophers, logicians, astronomers, and translators from Tibet, China, Southeast Asia, and across Bharat.",
+      "architectural_notes": "Multi-storeyed fired-brick residential quadrangles (viharas), stepped votive stupas, lecture halls, and manuscript repositories housing Sanskrit, Pali, and Tibetan treatises.",
+      "historical_trajectory": "Struck during Ghurid raids (c. 1193–1202 CE) and deprived of Pala agrarian endowments; Tibetan pilgrim Dharmasvamin witnessed a small surviving community at Nalanda in 1234 CE.",
+      "scholarly_citation": "Minhaj-i-Siraj, Tabaqat-i-Nasiri; André Wink, Al-Hind Vol. II (1997)",
+      "linked_event_ids": ["nalanda-odantapuri-1193"]
+    },
+    {
+      "id": "heritage-kashi",
+      "plate_code": "Fig. TH-04",
+      "site_name": "Kashi Vishwanath & Riverfront Ghats",
+      "site_name_hi": "काशी विश्वनाथ एवं गंगा घाट",
+      "region": "Varanasi (Gangetic Plain)",
+      "architectural_style": "Classical & Early-Modern Nagara",
+      "tradition_category": "Nagara",
+      "period_built": "Rebuilt c. 1585 (Narayana Bhatta / Todar Mal) & 1780 (Ahilyabai Holkar)",
+      "dynasty_patronage": "Gahadavala, Narayana Bhatta–Todar Mal & Holkar Dynasty",
+      "plate_key": "mughal_riverfront",
+      "image_src": "/src/assets/images/plate_mughal_riverfront_1795945734460.jpg",
+      "image_alt": "Archival miniature folio of Varanasi's crescent Ganga riverfront ghats and classical Nagara sandstone temple spires illuminated at twilight",
+      "svg_elevation": "nagara",
+      "cultural_context": "For over two millennia Varanasi anchored Sanskrit vyakarana, Vedanta philosophy, music, and funerary rites—its stepped riverfront ghats uniting pan-Indian regional mathas and patronage from Kashmir to Tamilakam.",
+      "architectural_notes": "Stepped sandstone ghats framing clustered Nagara shikharas, domed sabha-mandapas, and gilded spires rising along the crescent bend of the Ganga.",
+      "historical_trajectory": "Demolished under Aurangzeb's imperial order of 1669 CE (documented in Maasir-i-Alamgiri) and reconstructed adjacent to the original site by Maharani Ahilyabai Holkar of Indore in 1780.",
+      "scholarly_citation": "Saqi Mustad Khan, Maasir-i-Alamgiri; Catherine Asher, Architecture of Mughal India (1992)",
+      "linked_event_ids": ["aurangzeb-kashi-mathura-1669"]
+    },
+    {
+      "id": "heritage-mathura-vrindavan",
+      "plate_code": "Fig. TH-05",
+      "site_name": "Keshava Rai (Mathura) & Vrindavan Temples",
+      "site_name_hi": "केशव राय (मथुरा) एवं वृंदावन देवालय",
+      "region": "Braj / Yamuna Basin",
+      "architectural_style": "Red Sandstone Mughal-Rajput Synthesis",
+      "tradition_category": "Nagara",
+      "period_built": "1590 (Govindadeva, Vrindavan) & 1618 (Keshava Rai, Bir Singh Deo)",
+      "dynasty_patronage": "Kachwaha Rajput (Raja Man Singh) & Bundela (Bir Singh Deo)",
+      "plate_key": "mughal_riverfront",
+      "image_src": "/src/assets/images/temple_vrindavan_mathura_1795947621652.jpg",
+      "image_alt": "Archival folio plate of monumental 16th-century red Agra-sandstone Vaishnava temple architecture in Mathura and Vrindavan featuring cruciform halls, chhatri pavilions, and Yamuna riverfront steps",
+      "svg_elevation": "nagara",
+      "cultural_context": "Heart of the Braj Vaishnava renaissance led by Chaitanya and Vallabhacharya lineages, where Rajput-Mughal sandstone architecture housed Brajbhasha poetry, dhrupad temple music, and vast manuscript libraries.",
+      "architectural_notes": "Cruciform red Agra-sandstone sanctuaries blending Nagara sanctums with ribbed vaulted ceilings, arched balconies, and imperial revenue-supported temple towns.",
+      "historical_trajectory": "Illustrates the dual arc of history: Akbar granted imperial revenue endowments to Vrindavan's temples (1564–1598), whereas Mathura's Keshava Rai temple was demolished under Aurangzeb in 1670 and Braj was later sacked by Abdali in 1757.",
+      "scholarly_citation": "Irfan Habib, Vrindavan Farmans (1996); Jadunath Sarkar, History of Aurangzib",
+      "linked_event_ids": ["akbar-vrindavan-grants-contextual-1564", "aurangzeb-kashi-mathura-1669", "abdali-mathura-vrindavan-1757"]
+    },
+    {
+      "id": "heritage-puri",
+      "plate_code": "Fig. TH-06",
+      "site_name": "Jagannath Sanctuary (Puri)",
+      "site_name_hi": "जगन्नाथ मंदिर (पुरी)",
+      "region": "Kalinga (Odisha)",
+      "architectural_style": "Kalinga Rekha-Deula & Pidha-Deula",
+      "tradition_category": "Kalinga",
+      "period_built": "12th century CE (Anantavarman Chodaganga Deva)",
+      "dynasty_patronage": "Eastern Ganga & Gajapati Dynasties of Odisha",
+      "plate_key": "early_medieval",
+      "image_src": "/src/assets/images/temple_jagannath_puri_1795947624406.jpg",
+      "image_alt": "Archival folio plate of the 12th-century Jagannath Temple in Puri showing the soaring ribbed Kalinga rekha-deula tower crowned with nilachakra, stepped pidha-deula jagamohana hall, and fortified prakara walls",
+      "svg_elevation": "kalinga",
+      "cultural_context": "One of the four Char Dham pilgrimage centers, the Puri sanctuary united tribal Sabara roots, Odia literature, Mahaprasad communal kitchens, and the annual Rath Yatra civic festival across eastern India.",
+      "architectural_notes": "Four axial halls—bhoga-mandapa, nata-mandapa, jagamohana pyramidal roof, and the towering ribbed rekha-deula sanctuary—enclosed within double fortified prakara walls.",
+      "historical_trajectory": "Targeted during Firuz Shah Tughlaq's 1360 Odisha campaign and later subjected to British East India Company administrative management and pilgrim-tax oversight under Regulation XIX of 1810.",
+      "scholarly_citation": "Shams-i-Siraj Afif, Tarikh-i-Firuz Shahi; East India Company Parliamentary Papers (1813)",
+      "linked_event_ids": ["firuz-tughlaq-jizya-1360", "eic-temple-endowments-1810"]
+    },
+    {
+      "id": "heritage-dravida-endowments",
+      "plate_code": "Fig. TH-07",
+      "site_name": "Thanjavur & Southern Temple Endowments",
+      "site_name_hi": "तंजावुर एवं दक्षिण भारतीय देवालय निधियाँ",
+      "region": "Tamil Nadu & Karnataka (Dakshinapatha)",
+      "architectural_style": "Chola & Vijayanagara Dravida",
+      "tradition_category": "Dravida / Vijayanagara",
+      "period_built": "11th–16th century CE",
+      "dynasty_patronage": "Imperial Chola, Pandya, Vijayanagara & Nayaka Rulers",
+      "plate_key": "colonial_company",
+      "image_src": "/src/assets/images/temple_thanjavur_dravida_1795947625065.jpg",
+      "image_alt": "Archival folio plate of a monumental Chola and Vijayanagara Dravida granite temple complex in Thanjavur with stepped pyramidal vimana, towering sculpted gopuram gateway, pillared mandapa, and temple tank",
+      "svg_elevation": "dravida",
+      "cultural_context": "South Indian temple complexes functioned simultaneously as sacred shrines, civic granaries, irrigation-tank trusts, bronze-casting guilds, and epigraphic banks recording village assemblies across the Kaveri delta.",
+      "architectural_notes": "Stepped pyramidal vimanas, towering sculpted entrance gopurams, granite thousand-pillared mandapas, and copper-plate inscriptional networks anchoring village irrigation and granaries.",
+      "historical_trajectory": "Rather than physical demolition, the primary colonial disruption documented in the archive was institutional: Madras Regulation VII of 1817 placed temple lands and endowments under British Board of Revenue administration.",
+      "scholarly_citation": "Arjun Appadurai, Worship and Conflict under Colonial Rule (1981); Dharampal (1983)",
+      "linked_event_ids": ["eic-temple-endowments-1810", "great-famine-1876"]
+    },
+    {
+      "id": "heritage-goa-konkan",
+      "plate_code": "Fig. TH-08",
+      "site_name": "Konkan & Goa Coastal Sanctuaries (Mangueshi & Shantadurga)",
+      "site_name_hi": "कोंकण एवं गोवा तटीय देवालय",
+      "region": "Goa (Old & New Conquests)",
+      "architectural_style": "Konkan Sloped-Roof & Deepstambha Tower",
+      "tradition_category": "Coastal Konkan",
+      "period_built": "Pre-1540 original shrines; relocated to Ponda (Antruz) 1560s–18th c.",
+      "dynasty_patronage": "Kadamba, Sonda Chiefs & Maratha / Gaunkari Village Guilds",
+      "plate_key": "mughal_riverfront",
+      "image_src": "/src/assets/images/temple_goa_konkan_1795947625131.jpg",
+      "image_alt": "Archival folio plate of a historic Konkan and Goa sanctuary in Ponda featuring an octagonal multi-tiered whitewashed deepstambha lamp tower lit with diyas, terracotta monsoon roofs, laterite courtyard, and sacred water tank",
+      "svg_elevation": "konkan",
+      "cultural_context": "Anchored in Goa's traditional gaunkari (communidade) agrarian cooperatives, displaced Saraswat and Konkani communities preserved kuladevata lineages, Konkani-Marathi liturgical music, and vernacular coastal carpentry in Ponda.",
+      "architectural_notes": "Octagonal multi-tiered whitewashed lamp towers (deepstambhas), laterite courtyards, pitched terracotta monsoon roofs, and sacred water tanks (tali).",
+      "historical_trajectory": "Portuguese archival records document the demolition of hundreds of temples across Tiswadi, Bardez, and Salcete (1540–1567); local communities smuggled deities across the Zuari river to Ponda to rebuild enduring sanctuaries.",
+      "scholarly_citation": "A.K. Priolkar, The Goa Inquisition (1961); Teotónio R. de Souza (1979)",
+      "linked_event_ids": ["goa-inquisition-1540"]
+    }
+  ]
+}
